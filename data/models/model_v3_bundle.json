@@ -2,7 +2,7 @@
   "schema_version": 1,
   "model_version": "v3",
   "predictor_type": "blend_v3",
-  "created_at_utc": "2026-11-28T22:55:13.701197+00:00",
+  "created_at_utc": "2026-11-29T14:29:08.681047+00:00",
   "feature_columns": [
     "is_cup_match",
     "is_european_match",
@@ -52,8 +52,8 @@
     },
     "prediction_features": {
       "path": "../features/match_pre_match_features_v3.csv",
-      "sha256": "7f31298690e04c56102959d17f88f4b6f323569ca5e5653e7695f3589d47a40d",
-      "size_bytes": 513899
+      "sha256": "2e6eb7df1116de57fe5f07c7f7b782b13b644cddb3b8ec52ed18d925a779d6de",
+      "size_bytes": 513847
     },
     "team_keys": {
       "path": "model_v3_team_keys.json",
