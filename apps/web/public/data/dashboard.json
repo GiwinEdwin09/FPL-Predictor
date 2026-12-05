@@ -1,13 +1,13 @@
 {
-  "generatedAtUtc": "2026-12-05T00:01:58.285303+00:00",
+  "generatedAtUtc": "2026-12-05T14:38:21.657680+00:00",
   "currentSeason": "2026-2027",
   "model": {
     "version": "model_v3",
     "calibrationTemperature": 1.0,
     "metrics": {
       "accuracy": 0.40476190476190477,
-      "multiclass_log_loss": 1.0273627208132647,
-      "multiclass_brier_score": 0.6170921636554118
+      "multiclass_log_loss": 1.0273627208143754,
+      "multiclass_brier_score": 0.6170921636562768
     },
     "split": {
       "train_rows": 12767,
@@ -23,9 +23,8 @@
       "conference-league": 6
     }
   },
-  "currentGameweek": null,
-  "currentGameweekFixtures": [],
-  "upcomingFixtures": [
+  "currentGameweek": 14,
+  "currentGameweekFixtures": [
     {
       "matchId": "26-27-prem-chelsea-vs-liverpool",
       "season": "2026-2027",
@@ -67,6 +66,7 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
     },
     {
@@ -110,6 +110,7 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
     },
     {
@@ -153,6 +154,7 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
     },
     {
@@ -196,6 +198,7 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
     },
     {
@@ -239,6 +242,7 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
     },
     {
@@ -282,6 +286,7 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
     },
     {
@@ -325,6 +330,7 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
     },
     {
@@ -368,6 +374,7 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
     },
     {
@@ -411,6 +418,7 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
     },
     {
@@ -454,8 +462,11 @@
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
+      "status": "current",
       "predictionType": "pre_kickoff"
-    },
+    }
+  ],
+  "upcomingFixtures": [
     {
       "matchId": "26-27-prem-fulham-vs-brentford",
       "season": "2026-2027",
