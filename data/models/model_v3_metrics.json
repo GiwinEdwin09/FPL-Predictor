@@ -94,19 +94,19 @@
     0.0036487796950150126
   ],
   "final_fit": {
-    "rows": 13013,
+    "rows": 13020,
     "seasons": 34,
     "first_season": "1993-1994",
     "latest_season": "2026-2027",
     "first_finished_kickoff_utc": "1993-08-14T14:00:00+00:00",
-    "latest_finished_kickoff_utc": "2026-12-03T20:00:00+00:00",
+    "latest_finished_kickoff_utc": "2026-12-05T20:00:00+00:00",
     "target_distribution": {
-      "0": 5922,
-      "1": 3316,
-      "2": 3775
+      "0": 5925,
+      "1": 3319,
+      "2": 3776
     },
     "competition_distribution": {
-      "prem": 12834,
+      "prem": 12841,
       "champions-league": 73,
       "efl-cup": 67,
       "europa-league": 29,
