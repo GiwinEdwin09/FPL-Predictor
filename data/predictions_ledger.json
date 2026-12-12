@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-06T23:32:26.890827+00:00",
+  "updated_at_utc": "2026-12-12T20:57:48.406055+00:00",
   "entries": {
     "24-25-prem-afc-bournemouth-vs-arsenal": {
       "matchId": "24-25-prem-afc-bournemouth-vs-arsenal",
@@ -12154,7 +12154,7 @@
       "modelVersion": "model_v3",
       "generatedAtUtc": "2026-12-06T23:32:26.695117+00:00",
       "kickoffTimeUtc": "2026-12-12T15:00:00+00:00",
-      "locked": false,
+      "locked": true,
       "predictionType": "pre_kickoff"
     },
     "26-27-prem-fulham-vs-brighton-hove-albion": {
@@ -12804,7 +12804,7 @@
       "modelVersion": "model_v3",
       "generatedAtUtc": "2026-12-06T23:32:26.695260+00:00",
       "kickoffTimeUtc": "2026-12-12T15:00:00+00:00",
-      "locked": false,
+      "locked": true,
       "predictionType": "pre_kickoff"
     },
     "26-27-prem-ipswich-town-vs-nottingham-forest": {
@@ -13259,7 +13259,7 @@
       "modelVersion": "model_v3",
       "generatedAtUtc": "2026-12-06T23:32:26.695386+00:00",
       "kickoffTimeUtc": "2026-12-12T15:00:00+00:00",
-      "locked": false,
+      "locked": true,
       "predictionType": "pre_kickoff"
     },
     "26-27-prem-liverpool-vs-manchester-city": {
@@ -13415,7 +13415,7 @@
       "modelVersion": "model_v3",
       "generatedAtUtc": "2026-12-06T23:32:26.695508+00:00",
       "kickoffTimeUtc": "2026-12-12T17:30:00+00:00",
-      "locked": false,
+      "locked": true,
       "predictionType": "pre_kickoff"
     },
     "26-27-prem-manchester-city-vs-coventry-city": {
