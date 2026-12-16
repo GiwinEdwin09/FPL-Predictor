@@ -1,13 +1,13 @@
 {
-  "generatedAtUtc": "2026-12-16T01:27:51.201871+00:00",
+  "generatedAtUtc": "2026-12-16T16:14:25.357546+00:00",
   "currentSeason": "2026-2027",
   "model": {
     "version": "model_v3",
     "calibrationTemperature": 1.0,
     "metrics": {
       "accuracy": 0.40476190476190477,
-      "multiclass_log_loss": 1.0273627208143754,
-      "multiclass_brier_score": 0.6170921636562768
+      "multiclass_log_loss": 1.0273627208132647,
+      "multiclass_brier_score": 0.6170921636554118
     },
     "split": {
       "train_rows": 12767,
@@ -185,13 +185,13 @@
         "awayWin": 0.2038
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1523.0,
-        "homeDaysRest": 6.9,
+        "homeDaysRest": 3.79,
         "awayDaysRest": 4.79,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 1.44,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.45,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -745,13 +745,13 @@
       },
       "context": {
         "homeElo": 1615.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 14.21,
-        "awayDaysRest": 14.1,
+        "awayDaysRest": 11.0,
         "homeLast5Xg": 1.43,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.28,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -1003,13 +1003,13 @@
       },
       "context": {
         "homeElo": 1597.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 16.26,
-        "awayDaysRest": 17.11,
+        "awayDaysRest": 14.01,
         "homeLast5Xg": 1.26,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.9,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -1733,13 +1733,13 @@
         "awayWin": 0.1373
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1562.0,
-        "homeDaysRest": 21.96,
+        "homeDaysRest": 18.85,
         "awayDaysRest": 19.85,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 1.56,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 0.85,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -2121,13 +2121,13 @@
       },
       "context": {
         "homeElo": 1607.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 25.22,
-        "awayDaysRest": 25.11,
+        "awayDaysRest": 22.01,
         "homeLast5Xg": 1.68,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.02,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -2378,13 +2378,13 @@
         "awayWin": 0.1385
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1562.0,
-        "homeDaysRest": 34.9,
+        "homeDaysRest": 31.79,
         "awayDaysRest": 34.04,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 1.65,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.98,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -2766,13 +2766,13 @@
       },
       "context": {
         "homeElo": 1676.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 41.25,
-        "awayDaysRest": 42.1,
+        "awayDaysRest": 39.0,
         "homeLast5Xg": 1.69,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.15,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -3410,13 +3410,13 @@
         "awayWin": 0.3399
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1811.0,
-        "homeDaysRest": 49.96,
+        "homeDaysRest": 46.85,
         "awayDaysRest": 49.1,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 2.16,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.56,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -3669,13 +3669,13 @@
       },
       "context": {
         "homeElo": 1566.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 56.0,
-        "awayDaysRest": 55.9,
+        "awayDaysRest": 52.79,
         "homeLast5Xg": 1.37,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.71,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -4314,13 +4314,13 @@
       },
       "context": {
         "homeElo": 1562.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 58.0,
-        "awayDaysRest": 60.1,
+        "awayDaysRest": 57.0,
         "homeLast5Xg": 1.56,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 0.85,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -4657,13 +4657,13 @@
         "awayWin": 0.1673
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1615.0,
-        "homeDaysRest": 69.9,
+        "homeDaysRest": 66.79,
         "awayDaysRest": 70.0,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 1.43,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.28,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -5002,13 +5002,13 @@
       },
       "context": {
         "homeElo": 1523.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 74.79,
-        "awayDaysRest": 76.9,
+        "awayDaysRest": 73.79,
         "homeLast5Xg": 1.44,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.45,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -5517,13 +5517,13 @@
         "awayWin": 0.1307
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1597.0,
-        "homeDaysRest": 81.1,
+        "homeDaysRest": 78.0,
         "awayDaysRest": 80.25,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 1.26,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.9,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -5776,13 +5776,13 @@
       },
       "context": {
         "homeElo": 1454.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 89.94,
-        "awayDaysRest": 90.9,
+        "awayDaysRest": 87.79,
         "homeLast5Xg": 1.36,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 2.23,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -6377,13 +6377,13 @@
         "awayWin": 0.1439
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1582.0,
-        "homeDaysRest": 97.9,
+        "homeDaysRest": 94.79,
         "awayDaysRest": 96.83,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 2.0,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.97,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -6507,13 +6507,13 @@
       },
       "context": {
         "homeElo": 1668.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 118.0,
-        "awayDaysRest": 118.85,
+        "awayDaysRest": 115.75,
         "homeLast5Xg": 1.7,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.79,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -7237,13 +7237,13 @@
         "awayWin": 0.107
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1544.0,
-        "homeDaysRest": 125.85,
+        "homeDaysRest": 122.75,
         "awayDaysRest": 124.79,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 1.08,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.85,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -7496,13 +7496,13 @@
       },
       "context": {
         "homeElo": 1634.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 132.85,
-        "awayDaysRest": 132.85,
+        "awayDaysRest": 129.75,
         "homeLast5Xg": 1.59,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.83,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -8140,13 +8140,13 @@
         "awayWin": 0.2012
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1659.0,
-        "homeDaysRest": 139.85,
+        "homeDaysRest": 136.75,
         "awayDaysRest": 139.96,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 2.06,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.99,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -8484,13 +8484,13 @@
         "awayWin": 0.2436
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1688.0,
-        "homeDaysRest": 146.85,
+        "homeDaysRest": 143.75,
         "awayDaysRest": 146.96,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 1.89,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.36,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -8915,13 +8915,13 @@
       },
       "context": {
         "homeElo": 1426.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 153.96,
-        "awayDaysRest": 153.85,
+        "awayDaysRest": 150.75,
         "homeLast5Xg": 0.72,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.85,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -9344,13 +9344,13 @@
         "awayWin": 0.1753
       },
       "context": {
-        "homeElo": 1739.0,
+        "homeElo": 1741.0,
         "awayElo": 1654.0,
-        "homeDaysRest": 161.85,
+        "homeDaysRest": 158.75,
         "awayDaysRest": 160.9,
-        "homeLast5Xg": 1.7,
+        "homeLast5Xg": 1.73,
         "awayLast5Xg": 2.19,
-        "homeLast5Xga": 1.47,
+        "homeLast5Xga": 1.09,
         "awayLast5Xga": 1.22,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -9904,13 +9904,13 @@
       },
       "context": {
         "homeElo": 1539.0,
-        "awayElo": 1739.0,
+        "awayElo": 1741.0,
         "homeDaysRest": 168.04,
-        "awayDaysRest": 168.9,
+        "awayDaysRest": 165.79,
         "homeLast5Xg": 1.01,
-        "awayLast5Xg": 1.7,
+        "awayLast5Xg": 1.73,
         "homeLast5Xga": 2.02,
-        "awayLast5Xga": 1.47,
+        "awayLast5Xga": 1.09,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
