@@ -2,7 +2,7 @@
   "schema_version": 1,
   "model_version": "v3",
   "predictor_type": "blend_v3",
-  "created_at_utc": "2026-12-17T21:26:33.892130+00:00",
+  "created_at_utc": "2026-12-18T11:31:52.980596+00:00",
   "feature_columns": [
     "is_cup_match",
     "is_european_match",
@@ -42,13 +42,13 @@
   "components": {
     "metrics": {
       "path": "model_v3_metrics.json",
-      "sha256": "4a10971e0d76986886399ba351d8aee6ba2becefe8818048937efd7811b05460",
-      "size_bytes": 3282
+      "sha256": "e3afcb2a7ce3eae2f3f8511f47bebb1397343a7b70d710f66949dc73ecf2dbcc",
+      "size_bytes": 3281
     },
     "model": {
       "path": "model_v3.json",
-      "sha256": "c758da28073385fe70c2f2992f5db5aef928dfd12e0837725f547aa9ef9bee5d",
-      "size_bytes": 5325
+      "sha256": "76fc70c58dd2908398c6a1109e7419b98ac225121642c8446b292904861b8e47",
+      "size_bytes": 5326
     },
     "prediction_features": {
       "path": "../features/match_pre_match_features_v3.csv",
