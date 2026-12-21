@@ -1,13 +1,13 @@
 {
-  "generatedAtUtc": "2026-12-21T13:25:45.129106+00:00",
+  "generatedAtUtc": "2026-12-21T23:45:21.539624+00:00",
   "currentSeason": "2026-2027",
   "model": {
     "version": "model_v3",
     "calibrationTemperature": 1.0,
     "metrics": {
       "accuracy": 0.40476190476190477,
-      "multiclass_log_loss": 1.0273627208143754,
-      "multiclass_brier_score": 0.6170921636562768
+      "multiclass_log_loss": 1.0273627208132647,
+      "multiclass_brier_score": 0.6170921636554118
     },
     "split": {
       "train_rows": 12767,
@@ -26,49 +26,6 @@
   "currentGameweek": null,
   "currentGameweekFixtures": [],
   "upcomingFixtures": [
-    {
-      "matchId": "26-27-prem-chelsea-vs-aston-villa",
-      "season": "2026-2027",
-      "gameweek": 16,
-      "kickoffTime": "2026-12-21T20:00:00+00:00",
-      "homeTeam": {
-        "id": 8,
-        "name": "Chelsea",
-        "shortName": "CHE",
-        "badgeSlug": "chelsea",
-        "badgePath": "/teams/chelsea.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 7,
-        "name": "Aston Villa",
-        "shortName": "AVL",
-        "badgeSlug": "aston-villa",
-        "badgePath": "/teams/aston-villa.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.4557,
-        "draw": 0.2406,
-        "awayWin": 0.3038
-      },
-      "context": {
-        "homeElo": 1634.0,
-        "awayElo": 1654.0,
-        "homeDaysRest": 9.1,
-        "awayDaysRest": 8.15,
-        "homeLast5Xg": 1.59,
-        "awayLast5Xg": 2.19,
-        "homeLast5Xga": 1.83,
-        "awayLast5Xga": 1.22,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
     {
       "matchId": "26-27-prem-aston-villa-vs-leeds-united",
       "season": "2026-2027",
@@ -94,18 +51,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.441,
-        "draw": 0.2692,
-        "awayWin": 0.2898
+        "homeWin": 0.4482,
+        "draw": 0.2695,
+        "awayWin": 0.2823
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1614.0,
-        "homeDaysRest": 12.83,
+        "homeDaysRest": 4.69,
         "awayDaysRest": 6.9,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 1.91,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 0.95,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -137,9 +94,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4202,
-        "draw": 0.3145,
-        "awayWin": 0.2653
+        "homeWin": 0.4195,
+        "draw": 0.3146,
+        "awayWin": 0.2659
       },
       "context": {
         "homeElo": 1597.0,
@@ -180,9 +137,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2825,
-        "draw": 0.2865,
-        "awayWin": 0.431
+        "homeWin": 0.2818,
+        "draw": 0.2863,
+        "awayWin": 0.4319
       },
       "context": {
         "homeElo": 1559.0,
@@ -223,9 +180,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1764,
-        "draw": 0.212,
-        "awayWin": 0.6115
+        "homeWin": 0.1759,
+        "draw": 0.2117,
+        "awayWin": 0.6124
       },
       "context": {
         "homeElo": 1423.0,
@@ -266,9 +223,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3924,
+        "homeWin": 0.3916,
         "draw": 0.2711,
-        "awayWin": 0.3365
+        "awayWin": 0.3374
       },
       "context": {
         "homeElo": 1558.0,
@@ -309,9 +266,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3543,
-        "draw": 0.2963,
-        "awayWin": 0.3495
+        "homeWin": 0.3537,
+        "draw": 0.2962,
+        "awayWin": 0.3501
       },
       "context": {
         "homeElo": 1520.0,
@@ -352,9 +309,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2705,
-        "draw": 0.2492,
-        "awayWin": 0.4803
+        "homeWin": 0.2698,
+        "draw": 0.2489,
+        "awayWin": 0.4813
       },
       "context": {
         "homeElo": 1628.0,
@@ -395,19 +352,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1982,
-        "draw": 0.2108,
-        "awayWin": 0.591
+        "homeWin": 0.2044,
+        "draw": 0.2143,
+        "awayWin": 0.5813
       },
       "context": {
         "homeElo": 1461.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 7.96,
-        "awayDaysRest": 14.85,
+        "awayDaysRest": 5.75,
         "homeLast5Xg": 1.2,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 2.25,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -438,9 +395,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.438,
+        "homeWin": 0.4372,
         "draw": 0.2675,
-        "awayWin": 0.2945
+        "awayWin": 0.2953
       },
       "context": {
         "homeElo": 1579.0,
@@ -481,9 +438,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1598,
-        "draw": 0.2369,
-        "awayWin": 0.6033
+        "homeWin": 0.1593,
+        "draw": 0.2365,
+        "awayWin": 0.6042
       },
       "context": {
         "homeElo": 1554.0,
@@ -524,9 +481,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4402,
+        "homeWin": 0.4397,
         "draw": 0.3045,
-        "awayWin": 0.2554
+        "awayWin": 0.2559
       },
       "context": {
         "homeElo": 1520.0,
@@ -567,9 +524,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3123,
-        "draw": 0.275,
-        "awayWin": 0.4127
+        "homeWin": 0.3115,
+        "draw": 0.2749,
+        "awayWin": 0.4136
       },
       "context": {
         "homeElo": 1558.0,
@@ -610,9 +567,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2027,
-        "draw": 0.2575,
-        "awayWin": 0.5397
+        "homeWin": 0.202,
+        "draw": 0.2571,
+        "awayWin": 0.5408
       },
       "context": {
         "homeElo": 1597.0,
@@ -653,9 +610,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1925,
-        "draw": 0.2195,
-        "awayWin": 0.588
+        "homeWin": 0.1924,
+        "draw": 0.2194,
+        "awayWin": 0.5882
       },
       "context": {
         "homeElo": 1461.0,
@@ -696,9 +653,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3443,
-        "draw": 0.2672,
-        "awayWin": 0.3885
+        "homeWin": 0.3435,
+        "draw": 0.2671,
+        "awayWin": 0.3893
       },
       "context": {
         "homeElo": 1554.0,
@@ -739,9 +696,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1744,
-        "draw": 0.2659,
-        "awayWin": 0.5597
+        "homeWin": 0.1739,
+        "draw": 0.2655,
+        "awayWin": 0.5606
       },
       "context": {
         "homeElo": 1559.0,
@@ -782,9 +739,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.484,
-        "draw": 0.2724,
-        "awayWin": 0.2436
+        "homeWin": 0.4833,
+        "draw": 0.2725,
+        "awayWin": 0.2443
       },
       "context": {
         "homeElo": 1579.0,
@@ -825,9 +782,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4806,
-        "draw": 0.2647,
-        "awayWin": 0.2547
+        "homeWin": 0.4799,
+        "draw": 0.2648,
+        "awayWin": 0.2554
       },
       "context": {
         "homeElo": 1628.0,
@@ -868,18 +825,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.342,
-        "draw": 0.2577,
-        "awayWin": 0.4003
+        "homeWin": 0.3495,
+        "draw": 0.2594,
+        "awayWin": 0.3911
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1700.0,
-        "homeDaysRest": 17.16,
+        "homeDaysRest": 9.01,
         "awayDaysRest": 11.11,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 1.73,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 1.92,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -911,19 +868,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1813,
-        "draw": 0.2035,
-        "awayWin": 0.6153
+        "homeWin": 0.1868,
+        "draw": 0.207,
+        "awayWin": 0.6063
       },
       "context": {
         "homeElo": 1423.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 10.26,
-        "awayDaysRest": 18.11,
+        "awayDaysRest": 9.01,
         "homeLast5Xg": 0.85,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 1.97,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -954,9 +911,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4592,
-        "draw": 0.2944,
-        "awayWin": 0.2463
+        "homeWin": 0.4583,
+        "draw": 0.2945,
+        "awayWin": 0.2472
       },
       "context": {
         "homeElo": 1614.0,
@@ -997,9 +954,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.531,
-        "draw": 0.2434,
-        "awayWin": 0.2256
+        "homeWin": 0.5301,
+        "draw": 0.2435,
+        "awayWin": 0.2263
       },
       "context": {
         "homeElo": 1676.0,
@@ -1040,9 +997,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.8432,
-        "draw": 0.1128,
-        "awayWin": 0.044
+        "homeWin": 0.8425,
+        "draw": 0.1132,
+        "awayWin": 0.0442
       },
       "context": {
         "homeElo": 1814.0,
@@ -1083,9 +1040,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5714,
-        "draw": 0.2311,
-        "awayWin": 0.1974
+        "homeWin": 0.5706,
+        "draw": 0.2313,
+        "awayWin": 0.198
       },
       "context": {
         "homeElo": 1645.0,
@@ -1126,9 +1083,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7706,
-        "draw": 0.1469,
-        "awayWin": 0.0825
+        "homeWin": 0.7691,
+        "draw": 0.1477,
+        "awayWin": 0.0832
       },
       "context": {
         "homeElo": 1700.0,
@@ -1169,9 +1126,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4333,
-        "draw": 0.2934,
-        "awayWin": 0.2733
+        "homeWin": 0.4325,
+        "draw": 0.2935,
+        "awayWin": 0.274
       },
       "context": {
         "homeElo": 1571.0,
@@ -1212,9 +1169,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2671,
-        "draw": 0.3229,
-        "awayWin": 0.41
+        "homeWin": 0.2664,
+        "draw": 0.3227,
+        "awayWin": 0.4109
       },
       "context": {
         "homeElo": 1530.0,
@@ -1255,19 +1212,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3998,
-        "draw": 0.2598,
-        "awayWin": 0.3404
+        "homeWin": 0.3891,
+        "draw": 0.2616,
+        "awayWin": 0.3493
       },
       "context": {
         "homeElo": 1654.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 14.1,
-        "awayDaysRest": 20.04,
+        "awayDaysRest": 11.9,
         "homeLast5Xg": 2.01,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 1.86,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -1298,18 +1255,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4538,
-        "draw": 0.2438,
-        "awayWin": 0.3025
+        "homeWin": 0.4434,
+        "draw": 0.2459,
+        "awayWin": 0.3107
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1628.0,
-        "homeDaysRest": 21.85,
+        "homeDaysRest": 12.75,
         "awayDaysRest": 15.06,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 1.41,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 1.29,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -1341,9 +1298,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6616,
-        "draw": 0.2017,
-        "awayWin": 0.1367
+        "homeWin": 0.661,
+        "draw": 0.2019,
+        "awayWin": 0.1372
       },
       "context": {
         "homeElo": 1744.0,
@@ -1384,9 +1341,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.594,
-        "draw": 0.2382,
-        "awayWin": 0.1678
+        "homeWin": 0.5932,
+        "draw": 0.2385,
+        "awayWin": 0.1684
       },
       "context": {
         "homeElo": 1814.0,
@@ -1427,9 +1384,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5052,
-        "draw": 0.2574,
-        "awayWin": 0.2374
+        "homeWin": 0.5044,
+        "draw": 0.2575,
+        "awayWin": 0.2381
       },
       "context": {
         "homeElo": 1676.0,
@@ -1470,19 +1427,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.337,
-        "draw": 0.2822,
-        "awayWin": 0.3808
+        "homeWin": 0.3276,
+        "draw": 0.2832,
+        "awayWin": 0.3893
       },
       "context": {
         "homeElo": 1597.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 16.23,
-        "awayDaysRest": 23.12,
+        "awayDaysRest": 14.98,
         "homeLast5Xg": 1.76,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 1.66,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -1513,9 +1470,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3172,
-        "draw": 0.3121,
-        "awayWin": 0.3707
+        "homeWin": 0.3165,
+        "draw": 0.3119,
+        "awayWin": 0.3715
       },
       "context": {
         "homeElo": 1571.0,
@@ -1556,9 +1513,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2317,
-        "draw": 0.2774,
-        "awayWin": 0.491
+        "homeWin": 0.2311,
+        "draw": 0.2771,
+        "awayWin": 0.4917
       },
       "context": {
         "homeElo": 1530.0,
@@ -1599,19 +1556,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3089,
-        "draw": 0.2483,
-        "awayWin": 0.4427
+        "homeWin": 0.3153,
+        "draw": 0.2501,
+        "awayWin": 0.4346
       },
       "context": {
         "homeElo": 1554.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 17.23,
-        "awayDaysRest": 25.08,
+        "awayDaysRest": 15.98,
         "homeLast5Xg": 1.04,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 1.56,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -1642,9 +1599,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3836,
+        "homeWin": 0.3829,
         "draw": 0.2885,
-        "awayWin": 0.3279
+        "awayWin": 0.3286
       },
       "context": {
         "homeElo": 1559.0,
@@ -1685,9 +1642,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.417,
-        "draw": 0.2464,
-        "awayWin": 0.3365
+        "homeWin": 0.4155,
+        "draw": 0.2465,
+        "awayWin": 0.338
       },
       "context": {
         "homeElo": 1423.0,
@@ -1728,9 +1685,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2521,
-        "draw": 0.2653,
-        "awayWin": 0.4826
+        "homeWin": 0.2511,
+        "draw": 0.2649,
+        "awayWin": 0.4839
       },
       "context": {
         "homeElo": 1614.0,
@@ -1771,9 +1728,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.388,
-        "draw": 0.2543,
-        "awayWin": 0.3577
+        "homeWin": 0.387,
+        "draw": 0.2542,
+        "awayWin": 0.3588
       },
       "context": {
         "homeElo": 1579.0,
@@ -1814,9 +1771,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2747,
-        "draw": 0.2725,
-        "awayWin": 0.4528
+        "homeWin": 0.2746,
+        "draw": 0.2724,
+        "awayWin": 0.453
       },
       "context": {
         "homeElo": 1461.0,
@@ -1857,18 +1814,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5481,
-        "draw": 0.2508,
-        "awayWin": 0.201
+        "homeWin": 0.5383,
+        "draw": 0.2545,
+        "awayWin": 0.2072
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1530.0,
-        "homeDaysRest": 34.9,
+        "homeDaysRest": 25.79,
         "awayDaysRest": 27.04,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 1.06,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 1.54,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -1900,9 +1857,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2556,
-        "draw": 0.3106,
-        "awayWin": 0.4339
+        "homeWin": 0.255,
+        "draw": 0.3103,
+        "awayWin": 0.4347
       },
       "context": {
         "homeElo": 1520.0,
@@ -1943,9 +1900,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6394,
-        "draw": 0.2096,
-        "awayWin": 0.151
+        "homeWin": 0.6384,
+        "draw": 0.21,
+        "awayWin": 0.1517
       },
       "context": {
         "homeElo": 1700.0,
@@ -1986,9 +1943,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6467,
-        "draw": 0.2137,
-        "awayWin": 0.1396
+        "homeWin": 0.646,
+        "draw": 0.2139,
+        "awayWin": 0.1401
       },
       "context": {
         "homeElo": 1744.0,
@@ -2029,9 +1986,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5085,
-        "draw": 0.2619,
-        "awayWin": 0.2296
+        "homeWin": 0.5077,
+        "draw": 0.262,
+        "awayWin": 0.2303
       },
       "context": {
         "homeElo": 1628.0,
@@ -2072,18 +2029,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4889,
-        "draw": 0.2409,
-        "awayWin": 0.2702
+        "homeWin": 0.4965,
+        "draw": 0.2407,
+        "awayWin": 0.2629
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1579.0,
-        "homeDaysRest": 34.04,
+        "homeDaysRest": 25.9,
         "awayDaysRest": 27.04,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 2.03,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 1.7,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -2115,9 +2072,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6772,
-        "draw": 0.1905,
-        "awayWin": 0.1323
+        "homeWin": 0.6761,
+        "draw": 0.1909,
+        "awayWin": 0.133
       },
       "context": {
         "homeElo": 1654.0,
@@ -2158,9 +2115,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3728,
-        "draw": 0.2861,
-        "awayWin": 0.3411
+        "homeWin": 0.3723,
+        "draw": 0.286,
+        "awayWin": 0.3417
       },
       "context": {
         "homeElo": 1558.0,
@@ -2201,9 +2158,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3941,
-        "draw": 0.2694,
-        "awayWin": 0.3365
+        "homeWin": 0.3934,
+        "draw": 0.2693,
+        "awayWin": 0.3373
       },
       "context": {
         "homeElo": 1645.0,
@@ -2244,19 +2201,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3318,
-        "draw": 0.2767,
-        "awayWin": 0.3915
+        "homeWin": 0.3224,
+        "draw": 0.2775,
+        "awayWin": 0.4001
       },
       "context": {
         "homeElo": 1559.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 35.0,
-        "awayDaysRest": 40.94,
+        "awayDaysRest": 32.79,
         "homeLast5Xg": 1.29,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 2.12,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -2287,9 +2244,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1728,
-        "draw": 0.244,
-        "awayWin": 0.5832
+        "homeWin": 0.1724,
+        "draw": 0.2437,
+        "awayWin": 0.5839
       },
       "context": {
         "homeElo": 1423.0,
@@ -2330,9 +2287,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6155,
-        "draw": 0.2298,
-        "awayWin": 0.1547
+        "homeWin": 0.6146,
+        "draw": 0.2301,
+        "awayWin": 0.1553
       },
       "context": {
         "homeElo": 1814.0,
@@ -2373,9 +2330,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3149,
-        "draw": 0.267,
-        "awayWin": 0.4181
+        "homeWin": 0.314,
+        "draw": 0.2669,
+        "awayWin": 0.4191
       },
       "context": {
         "homeElo": 1676.0,
@@ -2416,9 +2373,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3735,
-        "draw": 0.2704,
-        "awayWin": 0.3561
+        "homeWin": 0.3726,
+        "draw": 0.2703,
+        "awayWin": 0.357
       },
       "context": {
         "homeElo": 1554.0,
@@ -2459,9 +2416,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3169,
-        "draw": 0.2853,
-        "awayWin": 0.3978
+        "homeWin": 0.3161,
+        "draw": 0.2851,
+        "awayWin": 0.3988
       },
       "context": {
         "homeElo": 1597.0,
@@ -2502,9 +2459,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3877,
+        "homeWin": 0.3869,
         "draw": 0.2815,
-        "awayWin": 0.3308
+        "awayWin": 0.3317
       },
       "context": {
         "homeElo": 1571.0,
@@ -2545,9 +2502,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5337,
-        "draw": 0.2589,
-        "awayWin": 0.2074
+        "homeWin": 0.5321,
+        "draw": 0.2593,
+        "awayWin": 0.2086
       },
       "context": {
         "homeElo": 1530.0,
@@ -2588,9 +2545,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2981,
-        "draw": 0.2522,
-        "awayWin": 0.4497
+        "homeWin": 0.2974,
+        "draw": 0.2521,
+        "awayWin": 0.4505
       },
       "context": {
         "homeElo": 1579.0,
@@ -2631,19 +2588,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3958,
-        "draw": 0.2665,
-        "awayWin": 0.3377
+        "homeWin": 0.4018,
+        "draw": 0.2672,
+        "awayWin": 0.331
       },
       "context": {
         "homeElo": 1614.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 37.21,
-        "awayDaysRest": 44.1,
+        "awayDaysRest": 35.0,
         "homeLast5Xg": 1.91,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 0.95,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -2674,9 +2631,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5808,
-        "draw": 0.2464,
-        "awayWin": 0.1728
+        "homeWin": 0.5799,
+        "draw": 0.2467,
+        "awayWin": 0.1734
       },
       "context": {
         "homeElo": 1700.0,
@@ -2717,18 +2674,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7184,
-        "draw": 0.1687,
-        "awayWin": 0.1129
+        "homeWin": 0.7238,
+        "draw": 0.167,
+        "awayWin": 0.1092
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1423.0,
-        "homeDaysRest": 47.94,
+        "homeDaysRest": 39.79,
         "awayDaysRest": 41.04,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 0.85,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 1.97,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -2760,9 +2717,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3737,
-        "draw": 0.2694,
-        "awayWin": 0.357
+        "homeWin": 0.3729,
+        "draw": 0.2693,
+        "awayWin": 0.3578
       },
       "context": {
         "homeElo": 1628.0,
@@ -2803,18 +2760,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5031,
-        "draw": 0.2509,
-        "awayWin": 0.246
+        "homeWin": 0.4931,
+        "draw": 0.2539,
+        "awayWin": 0.253
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1571.0,
-        "homeDaysRest": 49.0,
+        "homeDaysRest": 39.9,
         "awayDaysRest": 41.15,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 1.79,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 1.56,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -2846,9 +2803,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4734,
-        "draw": 0.2741,
-        "awayWin": 0.2525
+        "homeWin": 0.4726,
+        "draw": 0.2742,
+        "awayWin": 0.2532
       },
       "context": {
         "homeElo": 1654.0,
@@ -2889,9 +2846,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2234,
+        "homeWin": 0.2235,
         "draw": 0.2505,
-        "awayWin": 0.5261
+        "awayWin": 0.526
       },
       "context": {
         "homeElo": 1461.0,
@@ -2932,9 +2889,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.545,
-        "draw": 0.2639,
-        "awayWin": 0.1911
+        "homeWin": 0.5442,
+        "draw": 0.2641,
+        "awayWin": 0.1917
       },
       "context": {
         "homeElo": 1520.0,
@@ -2975,9 +2932,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4569,
-        "draw": 0.2893,
-        "awayWin": 0.2538
+        "homeWin": 0.4562,
+        "draw": 0.2894,
+        "awayWin": 0.2545
       },
       "context": {
         "homeElo": 1558.0,
@@ -3018,9 +2975,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3811,
-        "draw": 0.2829,
-        "awayWin": 0.336
+        "homeWin": 0.3804,
+        "draw": 0.2828,
+        "awayWin": 0.3368
       },
       "context": {
         "homeElo": 1744.0,
@@ -3061,9 +3018,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5078,
-        "draw": 0.2407,
-        "awayWin": 0.2515
+        "homeWin": 0.507,
+        "draw": 0.2408,
+        "awayWin": 0.2522
       },
       "context": {
         "homeElo": 1645.0,
@@ -3104,9 +3061,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5235,
-        "draw": 0.2622,
-        "awayWin": 0.2143
+        "homeWin": 0.5228,
+        "draw": 0.2624,
+        "awayWin": 0.2148
       },
       "context": {
         "homeElo": 1814.0,
@@ -3147,9 +3104,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4193,
+        "homeWin": 0.4186,
         "draw": 0.2994,
-        "awayWin": 0.2813
+        "awayWin": 0.282
       },
       "context": {
         "homeElo": 1676.0,
@@ -3190,9 +3147,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5701,
-        "draw": 0.2269,
-        "awayWin": 0.203
+        "homeWin": 0.5684,
+        "draw": 0.2273,
+        "awayWin": 0.2042
       },
       "context": {
         "homeElo": 1554.0,
@@ -3233,9 +3190,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3359,
-        "draw": 0.2858,
-        "awayWin": 0.3783
+        "homeWin": 0.3351,
+        "draw": 0.2857,
+        "awayWin": 0.3793
       },
       "context": {
         "homeElo": 1597.0,
@@ -3276,9 +3233,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1971,
-        "draw": 0.2497,
-        "awayWin": 0.5533
+        "homeWin": 0.1964,
+        "draw": 0.2493,
+        "awayWin": 0.5543
       },
       "context": {
         "homeElo": 1559.0,
@@ -3319,9 +3276,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2408,
-        "draw": 0.2439,
-        "awayWin": 0.5153
+        "homeWin": 0.2402,
+        "draw": 0.2437,
+        "awayWin": 0.5161
       },
       "context": {
         "homeElo": 1423.0,
@@ -3362,9 +3319,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4271,
+        "homeWin": 0.426,
         "draw": 0.2791,
-        "awayWin": 0.2939
+        "awayWin": 0.2949
       },
       "context": {
         "homeElo": 1614.0,
@@ -3405,19 +3362,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3805,
-        "draw": 0.2443,
-        "awayWin": 0.3752
+        "homeWin": 0.3874,
+        "draw": 0.2452,
+        "awayWin": 0.3674
       },
       "context": {
         "homeElo": 1579.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 47.94,
-        "awayDaysRest": 55.9,
+        "awayDaysRest": 46.79,
         "homeLast5Xg": 2.03,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 1.7,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -3448,9 +3405,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3416,
-        "draw": 0.2774,
-        "awayWin": 0.381
+        "homeWin": 0.3408,
+        "draw": 0.2772,
+        "awayWin": 0.382
       },
       "context": {
         "homeElo": 1571.0,
@@ -3491,19 +3448,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3043,
-        "draw": 0.2853,
-        "awayWin": 0.4104
+        "homeWin": 0.2955,
+        "draw": 0.2858,
+        "awayWin": 0.4187
       },
       "context": {
         "homeElo": 1530.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 48.04,
-        "awayDaysRest": 54.94,
+        "awayDaysRest": 46.79,
         "homeLast5Xg": 1.06,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 1.54,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -3534,18 +3491,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4642,
+        "homeWin": 0.4716,
         "draw": 0.2532,
-        "awayWin": 0.2826
+        "awayWin": 0.2752
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1654.0,
-        "homeDaysRest": 59.15,
+        "homeDaysRest": 51.0,
         "awayDaysRest": 53.21,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 2.01,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 1.86,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -3620,9 +3577,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2977,
-        "draw": 0.2584,
-        "awayWin": 0.4439
+        "homeWin": 0.2968,
+        "draw": 0.2582,
+        "awayWin": 0.4449
       },
       "context": {
         "homeElo": 1554.0,
@@ -3663,9 +3620,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3427,
-        "draw": 0.3068,
-        "awayWin": 0.3504
+        "homeWin": 0.3422,
+        "draw": 0.3067,
+        "awayWin": 0.351
       },
       "context": {
         "homeElo": 1597.0,
@@ -3706,9 +3663,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3757,
+        "homeWin": 0.375,
         "draw": 0.2995,
-        "awayWin": 0.3247
+        "awayWin": 0.3255
       },
       "context": {
         "homeElo": 1559.0,
@@ -3749,9 +3706,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.516,
-        "draw": 0.2965,
-        "awayWin": 0.1874
+        "homeWin": 0.5154,
+        "draw": 0.2967,
+        "awayWin": 0.1879
       },
       "context": {
         "homeElo": 1520.0,
@@ -3792,9 +3749,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.083,
-        "draw": 0.1645,
-        "awayWin": 0.7525
+        "homeWin": 0.0827,
+        "draw": 0.1642,
+        "awayWin": 0.7531
       },
       "context": {
         "homeElo": 1423.0,
@@ -3835,9 +3792,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3315,
-        "draw": 0.2637,
-        "awayWin": 0.4048
+        "homeWin": 0.3307,
+        "draw": 0.2635,
+        "awayWin": 0.4058
       },
       "context": {
         "homeElo": 1579.0,
@@ -3878,19 +3835,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4271,
-        "draw": 0.2465,
-        "awayWin": 0.3264
+        "homeWin": 0.434,
+        "draw": 0.2468,
+        "awayWin": 0.3191
       },
       "context": {
         "homeElo": 1628.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 53.31,
-        "awayDaysRest": 60.1,
+        "awayDaysRest": 51.0,
         "homeLast5Xg": 1.41,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 1.29,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -3921,9 +3878,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2188,
-        "draw": 0.2431,
-        "awayWin": 0.5382
+        "homeWin": 0.218,
+        "draw": 0.2427,
+        "awayWin": 0.5393
       },
       "context": {
         "homeElo": 1558.0,
@@ -3964,9 +3921,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5129,
-        "draw": 0.25,
-        "awayWin": 0.2372
+        "homeWin": 0.512,
+        "draw": 0.2501,
+        "awayWin": 0.2379
       },
       "context": {
         "homeElo": 1654.0,
@@ -4007,9 +3964,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.67,
-        "draw": 0.2193,
-        "awayWin": 0.1106
+        "homeWin": 0.6693,
+        "draw": 0.2197,
+        "awayWin": 0.111
       },
       "context": {
         "homeElo": 1814.0,
@@ -4050,9 +4007,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7114,
-        "draw": 0.1738,
-        "awayWin": 0.1148
+        "homeWin": 0.71,
+        "draw": 0.1744,
+        "awayWin": 0.1156
       },
       "context": {
         "homeElo": 1645.0,
@@ -4093,9 +4050,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5345,
-        "draw": 0.2523,
-        "awayWin": 0.2132
+        "homeWin": 0.5337,
+        "draw": 0.2525,
+        "awayWin": 0.2138
       },
       "context": {
         "homeElo": 1676.0,
@@ -4136,18 +4093,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.739,
-        "draw": 0.1563,
-        "awayWin": 0.1047
+        "homeWin": 0.7292,
+        "draw": 0.1612,
+        "awayWin": 0.1097
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1423.0,
-        "homeDaysRest": 69.9,
+        "homeDaysRest": 60.79,
         "awayDaysRest": 62.04,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 0.85,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 1.97,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -4179,19 +4136,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4028,
-        "draw": 0.2732,
-        "awayWin": 0.324
+        "homeWin": 0.3921,
+        "draw": 0.2752,
+        "awayWin": 0.3326
       },
       "context": {
         "homeElo": 1614.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 63.0,
-        "awayDaysRest": 68.94,
+        "awayDaysRest": 60.79,
         "homeLast5Xg": 1.91,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 0.95,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -4222,9 +4179,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4615,
-        "draw": 0.2849,
-        "awayWin": 0.2536
+        "homeWin": 0.4606,
+        "draw": 0.285,
+        "awayWin": 0.2544
       },
       "context": {
         "homeElo": 1700.0,
@@ -4265,9 +4222,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6091,
-        "draw": 0.2163,
-        "awayWin": 0.1747
+        "homeWin": 0.6082,
+        "draw": 0.2165,
+        "awayWin": 0.1753
       },
       "context": {
         "homeElo": 1744.0,
@@ -4308,9 +4265,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.409,
+        "homeWin": 0.4081,
         "draw": 0.2705,
-        "awayWin": 0.3205
+        "awayWin": 0.3214
       },
       "context": {
         "homeElo": 1571.0,
@@ -4351,9 +4308,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3605,
+        "homeWin": 0.3598,
         "draw": 0.321,
-        "awayWin": 0.3185
+        "awayWin": 0.3192
       },
       "context": {
         "homeElo": 1530.0,
@@ -4394,19 +4351,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4299,
-        "draw": 0.2432,
-        "awayWin": 0.3269
+        "homeWin": 0.4455,
+        "draw": 0.2439,
+        "awayWin": 0.3106
       },
       "context": {
-        "homeElo": 1654.0,
-        "awayElo": 1634.0,
-        "homeDaysRest": 75.94,
-        "awayDaysRest": 76.9,
+        "homeElo": 1666.0,
+        "awayElo": 1622.0,
+        "homeDaysRest": 67.79,
+        "awayDaysRest": 67.79,
         "homeLast5Xg": 2.19,
-        "awayLast5Xg": 1.59,
-        "homeLast5Xga": 1.22,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xg": 1.83,
+        "homeLast5Xga": 1.32,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -4437,9 +4394,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2331,
-        "draw": 0.2389,
-        "awayWin": 0.528
+        "homeWin": 0.233,
+        "draw": 0.2388,
+        "awayWin": 0.5282
       },
       "context": {
         "homeElo": 1461.0,
@@ -4480,9 +4437,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4119,
+        "homeWin": 0.4111,
         "draw": 0.2923,
-        "awayWin": 0.2958
+        "awayWin": 0.2966
       },
       "context": {
         "homeElo": 1554.0,
@@ -4523,9 +4480,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3797,
+        "homeWin": 0.3789,
         "draw": 0.3045,
-        "awayWin": 0.3158
+        "awayWin": 0.3166
       },
       "context": {
         "homeElo": 1597.0,
@@ -4566,9 +4523,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3385,
-        "draw": 0.3013,
-        "awayWin": 0.3602
+        "homeWin": 0.338,
+        "draw": 0.3012,
+        "awayWin": 0.3608
       },
       "context": {
         "homeElo": 1559.0,
@@ -4609,9 +4566,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2904,
-        "draw": 0.2888,
-        "awayWin": 0.4208
+        "homeWin": 0.2896,
+        "draw": 0.2886,
+        "awayWin": 0.4218
       },
       "context": {
         "homeElo": 1520.0,
@@ -4652,9 +4609,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1573,
-        "draw": 0.2115,
-        "awayWin": 0.6312
+        "homeWin": 0.1568,
+        "draw": 0.2112,
+        "awayWin": 0.632
       },
       "context": {
         "homeElo": 1423.0,
@@ -4695,9 +4652,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2038,
-        "draw": 0.2498,
-        "awayWin": 0.5463
+        "homeWin": 0.2032,
+        "draw": 0.2495,
+        "awayWin": 0.5473
       },
       "context": {
         "homeElo": 1579.0,
@@ -4738,9 +4695,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4104,
+        "homeWin": 0.4096,
         "draw": 0.2582,
-        "awayWin": 0.3314
+        "awayWin": 0.3322
       },
       "context": {
         "homeElo": 1628.0,
@@ -4781,9 +4738,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2809,
-        "draw": 0.2624,
-        "awayWin": 0.4567
+        "homeWin": 0.2802,
+        "draw": 0.2622,
+        "awayWin": 0.4575
       },
       "context": {
         "homeElo": 1558.0,
@@ -4824,9 +4781,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4558,
-        "draw": 0.2645,
-        "awayWin": 0.2797
+        "homeWin": 0.4549,
+        "draw": 0.2646,
+        "awayWin": 0.2805
       },
       "context": {
         "homeElo": 1654.0,
@@ -4867,9 +4824,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7153,
-        "draw": 0.1877,
-        "awayWin": 0.097
+        "homeWin": 0.7146,
+        "draw": 0.1881,
+        "awayWin": 0.0974
       },
       "context": {
         "homeElo": 1814.0,
@@ -4910,9 +4867,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7323,
-        "draw": 0.1644,
-        "awayWin": 0.1033
+        "homeWin": 0.7314,
+        "draw": 0.1648,
+        "awayWin": 0.1038
       },
       "context": {
         "homeElo": 1645.0,
@@ -4953,9 +4910,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5484,
-        "draw": 0.2593,
-        "awayWin": 0.1924
+        "homeWin": 0.5476,
+        "draw": 0.2595,
+        "awayWin": 0.193
       },
       "context": {
         "homeElo": 1676.0,
@@ -4996,18 +4953,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7178,
-        "draw": 0.1656,
-        "awayWin": 0.1166
+        "homeWin": 0.7071,
+        "draw": 0.1706,
+        "awayWin": 0.1223
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1461.0,
-        "homeDaysRest": 81.1,
+        "homeDaysRest": 72.0,
         "awayDaysRest": 74.21,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 1.2,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 2.25,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -5039,9 +4996,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3512,
-        "draw": 0.314,
-        "awayWin": 0.3348
+        "homeWin": 0.3503,
+        "draw": 0.3139,
+        "awayWin": 0.3358
       },
       "context": {
         "homeElo": 1614.0,
@@ -5082,19 +5039,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5288,
-        "draw": 0.2388,
-        "awayWin": 0.2324
+        "homeWin": 0.5167,
+        "draw": 0.2427,
+        "awayWin": 0.2406
       },
       "context": {
         "homeElo": 1700.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 74.1,
-        "awayDaysRest": 80.15,
+        "awayDaysRest": 72.0,
         "homeLast5Xg": 1.73,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 1.92,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -5125,9 +5082,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6569,
-        "draw": 0.2146,
-        "awayWin": 0.1285
+        "homeWin": 0.6563,
+        "draw": 0.2148,
+        "awayWin": 0.1289
       },
       "context": {
         "homeElo": 1744.0,
@@ -5168,9 +5125,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3618,
+        "homeWin": 0.3609,
         "draw": 0.277,
-        "awayWin": 0.3612
+        "awayWin": 0.3622
       },
       "context": {
         "homeElo": 1571.0,
@@ -5211,9 +5168,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3455,
-        "draw": 0.2869,
-        "awayWin": 0.3676
+        "homeWin": 0.3447,
+        "draw": 0.2868,
+        "awayWin": 0.3685
       },
       "context": {
         "homeElo": 1530.0,
@@ -5254,9 +5211,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3983,
+        "homeWin": 0.3974,
         "draw": 0.2631,
-        "awayWin": 0.3385
+        "awayWin": 0.3395
       },
       "context": {
         "homeElo": 1654.0,
@@ -5297,18 +5254,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3818,
-        "draw": 0.2888,
-        "awayWin": 0.3294
+        "homeWin": 0.3884,
+        "draw": 0.2898,
+        "awayWin": 0.3218
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1520.0,
-        "homeDaysRest": 89.94,
+        "homeDaysRest": 81.79,
         "awayDaysRest": 84.0,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 1.13,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 1.41,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -5340,18 +5297,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2485,
-        "draw": 0.2581,
-        "awayWin": 0.4934
+        "homeWin": 0.2414,
+        "draw": 0.2573,
+        "awayWin": 0.5013
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1814.0,
-        "homeDaysRest": 90.9,
+        "homeDaysRest": 81.79,
         "awayDaysRest": 82.94,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 1.99,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 1.86,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -5383,9 +5340,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1025,
-        "draw": 0.1632,
-        "awayWin": 0.7343
+        "homeWin": 0.1024,
+        "draw": 0.1631,
+        "awayWin": 0.7345
       },
       "context": {
         "homeElo": 1461.0,
@@ -5426,9 +5383,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3938,
+        "homeWin": 0.393,
         "draw": 0.2837,
-        "awayWin": 0.3225
+        "awayWin": 0.3233
       },
       "context": {
         "homeElo": 1554.0,
@@ -5469,9 +5426,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3463,
-        "draw": 0.2891,
-        "awayWin": 0.3645
+        "homeWin": 0.3454,
+        "draw": 0.289,
+        "awayWin": 0.3656
       },
       "context": {
         "homeElo": 1614.0,
@@ -5512,9 +5469,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7892,
-        "draw": 0.1374,
-        "awayWin": 0.0735
+        "homeWin": 0.7882,
+        "draw": 0.1379,
+        "awayWin": 0.074
       },
       "context": {
         "homeElo": 1700.0,
@@ -5555,9 +5512,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4544,
+        "homeWin": 0.4536,
         "draw": 0.2733,
-        "awayWin": 0.2723
+        "awayWin": 0.2731
       },
       "context": {
         "homeElo": 1579.0,
@@ -5598,9 +5555,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2857,
-        "draw": 0.2874,
-        "awayWin": 0.427
+        "homeWin": 0.2849,
+        "draw": 0.2872,
+        "awayWin": 0.4279
       },
       "context": {
         "homeElo": 1530.0,
@@ -5641,9 +5598,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.413,
+        "homeWin": 0.4122,
         "draw": 0.2823,
-        "awayWin": 0.3047
+        "awayWin": 0.3055
       },
       "context": {
         "homeElo": 1558.0,
@@ -5684,9 +5641,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6781,
-        "draw": 0.2208,
-        "awayWin": 0.1011
+        "homeWin": 0.6774,
+        "draw": 0.2212,
+        "awayWin": 0.1014
       },
       "context": {
         "homeElo": 1814.0,
@@ -5727,9 +5684,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4825,
-        "draw": 0.2537,
-        "awayWin": 0.2638
+        "homeWin": 0.4817,
+        "draw": 0.2538,
+        "awayWin": 0.2645
       },
       "context": {
         "homeElo": 1645.0,
@@ -5770,9 +5727,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7266,
-        "draw": 0.1715,
-        "awayWin": 0.1018
+        "homeWin": 0.7252,
+        "draw": 0.1722,
+        "awayWin": 0.1026
       },
       "context": {
         "homeElo": 1676.0,
@@ -5813,9 +5770,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3878,
+        "homeWin": 0.3871,
         "draw": 0.2933,
-        "awayWin": 0.3188
+        "awayWin": 0.3196
       },
       "context": {
         "homeElo": 1597.0,
@@ -5856,9 +5813,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2535,
-        "draw": 0.2719,
-        "awayWin": 0.4746
+        "homeWin": 0.2529,
+        "draw": 0.2717,
+        "awayWin": 0.4753
       },
       "context": {
         "homeElo": 1559.0,
@@ -5899,19 +5856,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4363,
-        "draw": 0.2764,
-        "awayWin": 0.2873
+        "homeWin": 0.4423,
+        "draw": 0.2765,
+        "awayWin": 0.2812
       },
       "context": {
         "homeElo": 1520.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 91.0,
-        "awayDaysRest": 97.9,
+        "awayDaysRest": 88.79,
         "homeLast5Xg": 1.13,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 1.41,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -5942,9 +5899,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2862,
-        "draw": 0.2499,
-        "awayWin": 0.4638
+        "homeWin": 0.2856,
+        "draw": 0.2498,
+        "awayWin": 0.4646
       },
       "context": {
         "homeElo": 1423.0,
@@ -5985,9 +5942,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6618,
-        "draw": 0.1945,
-        "awayWin": 0.1437
+        "homeWin": 0.6611,
+        "draw": 0.1947,
+        "awayWin": 0.1442
       },
       "context": {
         "homeElo": 1744.0,
@@ -6028,9 +5985,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4378,
+        "homeWin": 0.4373,
         "draw": 0.2728,
-        "awayWin": 0.2894
+        "awayWin": 0.2898
       },
       "context": {
         "homeElo": 1628.0,
@@ -6071,19 +6028,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.363,
-        "draw": 0.2735,
-        "awayWin": 0.3635
+        "homeWin": 0.353,
+        "draw": 0.2749,
+        "awayWin": 0.3721
       },
       "context": {
         "homeElo": 1571.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 90.04,
-        "awayDaysRest": 96.94,
+        "awayDaysRest": 88.79,
         "homeLast5Xg": 1.79,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 1.56,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -6114,9 +6071,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2441,
-        "draw": 0.2481,
-        "awayWin": 0.5078
+        "homeWin": 0.2433,
+        "draw": 0.2478,
+        "awayWin": 0.509
       },
       "context": {
         "homeElo": 1654.0,
@@ -6157,18 +6114,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.376,
-        "draw": 0.266,
-        "awayWin": 0.358
+        "homeWin": 0.3832,
+        "draw": 0.2672,
+        "awayWin": 0.3497
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1676.0,
-        "homeDaysRest": 117.9,
+        "homeDaysRest": 109.75,
         "awayDaysRest": 111.0,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 2.13,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 1.13,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -6200,18 +6157,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5319,
-        "draw": 0.2473,
-        "awayWin": 0.2208
+        "homeWin": 0.5218,
+        "draw": 0.2507,
+        "awayWin": 0.2275
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1559.0,
-        "homeDaysRest": 118.85,
+        "homeDaysRest": 109.75,
         "awayDaysRest": 111.96,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 1.29,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 2.12,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -6244,8 +6201,8 @@
       },
       "probabilities": {
         "homeWin": 0.0922,
-        "draw": 0.1743,
-        "awayWin": 0.7335
+        "draw": 0.1742,
+        "awayWin": 0.7336
       },
       "context": {
         "homeElo": 1461.0,
@@ -6286,9 +6243,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3831,
-        "draw": 0.2894,
-        "awayWin": 0.3275
+        "homeWin": 0.3824,
+        "draw": 0.2893,
+        "awayWin": 0.3283
       },
       "context": {
         "homeElo": 1554.0,
@@ -6329,9 +6286,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4453,
-        "draw": 0.2887,
-        "awayWin": 0.266
+        "homeWin": 0.4443,
+        "draw": 0.2888,
+        "awayWin": 0.2669
       },
       "context": {
         "homeElo": 1614.0,
@@ -6372,9 +6329,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5259,
-        "draw": 0.2422,
-        "awayWin": 0.2319
+        "homeWin": 0.5248,
+        "draw": 0.2424,
+        "awayWin": 0.2328
       },
       "context": {
         "homeElo": 1700.0,
@@ -6415,9 +6372,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3402,
-        "draw": 0.288,
-        "awayWin": 0.3718
+        "homeWin": 0.3394,
+        "draw": 0.2879,
+        "awayWin": 0.3727
       },
       "context": {
         "homeElo": 1579.0,
@@ -6458,9 +6415,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5556,
-        "draw": 0.2522,
-        "awayWin": 0.1921
+        "homeWin": 0.5546,
+        "draw": 0.2526,
+        "awayWin": 0.1929
       },
       "context": {
         "homeElo": 1530.0,
@@ -6501,9 +6458,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3446,
-        "draw": 0.267,
-        "awayWin": 0.3885
+        "homeWin": 0.3437,
+        "draw": 0.2668,
+        "awayWin": 0.3895
       },
       "context": {
         "homeElo": 1558.0,
@@ -6544,19 +6501,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6194,
-        "draw": 0.2261,
-        "awayWin": 0.1545
+        "homeWin": 0.608,
+        "draw": 0.2313,
+        "awayWin": 0.1607
       },
       "context": {
         "homeElo": 1814.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 117.9,
-        "awayDaysRest": 124.9,
+        "awayDaysRest": 116.75,
         "homeLast5Xg": 1.99,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 1.86,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -6587,9 +6544,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4584,
+        "homeWin": 0.4579,
         "draw": 0.2703,
-        "awayWin": 0.2713
+        "awayWin": 0.2717
       },
       "context": {
         "homeElo": 1645.0,
@@ -6630,19 +6587,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4751,
-        "draw": 0.2499,
-        "awayWin": 0.275
+        "homeWin": 0.4816,
+        "draw": 0.2497,
+        "awayWin": 0.2687
       },
       "context": {
         "homeElo": 1676.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 118.0,
-        "awayDaysRest": 125.85,
+        "awayDaysRest": 116.75,
         "homeLast5Xg": 2.13,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 1.13,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -6673,9 +6630,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3607,
-        "draw": 0.2916,
-        "awayWin": 0.3477
+        "homeWin": 0.3599,
+        "draw": 0.2915,
+        "awayWin": 0.3486
       },
       "context": {
         "homeElo": 1597.0,
@@ -6716,9 +6673,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4173,
+        "homeWin": 0.4166,
         "draw": 0.31,
-        "awayWin": 0.2727
+        "awayWin": 0.2734
       },
       "context": {
         "homeElo": 1559.0,
@@ -6759,9 +6716,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.677,
-        "draw": 0.206,
-        "awayWin": 0.117
+        "homeWin": 0.6756,
+        "draw": 0.2066,
+        "awayWin": 0.1178
       },
       "context": {
         "homeElo": 1520.0,
@@ -6802,9 +6759,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2277,
-        "draw": 0.2273,
-        "awayWin": 0.545
+        "homeWin": 0.2271,
+        "draw": 0.2271,
+        "awayWin": 0.5458
       },
       "context": {
         "homeElo": 1423.0,
@@ -6845,9 +6802,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7164,
-        "draw": 0.1758,
-        "awayWin": 0.1078
+        "homeWin": 0.7157,
+        "draw": 0.1761,
+        "awayWin": 0.1082
       },
       "context": {
         "homeElo": 1744.0,
@@ -6888,9 +6845,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4915,
-        "draw": 0.2537,
-        "awayWin": 0.2547
+        "homeWin": 0.4908,
+        "draw": 0.2538,
+        "awayWin": 0.2554
       },
       "context": {
         "homeElo": 1628.0,
@@ -6931,9 +6888,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2799,
-        "draw": 0.2732,
-        "awayWin": 0.4468
+        "homeWin": 0.2793,
+        "draw": 0.2731,
+        "awayWin": 0.4476
       },
       "context": {
         "homeElo": 1571.0,
@@ -6974,9 +6931,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2148,
-        "draw": 0.2648,
-        "awayWin": 0.5204
+        "homeWin": 0.2142,
+        "draw": 0.2645,
+        "awayWin": 0.5213
       },
       "context": {
         "homeElo": 1654.0,
@@ -7017,18 +6974,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6968,
-        "draw": 0.178,
-        "awayWin": 0.1252
+        "homeWin": 0.702,
+        "draw": 0.1765,
+        "awayWin": 0.1215
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1461.0,
-        "homeDaysRest": 131.9,
+        "homeDaysRest": 123.75,
         "awayDaysRest": 125.96,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 1.2,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 2.25,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -7060,9 +7017,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.529,
-        "draw": 0.2571,
-        "awayWin": 0.2138
+        "homeWin": 0.5283,
+        "draw": 0.2573,
+        "awayWin": 0.2145
       },
       "context": {
         "homeElo": 1645.0,
@@ -7103,18 +7060,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2833,
-        "draw": 0.2408,
-        "awayWin": 0.4759
+        "homeWin": 0.275,
+        "draw": 0.2403,
+        "awayWin": 0.4847
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1744.0,
-        "homeDaysRest": 132.85,
+        "homeDaysRest": 123.75,
         "awayDaysRest": 125.96,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 1.93,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 1.05,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -7146,9 +7103,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2875,
-        "draw": 0.2929,
-        "awayWin": 0.4196
+        "homeWin": 0.2868,
+        "draw": 0.2927,
+        "awayWin": 0.4205
       },
       "context": {
         "homeElo": 1597.0,
@@ -7189,9 +7146,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3156,
-        "draw": 0.2792,
-        "awayWin": 0.4051
+        "homeWin": 0.3148,
+        "draw": 0.2791,
+        "awayWin": 0.4061
       },
       "context": {
         "homeElo": 1614.0,
@@ -7232,9 +7189,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5057,
-        "draw": 0.2436,
-        "awayWin": 0.2507
+        "homeWin": 0.5048,
+        "draw": 0.2437,
+        "awayWin": 0.2514
       },
       "context": {
         "homeElo": 1579.0,
@@ -7275,9 +7232,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.7133,
-        "draw": 0.1726,
-        "awayWin": 0.1141
+        "homeWin": 0.7124,
+        "draw": 0.173,
+        "awayWin": 0.1146
       },
       "context": {
         "homeElo": 1628.0,
@@ -7318,9 +7275,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.449,
-        "draw": 0.3005,
-        "awayWin": 0.2505
+        "homeWin": 0.4483,
+        "draw": 0.3006,
+        "awayWin": 0.2511
       },
       "context": {
         "homeElo": 1571.0,
@@ -7361,9 +7318,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3205,
-        "draw": 0.3007,
-        "awayWin": 0.3788
+        "homeWin": 0.3198,
+        "draw": 0.3006,
+        "awayWin": 0.3796
       },
       "context": {
         "homeElo": 1558.0,
@@ -7404,9 +7361,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6633,
-        "draw": 0.2146,
-        "awayWin": 0.1221
+        "homeWin": 0.6626,
+        "draw": 0.2149,
+        "awayWin": 0.1225
       },
       "context": {
         "homeElo": 1814.0,
@@ -7447,9 +7404,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.522,
-        "draw": 0.2639,
-        "awayWin": 0.2141
+        "homeWin": 0.5212,
+        "draw": 0.2641,
+        "awayWin": 0.2147
       },
       "context": {
         "homeElo": 1676.0,
@@ -7490,9 +7447,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2465,
-        "draw": 0.2329,
-        "awayWin": 0.5206
+        "homeWin": 0.2464,
+        "draw": 0.2328,
+        "awayWin": 0.5208
       },
       "context": {
         "homeElo": 1461.0,
@@ -7533,19 +7490,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.318,
-        "draw": 0.2567,
-        "awayWin": 0.4253
+        "homeWin": 0.3084,
+        "draw": 0.257,
+        "awayWin": 0.4345
       },
       "context": {
         "homeElo": 1554.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 132.0,
-        "awayDaysRest": 138.9,
+        "awayDaysRest": 130.75,
         "homeLast5Xg": 1.04,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 1.56,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -7576,9 +7533,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3906,
+        "homeWin": 0.3899,
         "draw": 0.3078,
-        "awayWin": 0.3016
+        "awayWin": 0.3023
       },
       "context": {
         "homeElo": 1559.0,
@@ -7619,9 +7576,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4639,
-        "draw": 0.2864,
-        "awayWin": 0.2497
+        "homeWin": 0.4631,
+        "draw": 0.2865,
+        "awayWin": 0.2504
       },
       "context": {
         "homeElo": 1520.0,
@@ -7662,9 +7619,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2068,
-        "draw": 0.2443,
-        "awayWin": 0.5489
+        "homeWin": 0.2065,
+        "draw": 0.2441,
+        "awayWin": 0.5494
       },
       "context": {
         "homeElo": 1423.0,
@@ -7705,19 +7662,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5232,
-        "draw": 0.2344,
-        "awayWin": 0.2425
+        "homeWin": 0.5295,
+        "draw": 0.2338,
+        "awayWin": 0.2367
       },
       "context": {
         "homeElo": 1700.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 132.85,
-        "awayDaysRest": 139.85,
+        "awayDaysRest": 130.75,
         "homeLast5Xg": 1.73,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 1.92,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -7748,9 +7705,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5861,
-        "draw": 0.2241,
-        "awayWin": 0.1898
+        "homeWin": 0.5853,
+        "draw": 0.2243,
+        "awayWin": 0.1904
       },
       "context": {
         "homeElo": 1744.0,
@@ -7791,9 +7748,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3035,
-        "draw": 0.289,
-        "awayWin": 0.4074
+        "homeWin": 0.3027,
+        "draw": 0.2889,
+        "awayWin": 0.4084
       },
       "context": {
         "homeElo": 1530.0,
@@ -7834,9 +7791,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4489,
+        "homeWin": 0.448,
         "draw": 0.2543,
-        "awayWin": 0.2968
+        "awayWin": 0.2977
       },
       "context": {
         "homeElo": 1654.0,
@@ -7877,19 +7834,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4569,
-        "draw": 0.2503,
-        "awayWin": 0.2928
+        "homeWin": 0.4455,
+        "draw": 0.253,
+        "awayWin": 0.3015
       },
       "context": {
         "homeElo": 1645.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 140.06,
-        "awayDaysRest": 145.9,
+        "awayDaysRest": 137.75,
         "homeLast5Xg": 1.85,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 2.27,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -7920,9 +7877,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5618,
-        "draw": 0.2626,
-        "awayWin": 0.1756
+        "homeWin": 0.5611,
+        "draw": 0.2628,
+        "awayWin": 0.1761
       },
       "context": {
         "homeElo": 1676.0,
@@ -7963,9 +7920,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2949,
-        "draw": 0.3206,
-        "awayWin": 0.3846
+        "homeWin": 0.2942,
+        "draw": 0.3204,
+        "awayWin": 0.3854
       },
       "context": {
         "homeElo": 1597.0,
@@ -8006,9 +7963,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5945,
-        "draw": 0.232,
-        "awayWin": 0.1735
+        "homeWin": 0.5934,
+        "draw": 0.2324,
+        "awayWin": 0.1742
       },
       "context": {
         "homeElo": 1559.0,
@@ -8049,9 +8006,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2221,
-        "draw": 0.2837,
-        "awayWin": 0.4943
+        "homeWin": 0.2213,
+        "draw": 0.2833,
+        "awayWin": 0.4954
       },
       "context": {
         "homeElo": 1614.0,
@@ -8092,9 +8049,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5108,
+        "homeWin": 0.5102,
         "draw": 0.2457,
-        "awayWin": 0.2436
+        "awayWin": 0.2441
       },
       "context": {
         "homeElo": 1744.0,
@@ -8135,9 +8092,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6918,
-        "draw": 0.1818,
-        "awayWin": 0.1264
+        "homeWin": 0.6903,
+        "draw": 0.1824,
+        "awayWin": 0.1273
       },
       "context": {
         "homeElo": 1628.0,
@@ -8178,9 +8135,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4701,
-        "draw": 0.27,
-        "awayWin": 0.2599
+        "homeWin": 0.4693,
+        "draw": 0.2701,
+        "awayWin": 0.2606
       },
       "context": {
         "homeElo": 1571.0,
@@ -8221,19 +8178,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3582,
-        "draw": 0.256,
-        "awayWin": 0.3857
+        "homeWin": 0.3647,
+        "draw": 0.2572,
+        "awayWin": 0.3781
       },
       "context": {
         "homeElo": 1558.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 139.85,
-        "awayDaysRest": 146.85,
+        "awayDaysRest": 137.75,
         "homeLast5Xg": 1.3,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 1.08,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -8264,9 +8221,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6476,
-        "draw": 0.2276,
-        "awayWin": 0.1247
+        "homeWin": 0.6469,
+        "draw": 0.2279,
+        "awayWin": 0.1252
       },
       "context": {
         "homeElo": 1814.0,
@@ -8307,18 +8264,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4359,
-        "draw": 0.2522,
-        "awayWin": 0.3119
+        "homeWin": 0.4433,
+        "draw": 0.2527,
+        "awayWin": 0.304
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1628.0,
-        "homeDaysRest": 152.9,
+        "homeDaysRest": 144.75,
         "awayDaysRest": 147.06,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 1.41,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 1.29,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -8350,18 +8307,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5186,
-        "draw": 0.2546,
-        "awayWin": 0.2268
+        "homeWin": 0.5087,
+        "draw": 0.2579,
+        "awayWin": 0.2334
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1597.0,
-        "homeDaysRest": 153.85,
+        "homeDaysRest": 144.75,
         "awayDaysRest": 146.0,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 1.76,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 1.66,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -8393,9 +8350,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2594,
-        "draw": 0.2489,
-        "awayWin": 0.4917
+        "homeWin": 0.2593,
+        "draw": 0.2488,
+        "awayWin": 0.4919
       },
       "context": {
         "homeElo": 1461.0,
@@ -8436,9 +8393,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2685,
-        "draw": 0.2638,
-        "awayWin": 0.4677
+        "homeWin": 0.2678,
+        "draw": 0.2636,
+        "awayWin": 0.4686
       },
       "context": {
         "homeElo": 1554.0,
@@ -8479,9 +8436,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5037,
-        "draw": 0.2916,
-        "awayWin": 0.2047
+        "homeWin": 0.503,
+        "draw": 0.2918,
+        "awayWin": 0.2052
       },
       "context": {
         "homeElo": 1520.0,
@@ -8522,9 +8479,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.0919,
-        "draw": 0.1537,
-        "awayWin": 0.7544
+        "homeWin": 0.0915,
+        "draw": 0.1534,
+        "awayWin": 0.7551
       },
       "context": {
         "homeElo": 1423.0,
@@ -8565,9 +8522,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5028,
-        "draw": 0.2479,
-        "awayWin": 0.2493
+        "homeWin": 0.5017,
+        "draw": 0.2481,
+        "awayWin": 0.2503
       },
       "context": {
         "homeElo": 1700.0,
@@ -8608,9 +8565,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3957,
+        "homeWin": 0.3951,
         "draw": 0.2725,
-        "awayWin": 0.3318
+        "awayWin": 0.3324
       },
       "context": {
         "homeElo": 1579.0,
@@ -8651,9 +8608,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3273,
-        "draw": 0.2967,
-        "awayWin": 0.376
+        "homeWin": 0.3266,
+        "draw": 0.2966,
+        "awayWin": 0.3769
       },
       "context": {
         "homeElo": 1530.0,
@@ -8694,19 +8651,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3919,
-        "draw": 0.2532,
-        "awayWin": 0.3549
+        "homeWin": 0.3985,
+        "draw": 0.254,
+        "awayWin": 0.3475
       },
       "context": {
         "homeElo": 1654.0,
-        "awayElo": 1634.0,
+        "awayElo": 1622.0,
         "homeDaysRest": 154.96,
-        "awayDaysRest": 161.85,
+        "awayDaysRest": 152.75,
         "homeLast5Xg": 2.01,
-        "awayLast5Xg": 1.59,
+        "awayLast5Xg": 1.83,
         "homeLast5Xga": 1.86,
-        "awayLast5Xga": 1.83,
+        "awayLast5Xga": 1.6,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -8737,9 +8694,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3983,
+        "homeWin": 0.3976,
         "draw": 0.2918,
-        "awayWin": 0.3099
+        "awayWin": 0.3106
       },
       "context": {
         "homeElo": 1645.0,
@@ -8780,9 +8737,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3856,
-        "draw": 0.272,
-        "awayWin": 0.3424
+        "homeWin": 0.385,
+        "draw": 0.2719,
+        "awayWin": 0.3431
       },
       "context": {
         "homeElo": 1676.0,
@@ -8823,9 +8780,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1794,
-        "draw": 0.2744,
-        "awayWin": 0.5462
+        "homeWin": 0.1788,
+        "draw": 0.274,
+        "awayWin": 0.5471
       },
       "context": {
         "homeElo": 1597.0,
@@ -8866,9 +8823,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5721,
-        "draw": 0.2395,
-        "awayWin": 0.1884
+        "homeWin": 0.5705,
+        "draw": 0.24,
+        "awayWin": 0.1895
       },
       "context": {
         "homeElo": 1559.0,
@@ -8909,9 +8866,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4861,
-        "draw": 0.2929,
-        "awayWin": 0.2209
+        "homeWin": 0.4852,
+        "draw": 0.2931,
+        "awayWin": 0.2217
       },
       "context": {
         "homeElo": 1614.0,
@@ -8952,19 +8909,19 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6126,
-        "draw": 0.2128,
-        "awayWin": 0.1746
+        "homeWin": 0.6008,
+        "draw": 0.2176,
+        "awayWin": 0.1816
       },
       "context": {
         "homeElo": 1744.0,
-        "awayElo": 1654.0,
+        "awayElo": 1666.0,
         "homeDaysRest": 154.96,
-        "awayDaysRest": 160.9,
+        "awayDaysRest": 152.75,
         "homeLast5Xg": 1.93,
         "awayLast5Xg": 2.19,
         "homeLast5Xga": 1.05,
-        "awayLast5Xga": 1.22,
+        "awayLast5Xga": 1.32,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -8995,9 +8952,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5499,
-        "draw": 0.2367,
-        "awayWin": 0.2134
+        "homeWin": 0.5491,
+        "draw": 0.2369,
+        "awayWin": 0.214
       },
       "context": {
         "homeElo": 1628.0,
@@ -9038,9 +8995,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.6307,
-        "draw": 0.2164,
-        "awayWin": 0.1529
+        "homeWin": 0.6297,
+        "draw": 0.2167,
+        "awayWin": 0.1536
       },
       "context": {
         "homeElo": 1571.0,
@@ -9081,9 +9038,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.414,
+        "homeWin": 0.4132,
         "draw": 0.2604,
-        "awayWin": 0.3256
+        "awayWin": 0.3264
       },
       "context": {
         "homeElo": 1558.0,
@@ -9124,9 +9081,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5521,
-        "draw": 0.2598,
-        "awayWin": 0.1882
+        "homeWin": 0.5513,
+        "draw": 0.26,
+        "awayWin": 0.1888
       },
       "context": {
         "homeElo": 1814.0,
@@ -9167,18 +9124,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4952,
-        "draw": 0.2501,
-        "awayWin": 0.2547
+        "homeWin": 0.5024,
+        "draw": 0.2498,
+        "awayWin": 0.2478
       },
       "context": {
-        "homeElo": 1654.0,
+        "homeElo": 1666.0,
         "awayElo": 1558.0,
-        "homeDaysRest": 167.94,
+        "homeDaysRest": 159.79,
         "awayDaysRest": 161.9,
         "homeLast5Xg": 2.19,
         "awayLast5Xg": 1.3,
-        "homeLast5Xga": 1.22,
+        "homeLast5Xga": 1.32,
         "awayLast5Xga": 1.08,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -9210,18 +9167,18 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4302,
-        "draw": 0.2468,
-        "awayWin": 0.3229
+        "homeWin": 0.4201,
+        "draw": 0.2486,
+        "awayWin": 0.3313
       },
       "context": {
-        "homeElo": 1634.0,
+        "homeElo": 1622.0,
         "awayElo": 1645.0,
-        "homeDaysRest": 168.9,
+        "homeDaysRest": 159.79,
         "awayDaysRest": 162.1,
-        "homeLast5Xg": 1.59,
+        "homeLast5Xg": 1.83,
         "awayLast5Xg": 1.85,
-        "homeLast5Xga": 1.83,
+        "homeLast5Xga": 1.6,
         "awayLast5Xga": 2.27,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
@@ -9253,9 +9210,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2568,
-        "draw": 0.259,
-        "awayWin": 0.4842
+        "homeWin": 0.2567,
+        "draw": 0.2589,
+        "awayWin": 0.4844
       },
       "context": {
         "homeElo": 1461.0,
@@ -9296,9 +9253,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.3276,
-        "draw": 0.281,
-        "awayWin": 0.3913
+        "homeWin": 0.3271,
+        "draw": 0.2809,
+        "awayWin": 0.392
       },
       "context": {
         "homeElo": 1554.0,
@@ -9339,9 +9296,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4395,
+        "homeWin": 0.4386,
         "draw": 0.2861,
-        "awayWin": 0.2744
+        "awayWin": 0.2752
       },
       "context": {
         "homeElo": 1520.0,
@@ -9382,9 +9339,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.2566,
-        "draw": 0.2684,
-        "awayWin": 0.475
+        "homeWin": 0.2561,
+        "draw": 0.2683,
+        "awayWin": 0.4757
       },
       "context": {
         "homeElo": 1423.0,
@@ -9425,9 +9382,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5525,
-        "draw": 0.2393,
-        "awayWin": 0.2083
+        "homeWin": 0.5514,
+        "draw": 0.2395,
+        "awayWin": 0.209
       },
       "context": {
         "homeElo": 1700.0,
@@ -9468,9 +9425,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4666,
-        "draw": 0.2667,
-        "awayWin": 0.2667
+        "homeWin": 0.4658,
+        "draw": 0.2668,
+        "awayWin": 0.2674
       },
       "context": {
         "homeElo": 1579.0,
@@ -9511,9 +9468,9 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.1796,
-        "draw": 0.2527,
-        "awayWin": 0.5676
+        "homeWin": 0.179,
+        "draw": 0.2523,
+        "awayWin": 0.5687
       },
       "context": {
         "homeElo": 1530.0,
@@ -9532,6 +9489,61 @@
   ],
   "postponedFixtures": [],
   "historicalMatches": [
+    {
+      "matchId": "26-27-prem-chelsea-vs-aston-villa",
+      "season": "2026-2027",
+      "gameweek": 16,
+      "kickoffTime": "2026-12-21T20:00:00+00:00",
+      "homeTeam": {
+        "id": 8,
+        "name": "Chelsea",
+        "shortName": "CHE",
+        "badgeSlug": "chelsea",
+        "badgePath": "/teams/chelsea.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 7,
+        "name": "Aston Villa",
+        "shortName": "AVL",
+        "badgeSlug": "aston-villa",
+        "badgePath": "/teams/aston-villa.football-logos.cc.png"
+      },
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "stats": {
+        "xg": {
+          "home": null,
+          "away": null
+        },
+        "shotsOnTarget": {
+          "home": null,
+          "away": null
+        },
+        "bigChances": {
+          "home": null,
+          "away": null
+        },
+        "possession": {
+          "home": null,
+          "away": null
+        }
+      },
+      "preMatch": {
+        "homeElo": 1634.0,
+        "awayElo": 1654.0,
+        "homeLast5Xg": 1.59,
+        "awayLast5Xg": 2.19
+      },
+      "probabilities": {
+        "homeWin": 0.4557,
+        "draw": 0.2406,
+        "awayWin": 0.3038
+      },
+      "predictionType": "pre_kickoff",
+      "matchUrl": "/matches/chelsea-vs-aston-villa/2w6q11#5795569"
+    },
     {
       "matchId": "26-27-prem-arsenal-vs-manchester-united",
       "season": "2026-2027",
