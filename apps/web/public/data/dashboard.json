@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-22T12:54:47.625635+00:00",
+  "generatedAtUtc": "2026-12-22T22:18:10.449300+00:00",
   "currentSeason": "2026-2027",
   "model": {
     "version": "model_v3",
@@ -3037,23 +3037,23 @@
       "predictionType": "pre_kickoff"
     },
     {
-      "matchId": "26-27-prem-arsenal-vs-liverpool",
+      "matchId": "26-27-prem-leeds-united-vs-afc-bournemouth",
       "season": "2026-2027",
       "gameweek": 24,
-      "kickoffTime": "2027-02-06T15:00:00+00:00",
+      "kickoffTime": "2027-02-05T20:00:00+00:00",
       "homeTeam": {
-        "id": 3,
-        "name": "Arsenal",
-        "shortName": "ARS",
-        "badgeSlug": "arsenal",
-        "badgePath": "/teams/arsenal.football-logos.cc.png"
+        "id": 2,
+        "name": "Leeds",
+        "shortName": "LEE",
+        "badgeSlug": "leeds-united",
+        "badgePath": "/teams/leeds-united.football-logos.cc.png"
       },
       "awayTeam": {
-        "id": 14,
-        "name": "Liverpool",
-        "shortName": "LIV",
-        "badgeSlug": "liverpool",
-        "badgePath": "/teams/liverpool.football-logos.cc.png"
+        "id": 91,
+        "name": "Bournemouth",
+        "shortName": "BOU",
+        "badgeSlug": "bournemouth",
+        "badgePath": "/teams/bournemouth.football-logos.cc.png"
       },
       "finished": false,
       "score": {
@@ -3061,19 +3061,62 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.5228,
-        "draw": 0.2624,
-        "awayWin": 0.2148
+        "homeWin": 0.426,
+        "draw": 0.2791,
+        "awayWin": 0.2949
       },
       "context": {
-        "homeElo": 1814.0,
-        "awayElo": 1700.0,
+        "homeElo": 1614.0,
+        "awayElo": 1654.0,
+        "homeDaysRest": 48.21,
+        "awayDaysRest": 48.21,
+        "homeLast5Xg": 1.91,
+        "awayLast5Xg": 2.01,
+        "homeLast5Xga": 0.95,
+        "awayLast5Xga": 1.86,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-ipswich-town-vs-tottenham-hotspur",
+      "season": "2026-2027",
+      "gameweek": 24,
+      "kickoffTime": "2027-02-06T12:30:00+00:00",
+      "homeTeam": {
+        "id": 40,
+        "name": "Ipswich Town",
+        "shortName": "IPS",
+        "badgeSlug": "ipswich",
+        "badgePath": "/teams/ipswich.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 6,
+        "name": "Spurs",
+        "shortName": "TOT",
+        "badgeSlug": "tottenham",
+        "badgePath": "/teams/tottenham.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.2402,
+        "draw": 0.2437,
+        "awayWin": 0.5161
+      },
+      "context": {
+        "homeElo": 1423.0,
+        "awayElo": 1558.0,
         "homeDaysRest": 47.94,
-        "awayDaysRest": 48.9,
-        "homeLast5Xg": 1.99,
-        "awayLast5Xg": 1.73,
-        "homeLast5Xga": 1.86,
-        "awayLast5Xga": 1.92,
+        "awayDaysRest": 48.79,
+        "homeLast5Xg": 0.85,
+        "awayLast5Xg": 1.3,
+        "homeLast5Xga": 1.97,
+        "awayLast5Xga": 1.08,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -3166,221 +3209,6 @@
       "predictionType": "pre_kickoff"
     },
     {
-      "matchId": "26-27-prem-everton-vs-newcastle-united",
-      "season": "2026-2027",
-      "gameweek": 24,
-      "kickoffTime": "2027-02-06T15:00:00+00:00",
-      "homeTeam": {
-        "id": 11,
-        "name": "Everton",
-        "shortName": "EVE",
-        "badgeSlug": "everton",
-        "badgePath": "/teams/everton.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 4,
-        "name": "Newcastle",
-        "shortName": "NEW",
-        "badgeSlug": "newcastle",
-        "badgePath": "/teams/newcastle.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.3351,
-        "draw": 0.2857,
-        "awayWin": 0.3793
-      },
-      "context": {
-        "homeElo": 1597.0,
-        "awayElo": 1628.0,
-        "homeDaysRest": 48.04,
-        "awayDaysRest": 49.1,
-        "homeLast5Xg": 1.76,
-        "awayLast5Xg": 1.41,
-        "homeLast5Xga": 1.66,
-        "awayLast5Xga": 1.29,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-fulham-vs-manchester-city",
-      "season": "2026-2027",
-      "gameweek": 24,
-      "kickoffTime": "2027-02-06T15:00:00+00:00",
-      "homeTeam": {
-        "id": 54,
-        "name": "Fulham",
-        "shortName": "FUL",
-        "badgeSlug": "fulham",
-        "badgePath": "/teams/fulham.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 43,
-        "name": "Man City",
-        "shortName": "MCI",
-        "badgeSlug": "manchester-city",
-        "badgePath": "/teams/manchester-city.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.1964,
-        "draw": 0.2493,
-        "awayWin": 0.5543
-      },
-      "context": {
-        "homeElo": 1559.0,
-        "awayElo": 1744.0,
-        "homeDaysRest": 49.0,
-        "awayDaysRest": 49.0,
-        "homeLast5Xg": 1.29,
-        "awayLast5Xg": 1.93,
-        "homeLast5Xga": 2.12,
-        "awayLast5Xga": 1.05,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-ipswich-town-vs-tottenham-hotspur",
-      "season": "2026-2027",
-      "gameweek": 24,
-      "kickoffTime": "2027-02-06T15:00:00+00:00",
-      "homeTeam": {
-        "id": 40,
-        "name": "Ipswich Town",
-        "shortName": "IPS",
-        "badgeSlug": "ipswich",
-        "badgePath": "/teams/ipswich.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 6,
-        "name": "Spurs",
-        "shortName": "TOT",
-        "badgeSlug": "tottenham",
-        "badgePath": "/teams/tottenham.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.2402,
-        "draw": 0.2437,
-        "awayWin": 0.5161
-      },
-      "context": {
-        "homeElo": 1423.0,
-        "awayElo": 1558.0,
-        "homeDaysRest": 48.04,
-        "awayDaysRest": 48.9,
-        "homeLast5Xg": 0.85,
-        "awayLast5Xg": 1.3,
-        "homeLast5Xga": 1.97,
-        "awayLast5Xga": 1.08,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-leeds-united-vs-afc-bournemouth",
-      "season": "2026-2027",
-      "gameweek": 24,
-      "kickoffTime": "2027-02-06T15:00:00+00:00",
-      "homeTeam": {
-        "id": 2,
-        "name": "Leeds",
-        "shortName": "LEE",
-        "badgeSlug": "leeds-united",
-        "badgePath": "/teams/leeds-united.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 91,
-        "name": "Bournemouth",
-        "shortName": "BOU",
-        "badgeSlug": "bournemouth",
-        "badgePath": "/teams/bournemouth.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.426,
-        "draw": 0.2791,
-        "awayWin": 0.2949
-      },
-      "context": {
-        "homeElo": 1614.0,
-        "awayElo": 1654.0,
-        "homeDaysRest": 49.0,
-        "awayDaysRest": 49.0,
-        "homeLast5Xg": 1.91,
-        "awayLast5Xg": 2.01,
-        "homeLast5Xga": 0.95,
-        "awayLast5Xga": 1.86,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-manchester-united-vs-chelsea",
-      "season": "2026-2027",
-      "gameweek": 24,
-      "kickoffTime": "2027-02-06T15:00:00+00:00",
-      "homeTeam": {
-        "id": 1,
-        "name": "Man Utd",
-        "shortName": "MUN",
-        "badgeSlug": "manchester-united",
-        "badgePath": "/teams/manchester-united.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 8,
-        "name": "Chelsea",
-        "shortName": "CHE",
-        "badgeSlug": "chelsea",
-        "badgePath": "/teams/chelsea.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.3874,
-        "draw": 0.2452,
-        "awayWin": 0.3674
-      },
-      "context": {
-        "homeElo": 1579.0,
-        "awayElo": 1622.0,
-        "homeDaysRest": 47.94,
-        "awayDaysRest": 46.79,
-        "homeLast5Xg": 2.03,
-        "awayLast5Xg": 1.69,
-        "homeLast5Xga": 1.7,
-        "awayLast5Xga": 1.59,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
       "matchId": "26-27-prem-nottingham-forest-vs-brentford",
       "season": "2026-2027",
       "gameweek": 24,
@@ -3467,10 +3295,182 @@
       "predictionType": "pre_kickoff"
     },
     {
+      "matchId": "26-27-prem-manchester-united-vs-chelsea",
+      "season": "2026-2027",
+      "gameweek": 24,
+      "kickoffTime": "2027-02-06T17:30:00+00:00",
+      "homeTeam": {
+        "id": 1,
+        "name": "Man Utd",
+        "shortName": "MUN",
+        "badgeSlug": "manchester-united",
+        "badgePath": "/teams/manchester-united.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 8,
+        "name": "Chelsea",
+        "shortName": "CHE",
+        "badgeSlug": "chelsea",
+        "badgePath": "/teams/chelsea.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.3874,
+        "draw": 0.2452,
+        "awayWin": 0.3674
+      },
+      "context": {
+        "homeElo": 1579.0,
+        "awayElo": 1622.0,
+        "homeDaysRest": 48.04,
+        "awayDaysRest": 46.9,
+        "homeLast5Xg": 2.03,
+        "awayLast5Xg": 1.69,
+        "homeLast5Xga": 1.7,
+        "awayLast5Xga": 1.59,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-everton-vs-newcastle-united",
+      "season": "2026-2027",
+      "gameweek": 24,
+      "kickoffTime": "2027-02-07T14:00:00+00:00",
+      "homeTeam": {
+        "id": 11,
+        "name": "Everton",
+        "shortName": "EVE",
+        "badgeSlug": "everton",
+        "badgePath": "/teams/everton.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 4,
+        "name": "Newcastle",
+        "shortName": "NEW",
+        "badgeSlug": "newcastle",
+        "badgePath": "/teams/newcastle.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.3351,
+        "draw": 0.2857,
+        "awayWin": 0.3793
+      },
+      "context": {
+        "homeElo": 1597.0,
+        "awayElo": 1628.0,
+        "homeDaysRest": 49.0,
+        "awayDaysRest": 50.06,
+        "homeLast5Xg": 1.76,
+        "awayLast5Xg": 1.41,
+        "homeLast5Xga": 1.66,
+        "awayLast5Xga": 1.29,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-fulham-vs-manchester-city",
+      "season": "2026-2027",
+      "gameweek": 24,
+      "kickoffTime": "2027-02-07T14:00:00+00:00",
+      "homeTeam": {
+        "id": 54,
+        "name": "Fulham",
+        "shortName": "FUL",
+        "badgeSlug": "fulham",
+        "badgePath": "/teams/fulham.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 43,
+        "name": "Man City",
+        "shortName": "MCI",
+        "badgeSlug": "manchester-city",
+        "badgePath": "/teams/manchester-city.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.1964,
+        "draw": 0.2493,
+        "awayWin": 0.5543
+      },
+      "context": {
+        "homeElo": 1559.0,
+        "awayElo": 1744.0,
+        "homeDaysRest": 49.96,
+        "awayDaysRest": 49.96,
+        "homeLast5Xg": 1.29,
+        "awayLast5Xg": 1.93,
+        "homeLast5Xga": 2.12,
+        "awayLast5Xga": 1.05,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-arsenal-vs-liverpool",
+      "season": "2026-2027",
+      "gameweek": 24,
+      "kickoffTime": "2027-02-07T16:30:00+00:00",
+      "homeTeam": {
+        "id": 3,
+        "name": "Arsenal",
+        "shortName": "ARS",
+        "badgeSlug": "arsenal",
+        "badgePath": "/teams/arsenal.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 14,
+        "name": "Liverpool",
+        "shortName": "LIV",
+        "badgeSlug": "liverpool",
+        "badgePath": "/teams/liverpool.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.5228,
+        "draw": 0.2624,
+        "awayWin": 0.2148
+      },
+      "context": {
+        "homeElo": 1814.0,
+        "awayElo": 1700.0,
+        "homeDaysRest": 49.0,
+        "awayDaysRest": 49.96,
+        "homeLast5Xg": 1.99,
+        "awayLast5Xg": 1.73,
+        "homeLast5Xga": 1.86,
+        "awayLast5Xga": 1.92,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
       "matchId": "26-27-prem-aston-villa-vs-afc-bournemouth",
       "season": "2026-2027",
       "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
+      "kickoffTime": "2027-02-09T19:30:00+00:00",
       "homeTeam": {
         "id": 7,
         "name": "Aston Villa",
@@ -3498,8 +3498,8 @@
       "context": {
         "homeElo": 1666.0,
         "awayElo": 1654.0,
-        "homeDaysRest": 51.0,
-        "awayDaysRest": 53.21,
+        "homeDaysRest": 49.98,
+        "awayDaysRest": 52.19,
         "homeLast5Xg": 2.06,
         "awayLast5Xg": 2.01,
         "homeLast5Xga": 1.28,
@@ -3510,53 +3510,10 @@
       "predictionType": "pre_kickoff"
     },
     {
-      "matchId": "26-27-prem-coventry-city-vs-liverpool",
-      "season": "2026-2027",
-      "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
-      "homeTeam": {
-        "id": 9,
-        "name": "Coventry City",
-        "shortName": "COV",
-        "badgeSlug": "coventry-city",
-        "badgePath": "/teams/coventry-city.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 14,
-        "name": "Liverpool",
-        "shortName": "LIV",
-        "badgeSlug": "liverpool",
-        "badgePath": "/teams/liverpool.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.1457,
-        "draw": 0.1973,
-        "awayWin": 0.657
-      },
-      "context": {
-        "homeElo": 1461.0,
-        "awayElo": 1700.0,
-        "homeDaysRest": 53.21,
-        "awayDaysRest": 53.1,
-        "homeLast5Xg": 1.2,
-        "awayLast5Xg": 1.73,
-        "homeLast5Xga": 2.25,
-        "awayLast5Xga": 1.92,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
       "matchId": "26-27-prem-crystal-palace-vs-brentford",
       "season": "2026-2027",
       "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
+      "kickoffTime": "2027-02-09T19:30:00+00:00",
       "homeTeam": {
         "id": 31,
         "name": "Crystal Palace",
@@ -3584,8 +3541,8 @@
       "context": {
         "homeElo": 1554.0,
         "awayElo": 1645.0,
-        "homeDaysRest": 52.25,
-        "awayDaysRest": 53.31,
+        "homeDaysRest": 51.23,
+        "awayDaysRest": 52.29,
         "homeLast5Xg": 1.04,
         "awayLast5Xg": 1.85,
         "homeLast5Xga": 1.56,
@@ -3596,96 +3553,10 @@
       "predictionType": "pre_kickoff"
     },
     {
-      "matchId": "26-27-prem-everton-vs-leeds-united",
-      "season": "2026-2027",
-      "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
-      "homeTeam": {
-        "id": 11,
-        "name": "Everton",
-        "shortName": "EVE",
-        "badgeSlug": "everton",
-        "badgePath": "/teams/everton.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 2,
-        "name": "Leeds",
-        "shortName": "LEE",
-        "badgeSlug": "leeds-united",
-        "badgePath": "/teams/leeds-united.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.3422,
-        "draw": 0.3067,
-        "awayWin": 0.351
-      },
-      "context": {
-        "homeElo": 1597.0,
-        "awayElo": 1614.0,
-        "homeDaysRest": 52.25,
-        "awayDaysRest": 53.21,
-        "homeLast5Xg": 1.76,
-        "awayLast5Xg": 1.91,
-        "homeLast5Xga": 1.66,
-        "awayLast5Xga": 0.95,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-fulham-vs-nottingham-forest",
-      "season": "2026-2027",
-      "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
-      "homeTeam": {
-        "id": 54,
-        "name": "Fulham",
-        "shortName": "FUL",
-        "badgeSlug": "fulham",
-        "badgePath": "/teams/fulham.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 17,
-        "name": "Nott'm Forest",
-        "shortName": "NFO",
-        "badgeSlug": "nottingham-forest",
-        "badgePath": "/teams/nottingham-forest.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.375,
-        "draw": 0.2995,
-        "awayWin": 0.3255
-      },
-      "context": {
-        "homeElo": 1559.0,
-        "awayElo": 1571.0,
-        "homeDaysRest": 53.21,
-        "awayDaysRest": 52.25,
-        "homeLast5Xg": 1.29,
-        "awayLast5Xg": 1.79,
-        "homeLast5Xga": 2.12,
-        "awayLast5Xga": 1.56,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
       "matchId": "26-27-prem-hull-city-vs-sunderland",
       "season": "2026-2027",
       "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
+      "kickoffTime": "2027-02-09T19:30:00+00:00",
       "homeTeam": {
         "id": 88,
         "name": "Hull City",
@@ -3713,8 +3584,8 @@
       "context": {
         "homeElo": 1520.0,
         "awayElo": 1530.0,
-        "homeDaysRest": 53.21,
-        "awayDaysRest": 52.25,
+        "homeDaysRest": 52.19,
+        "awayDaysRest": 51.23,
         "homeLast5Xg": 1.13,
         "awayLast5Xg": 1.06,
         "homeLast5Xga": 1.41,
@@ -3725,53 +3596,10 @@
       "predictionType": "pre_kickoff"
     },
     {
-      "matchId": "26-27-prem-ipswich-town-vs-arsenal",
-      "season": "2026-2027",
-      "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
-      "homeTeam": {
-        "id": 40,
-        "name": "Ipswich Town",
-        "shortName": "IPS",
-        "badgeSlug": "ipswich",
-        "badgePath": "/teams/ipswich.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 3,
-        "name": "Arsenal",
-        "shortName": "ARS",
-        "badgeSlug": "arsenal",
-        "badgePath": "/teams/arsenal.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.0827,
-        "draw": 0.1642,
-        "awayWin": 0.7531
-      },
-      "context": {
-        "homeElo": 1423.0,
-        "awayElo": 1814.0,
-        "homeDaysRest": 52.25,
-        "awayDaysRest": 52.15,
-        "homeLast5Xg": 0.85,
-        "awayLast5Xg": 1.99,
-        "homeLast5Xga": 1.97,
-        "awayLast5Xga": 1.86,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
       "matchId": "26-27-prem-manchester-united-vs-brighton-hove-albion",
       "season": "2026-2027",
       "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
+      "kickoffTime": "2027-02-09T20:15:00+00:00",
       "homeTeam": {
         "id": 1,
         "name": "Man Utd",
@@ -3799,8 +3627,8 @@
       "context": {
         "homeElo": 1579.0,
         "awayElo": 1676.0,
-        "homeDaysRest": 52.15,
-        "awayDaysRest": 52.25,
+        "homeDaysRest": 51.16,
+        "awayDaysRest": 51.26,
         "homeLast5Xg": 2.03,
         "awayLast5Xg": 2.13,
         "homeLast5Xga": 1.7,
@@ -3811,10 +3639,139 @@
       "predictionType": "pre_kickoff"
     },
     {
+      "matchId": "26-27-prem-coventry-city-vs-liverpool",
+      "season": "2026-2027",
+      "gameweek": 25,
+      "kickoffTime": "2027-02-10T19:30:00+00:00",
+      "homeTeam": {
+        "id": 9,
+        "name": "Coventry City",
+        "shortName": "COV",
+        "badgeSlug": "coventry-city",
+        "badgePath": "/teams/coventry-city.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 14,
+        "name": "Liverpool",
+        "shortName": "LIV",
+        "badgeSlug": "liverpool",
+        "badgePath": "/teams/liverpool.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.1457,
+        "draw": 0.1973,
+        "awayWin": 0.657
+      },
+      "context": {
+        "homeElo": 1461.0,
+        "awayElo": 1700.0,
+        "homeDaysRest": 53.19,
+        "awayDaysRest": 53.08,
+        "homeLast5Xg": 1.2,
+        "awayLast5Xg": 1.73,
+        "homeLast5Xga": 2.25,
+        "awayLast5Xga": 1.92,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-everton-vs-leeds-united",
+      "season": "2026-2027",
+      "gameweek": 25,
+      "kickoffTime": "2027-02-10T19:30:00+00:00",
+      "homeTeam": {
+        "id": 11,
+        "name": "Everton",
+        "shortName": "EVE",
+        "badgeSlug": "everton",
+        "badgePath": "/teams/everton.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 2,
+        "name": "Leeds",
+        "shortName": "LEE",
+        "badgeSlug": "leeds-united",
+        "badgePath": "/teams/leeds-united.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.3422,
+        "draw": 0.3067,
+        "awayWin": 0.351
+      },
+      "context": {
+        "homeElo": 1597.0,
+        "awayElo": 1614.0,
+        "homeDaysRest": 52.23,
+        "awayDaysRest": 53.19,
+        "homeLast5Xg": 1.76,
+        "awayLast5Xg": 1.91,
+        "homeLast5Xga": 1.66,
+        "awayLast5Xga": 0.95,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-fulham-vs-nottingham-forest",
+      "season": "2026-2027",
+      "gameweek": 25,
+      "kickoffTime": "2027-02-10T19:30:00+00:00",
+      "homeTeam": {
+        "id": 54,
+        "name": "Fulham",
+        "shortName": "FUL",
+        "badgeSlug": "fulham",
+        "badgePath": "/teams/fulham.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 17,
+        "name": "Nott'm Forest",
+        "shortName": "NFO",
+        "badgeSlug": "nottingham-forest",
+        "badgePath": "/teams/nottingham-forest.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.375,
+        "draw": 0.2995,
+        "awayWin": 0.3255
+      },
+      "context": {
+        "homeElo": 1559.0,
+        "awayElo": 1571.0,
+        "homeDaysRest": 53.19,
+        "awayDaysRest": 52.23,
+        "homeLast5Xg": 1.29,
+        "awayLast5Xg": 1.79,
+        "homeLast5Xga": 2.12,
+        "awayLast5Xga": 1.56,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
       "matchId": "26-27-prem-newcastle-united-vs-chelsea",
       "season": "2026-2027",
       "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
+      "kickoffTime": "2027-02-10T19:30:00+00:00",
       "homeTeam": {
         "id": 4,
         "name": "Newcastle",
@@ -3842,8 +3799,8 @@
       "context": {
         "homeElo": 1628.0,
         "awayElo": 1622.0,
-        "homeDaysRest": 53.31,
-        "awayDaysRest": 51.0,
+        "homeDaysRest": 53.29,
+        "awayDaysRest": 50.98,
         "homeLast5Xg": 1.41,
         "awayLast5Xg": 1.69,
         "homeLast5Xga": 1.29,
@@ -3857,7 +3814,7 @@
       "matchId": "26-27-prem-tottenham-hotspur-vs-manchester-city",
       "season": "2026-2027",
       "gameweek": 25,
-      "kickoffTime": "2027-02-10T20:00:00+00:00",
+      "kickoffTime": "2027-02-10T20:15:00+00:00",
       "homeTeam": {
         "id": 6,
         "name": "Spurs",
@@ -3885,12 +3842,98 @@
       "context": {
         "homeElo": 1558.0,
         "awayElo": 1744.0,
-        "homeDaysRest": 53.1,
-        "awayDaysRest": 53.21,
+        "homeDaysRest": 53.11,
+        "awayDaysRest": 53.22,
         "homeLast5Xg": 1.3,
         "awayLast5Xg": 1.93,
         "homeLast5Xga": 1.08,
         "awayLast5Xga": 1.05,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-ipswich-town-vs-arsenal",
+      "season": "2026-2027",
+      "gameweek": 25,
+      "kickoffTime": "2027-02-11T20:00:00+00:00",
+      "homeTeam": {
+        "id": 40,
+        "name": "Ipswich Town",
+        "shortName": "IPS",
+        "badgeSlug": "ipswich",
+        "badgePath": "/teams/ipswich.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 3,
+        "name": "Arsenal",
+        "shortName": "ARS",
+        "badgeSlug": "arsenal",
+        "badgePath": "/teams/arsenal.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.0827,
+        "draw": 0.1642,
+        "awayWin": 0.7531
+      },
+      "context": {
+        "homeElo": 1423.0,
+        "awayElo": 1814.0,
+        "homeDaysRest": 53.25,
+        "awayDaysRest": 53.15,
+        "homeLast5Xg": 0.85,
+        "awayLast5Xg": 1.99,
+        "homeLast5Xga": 1.97,
+        "awayLast5Xga": 1.86,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-arsenal-vs-fulham",
+      "season": "2026-2027",
+      "gameweek": 26,
+      "kickoffTime": "2027-02-20T12:30:00+00:00",
+      "homeTeam": {
+        "id": 3,
+        "name": "Arsenal",
+        "shortName": "ARS",
+        "badgeSlug": "arsenal",
+        "badgePath": "/teams/arsenal.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 54,
+        "name": "Fulham",
+        "shortName": "FUL",
+        "badgeSlug": "fulham",
+        "badgePath": "/teams/fulham.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.6693,
+        "draw": 0.2197,
+        "awayWin": 0.111
+      },
+      "context": {
+        "homeElo": 1814.0,
+        "awayElo": 1559.0,
+        "homeDaysRest": 61.83,
+        "awayDaysRest": 62.9,
+        "homeLast5Xg": 1.99,
+        "awayLast5Xg": 1.29,
+        "homeLast5Xga": 1.86,
+        "awayLast5Xga": 2.12,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -3940,49 +3983,6 @@
       "predictionType": "pre_kickoff"
     },
     {
-      "matchId": "26-27-prem-arsenal-vs-fulham",
-      "season": "2026-2027",
-      "gameweek": 26,
-      "kickoffTime": "2027-02-20T15:00:00+00:00",
-      "homeTeam": {
-        "id": 3,
-        "name": "Arsenal",
-        "shortName": "ARS",
-        "badgeSlug": "arsenal",
-        "badgePath": "/teams/arsenal.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 54,
-        "name": "Fulham",
-        "shortName": "FUL",
-        "badgeSlug": "fulham",
-        "badgePath": "/teams/fulham.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.6693,
-        "draw": 0.2197,
-        "awayWin": 0.111
-      },
-      "context": {
-        "homeElo": 1814.0,
-        "awayElo": 1559.0,
-        "homeDaysRest": 61.94,
-        "awayDaysRest": 63.0,
-        "homeLast5Xg": 1.99,
-        "awayLast5Xg": 1.29,
-        "homeLast5Xga": 1.86,
-        "awayLast5Xga": 2.12,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
       "matchId": "26-27-prem-brentford-vs-coventry-city",
       "season": "2026-2027",
       "gameweek": 26,
@@ -4020,49 +4020,6 @@
         "awayLast5Xg": 1.2,
         "homeLast5Xga": 2.27,
         "awayLast5Xga": 2.25,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-brighton-hove-albion-vs-tottenham-hotspur",
-      "season": "2026-2027",
-      "gameweek": 26,
-      "kickoffTime": "2027-02-20T15:00:00+00:00",
-      "homeTeam": {
-        "id": 36,
-        "name": "Brighton",
-        "shortName": "BHA",
-        "badgeSlug": "brighton",
-        "badgePath": "/teams/brighton.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 6,
-        "name": "Spurs",
-        "shortName": "TOT",
-        "badgeSlug": "tottenham",
-        "badgePath": "/teams/tottenham.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.5337,
-        "draw": 0.2525,
-        "awayWin": 0.2138
-      },
-      "context": {
-        "homeElo": 1676.0,
-        "awayElo": 1558.0,
-        "homeDaysRest": 62.04,
-        "awayDaysRest": 62.9,
-        "homeLast5Xg": 2.13,
-        "awayLast5Xg": 1.3,
-        "homeLast5Xga": 1.13,
-        "awayLast5Xga": 1.08,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -4155,135 +4112,6 @@
       "predictionType": "pre_kickoff"
     },
     {
-      "matchId": "26-27-prem-liverpool-vs-hull-city",
-      "season": "2026-2027",
-      "gameweek": 26,
-      "kickoffTime": "2027-02-20T15:00:00+00:00",
-      "homeTeam": {
-        "id": 14,
-        "name": "Liverpool",
-        "shortName": "LIV",
-        "badgeSlug": "liverpool",
-        "badgePath": "/teams/liverpool.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 88,
-        "name": "Hull City",
-        "shortName": "HUL",
-        "badgeSlug": "hull-city",
-        "badgePath": "/teams/hull-city.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.4606,
-        "draw": 0.285,
-        "awayWin": 0.2544
-      },
-      "context": {
-        "homeElo": 1700.0,
-        "awayElo": 1520.0,
-        "homeDaysRest": 62.9,
-        "awayDaysRest": 63.0,
-        "homeLast5Xg": 1.73,
-        "awayLast5Xg": 1.13,
-        "homeLast5Xga": 1.92,
-        "awayLast5Xga": 1.41,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-manchester-city-vs-newcastle-united",
-      "season": "2026-2027",
-      "gameweek": 26,
-      "kickoffTime": "2027-02-20T15:00:00+00:00",
-      "homeTeam": {
-        "id": 43,
-        "name": "Man City",
-        "shortName": "MCI",
-        "badgeSlug": "manchester-city",
-        "badgePath": "/teams/manchester-city.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 4,
-        "name": "Newcastle",
-        "shortName": "NEW",
-        "badgeSlug": "newcastle",
-        "badgePath": "/teams/newcastle.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.6082,
-        "draw": 0.2165,
-        "awayWin": 0.1753
-      },
-      "context": {
-        "homeElo": 1744.0,
-        "awayElo": 1628.0,
-        "homeDaysRest": 63.0,
-        "awayDaysRest": 63.1,
-        "homeLast5Xg": 1.93,
-        "awayLast5Xg": 1.41,
-        "homeLast5Xga": 1.05,
-        "awayLast5Xga": 1.29,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-nottingham-forest-vs-manchester-united",
-      "season": "2026-2027",
-      "gameweek": 26,
-      "kickoffTime": "2027-02-20T15:00:00+00:00",
-      "homeTeam": {
-        "id": 17,
-        "name": "Nott'm Forest",
-        "shortName": "NFO",
-        "badgeSlug": "nottingham-forest",
-        "badgePath": "/teams/nottingham-forest.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 1,
-        "name": "Man Utd",
-        "shortName": "MUN",
-        "badgeSlug": "manchester-united",
-        "badgePath": "/teams/manchester-united.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.4081,
-        "draw": 0.2705,
-        "awayWin": 0.3214
-      },
-      "context": {
-        "homeElo": 1571.0,
-        "awayElo": 1579.0,
-        "homeDaysRest": 62.04,
-        "awayDaysRest": 61.94,
-        "homeLast5Xg": 1.79,
-        "awayLast5Xg": 2.03,
-        "homeLast5Xga": 1.56,
-        "awayLast5Xga": 1.7,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
       "matchId": "26-27-prem-sunderland-vs-everton",
       "season": "2026-2027",
       "gameweek": 26,
@@ -4327,23 +4155,23 @@
       "predictionType": "pre_kickoff"
     },
     {
-      "matchId": "26-27-prem-aston-villa-vs-chelsea",
+      "matchId": "26-27-prem-manchester-city-vs-newcastle-united",
       "season": "2026-2027",
-      "gameweek": 27,
-      "kickoffTime": "2027-02-27T15:00:00+00:00",
+      "gameweek": 26,
+      "kickoffTime": "2027-02-20T17:30:00+00:00",
       "homeTeam": {
-        "id": 7,
-        "name": "Aston Villa",
-        "shortName": "AVL",
-        "badgeSlug": "aston-villa",
-        "badgePath": "/teams/aston-villa.football-logos.cc.png"
+        "id": 43,
+        "name": "Man City",
+        "shortName": "MCI",
+        "badgeSlug": "manchester-city",
+        "badgePath": "/teams/manchester-city.football-logos.cc.png"
       },
       "awayTeam": {
-        "id": 8,
-        "name": "Chelsea",
-        "shortName": "CHE",
-        "badgeSlug": "chelsea",
-        "badgePath": "/teams/chelsea.football-logos.cc.png"
+        "id": 4,
+        "name": "Newcastle",
+        "shortName": "NEW",
+        "badgeSlug": "newcastle",
+        "badgePath": "/teams/newcastle.football-logos.cc.png"
       },
       "finished": false,
       "score": {
@@ -4351,19 +4179,234 @@
         "away": null
       },
       "probabilities": {
-        "homeWin": 0.4455,
-        "draw": 0.2439,
-        "awayWin": 0.3106
+        "homeWin": 0.6082,
+        "draw": 0.2165,
+        "awayWin": 0.1753
       },
       "context": {
-        "homeElo": 1666.0,
-        "awayElo": 1622.0,
-        "homeDaysRest": 67.79,
-        "awayDaysRest": 67.79,
-        "homeLast5Xg": 2.06,
-        "awayLast5Xg": 1.69,
-        "homeLast5Xga": 1.28,
-        "awayLast5Xga": 1.59,
+        "homeElo": 1744.0,
+        "awayElo": 1628.0,
+        "homeDaysRest": 63.1,
+        "awayDaysRest": 63.21,
+        "homeLast5Xg": 1.93,
+        "awayLast5Xg": 1.41,
+        "homeLast5Xga": 1.05,
+        "awayLast5Xga": 1.29,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-liverpool-vs-hull-city",
+      "season": "2026-2027",
+      "gameweek": 26,
+      "kickoffTime": "2027-02-21T14:00:00+00:00",
+      "homeTeam": {
+        "id": 14,
+        "name": "Liverpool",
+        "shortName": "LIV",
+        "badgeSlug": "liverpool",
+        "badgePath": "/teams/liverpool.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 88,
+        "name": "Hull City",
+        "shortName": "HUL",
+        "badgeSlug": "hull-city",
+        "badgePath": "/teams/hull-city.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.4606,
+        "draw": 0.285,
+        "awayWin": 0.2544
+      },
+      "context": {
+        "homeElo": 1700.0,
+        "awayElo": 1520.0,
+        "homeDaysRest": 63.85,
+        "awayDaysRest": 63.96,
+        "homeLast5Xg": 1.73,
+        "awayLast5Xg": 1.13,
+        "homeLast5Xga": 1.92,
+        "awayLast5Xga": 1.41,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-nottingham-forest-vs-manchester-united",
+      "season": "2026-2027",
+      "gameweek": 26,
+      "kickoffTime": "2027-02-21T16:30:00+00:00",
+      "homeTeam": {
+        "id": 17,
+        "name": "Nott'm Forest",
+        "shortName": "NFO",
+        "badgeSlug": "nottingham-forest",
+        "badgePath": "/teams/nottingham-forest.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 1,
+        "name": "Man Utd",
+        "shortName": "MUN",
+        "badgeSlug": "manchester-united",
+        "badgePath": "/teams/manchester-united.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.4081,
+        "draw": 0.2705,
+        "awayWin": 0.3214
+      },
+      "context": {
+        "homeElo": 1571.0,
+        "awayElo": 1579.0,
+        "homeDaysRest": 63.1,
+        "awayDaysRest": 63.0,
+        "homeLast5Xg": 1.79,
+        "awayLast5Xg": 2.03,
+        "homeLast5Xga": 1.56,
+        "awayLast5Xga": 1.7,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-brighton-hove-albion-vs-tottenham-hotspur",
+      "season": "2026-2027",
+      "gameweek": 26,
+      "kickoffTime": "2027-02-22T20:00:00+00:00",
+      "homeTeam": {
+        "id": 36,
+        "name": "Brighton",
+        "shortName": "BHA",
+        "badgeSlug": "brighton",
+        "badgePath": "/teams/brighton.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 6,
+        "name": "Spurs",
+        "shortName": "TOT",
+        "badgeSlug": "tottenham",
+        "badgePath": "/teams/tottenham.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.5337,
+        "draw": 0.2525,
+        "awayWin": 0.2138
+      },
+      "context": {
+        "homeElo": 1676.0,
+        "awayElo": 1558.0,
+        "homeDaysRest": 64.25,
+        "awayDaysRest": 65.1,
+        "homeLast5Xg": 2.13,
+        "awayLast5Xg": 1.3,
+        "homeLast5Xga": 1.13,
+        "awayLast5Xga": 1.08,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-fulham-vs-leeds-united",
+      "season": "2026-2027",
+      "gameweek": 27,
+      "kickoffTime": "2027-02-26T20:00:00+00:00",
+      "homeTeam": {
+        "id": 54,
+        "name": "Fulham",
+        "shortName": "FUL",
+        "badgeSlug": "fulham",
+        "badgePath": "/teams/fulham.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 2,
+        "name": "Leeds",
+        "shortName": "LEE",
+        "badgeSlug": "leeds-united",
+        "badgePath": "/teams/leeds-united.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.338,
+        "draw": 0.3012,
+        "awayWin": 0.3608
+      },
+      "context": {
+        "homeElo": 1559.0,
+        "awayElo": 1614.0,
+        "homeDaysRest": 69.21,
+        "awayDaysRest": 69.21,
+        "homeLast5Xg": 1.29,
+        "awayLast5Xg": 1.91,
+        "homeLast5Xga": 2.12,
+        "awayLast5Xga": 0.95,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-hull-city-vs-manchester-city",
+      "season": "2026-2027",
+      "gameweek": 27,
+      "kickoffTime": "2027-02-27T12:30:00+00:00",
+      "homeTeam": {
+        "id": 88,
+        "name": "Hull City",
+        "shortName": "HUL",
+        "badgeSlug": "hull-city",
+        "badgePath": "/teams/hull-city.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 43,
+        "name": "Man City",
+        "shortName": "MCI",
+        "badgeSlug": "manchester-city",
+        "badgePath": "/teams/manchester-city.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.2896,
+        "draw": 0.2886,
+        "awayWin": 0.4218
+      },
+      "context": {
+        "homeElo": 1520.0,
+        "awayElo": 1744.0,
+        "homeDaysRest": 69.9,
+        "awayDaysRest": 69.9,
+        "homeLast5Xg": 1.13,
+        "awayLast5Xg": 1.93,
+        "homeLast5Xga": 1.41,
+        "awayLast5Xga": 1.05,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -4499,92 +4542,6 @@
       "predictionType": "pre_kickoff"
     },
     {
-      "matchId": "26-27-prem-fulham-vs-leeds-united",
-      "season": "2026-2027",
-      "gameweek": 27,
-      "kickoffTime": "2027-02-27T15:00:00+00:00",
-      "homeTeam": {
-        "id": 54,
-        "name": "Fulham",
-        "shortName": "FUL",
-        "badgeSlug": "fulham",
-        "badgePath": "/teams/fulham.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 2,
-        "name": "Leeds",
-        "shortName": "LEE",
-        "badgeSlug": "leeds-united",
-        "badgePath": "/teams/leeds-united.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.338,
-        "draw": 0.3012,
-        "awayWin": 0.3608
-      },
-      "context": {
-        "homeElo": 1559.0,
-        "awayElo": 1614.0,
-        "homeDaysRest": 70.0,
-        "awayDaysRest": 70.0,
-        "homeLast5Xg": 1.29,
-        "awayLast5Xg": 1.91,
-        "homeLast5Xga": 2.12,
-        "awayLast5Xga": 0.95,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-hull-city-vs-manchester-city",
-      "season": "2026-2027",
-      "gameweek": 27,
-      "kickoffTime": "2027-02-27T15:00:00+00:00",
-      "homeTeam": {
-        "id": 88,
-        "name": "Hull City",
-        "shortName": "HUL",
-        "badgeSlug": "hull-city",
-        "badgePath": "/teams/hull-city.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 43,
-        "name": "Man City",
-        "shortName": "MCI",
-        "badgeSlug": "manchester-city",
-        "badgePath": "/teams/manchester-city.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.2896,
-        "draw": 0.2886,
-        "awayWin": 0.4218
-      },
-      "context": {
-        "homeElo": 1520.0,
-        "awayElo": 1744.0,
-        "homeDaysRest": 70.0,
-        "awayDaysRest": 70.0,
-        "homeLast5Xg": 1.13,
-        "awayLast5Xg": 1.93,
-        "homeLast5Xga": 1.41,
-        "awayLast5Xga": 1.05,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
       "matchId": "26-27-prem-ipswich-town-vs-brighton-hove-albion",
       "season": "2026-2027",
       "gameweek": 27,
@@ -4622,49 +4579,6 @@
         "awayLast5Xg": 2.13,
         "homeLast5Xga": 1.97,
         "awayLast5Xga": 1.13,
-        "homeLast5Matches": 5,
-        "awayLast5Matches": 5
-      },
-      "predictionType": "pre_kickoff"
-    },
-    {
-      "matchId": "26-27-prem-manchester-united-vs-arsenal",
-      "season": "2026-2027",
-      "gameweek": 27,
-      "kickoffTime": "2027-02-27T15:00:00+00:00",
-      "homeTeam": {
-        "id": 1,
-        "name": "Man Utd",
-        "shortName": "MUN",
-        "badgeSlug": "manchester-united",
-        "badgePath": "/teams/manchester-united.football-logos.cc.png"
-      },
-      "awayTeam": {
-        "id": 3,
-        "name": "Arsenal",
-        "shortName": "ARS",
-        "badgeSlug": "arsenal",
-        "badgePath": "/teams/arsenal.football-logos.cc.png"
-      },
-      "finished": false,
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probabilities": {
-        "homeWin": 0.2032,
-        "draw": 0.2495,
-        "awayWin": 0.5473
-      },
-      "context": {
-        "homeElo": 1579.0,
-        "awayElo": 1814.0,
-        "homeDaysRest": 68.94,
-        "awayDaysRest": 68.94,
-        "homeLast5Xg": 2.03,
-        "awayLast5Xg": 1.99,
-        "homeLast5Xga": 1.7,
-        "awayLast5Xga": 1.86,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
@@ -4717,7 +4631,7 @@
       "matchId": "26-27-prem-tottenham-hotspur-vs-liverpool",
       "season": "2026-2027",
       "gameweek": 27,
-      "kickoffTime": "2027-02-27T15:00:00+00:00",
+      "kickoffTime": "2027-02-27T17:30:00+00:00",
       "homeTeam": {
         "id": 6,
         "name": "Spurs",
@@ -4745,12 +4659,98 @@
       "context": {
         "homeElo": 1558.0,
         "awayElo": 1700.0,
-        "homeDaysRest": 69.9,
-        "awayDaysRest": 69.9,
+        "homeDaysRest": 70.0,
+        "awayDaysRest": 70.0,
         "homeLast5Xg": 1.3,
         "awayLast5Xg": 1.73,
         "homeLast5Xga": 1.08,
         "awayLast5Xga": 1.92,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-aston-villa-vs-chelsea",
+      "season": "2026-2027",
+      "gameweek": 27,
+      "kickoffTime": "2027-02-28T14:00:00+00:00",
+      "homeTeam": {
+        "id": 7,
+        "name": "Aston Villa",
+        "shortName": "AVL",
+        "badgeSlug": "aston-villa",
+        "badgePath": "/teams/aston-villa.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 8,
+        "name": "Chelsea",
+        "shortName": "CHE",
+        "badgeSlug": "chelsea",
+        "badgePath": "/teams/chelsea.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.4455,
+        "draw": 0.2439,
+        "awayWin": 0.3106
+      },
+      "context": {
+        "homeElo": 1666.0,
+        "awayElo": 1622.0,
+        "homeDaysRest": 68.75,
+        "awayDaysRest": 68.75,
+        "homeLast5Xg": 2.06,
+        "awayLast5Xg": 1.69,
+        "homeLast5Xga": 1.28,
+        "awayLast5Xga": 1.59,
+        "homeLast5Matches": 5,
+        "awayLast5Matches": 5
+      },
+      "predictionType": "pre_kickoff"
+    },
+    {
+      "matchId": "26-27-prem-manchester-united-vs-arsenal",
+      "season": "2026-2027",
+      "gameweek": 27,
+      "kickoffTime": "2027-02-28T16:30:00+00:00",
+      "homeTeam": {
+        "id": 1,
+        "name": "Man Utd",
+        "shortName": "MUN",
+        "badgeSlug": "manchester-united",
+        "badgePath": "/teams/manchester-united.football-logos.cc.png"
+      },
+      "awayTeam": {
+        "id": 3,
+        "name": "Arsenal",
+        "shortName": "ARS",
+        "badgeSlug": "arsenal",
+        "badgePath": "/teams/arsenal.football-logos.cc.png"
+      },
+      "finished": false,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probabilities": {
+        "homeWin": 0.2032,
+        "draw": 0.2495,
+        "awayWin": 0.5473
+      },
+      "context": {
+        "homeElo": 1579.0,
+        "awayElo": 1814.0,
+        "homeDaysRest": 70.0,
+        "awayDaysRest": 70.0,
+        "homeLast5Xg": 2.03,
+        "awayLast5Xg": 1.99,
+        "homeLast5Xga": 1.7,
+        "awayLast5Xga": 1.86,
         "homeLast5Matches": 5,
         "awayLast5Matches": 5
       },
