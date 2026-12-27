@@ -2,7 +2,7 @@
   "schema_version": 1,
   "model_version": "v3",
   "predictor_type": "blend_v3",
-  "created_at_utc": "2026-12-26T21:01:40.999688+00:00",
+  "created_at_utc": "2026-12-27T11:58:36.938478+00:00",
   "feature_columns": [
     "is_cup_match",
     "is_european_match",
@@ -42,18 +42,18 @@
   "components": {
     "metrics": {
       "path": "model_v3_metrics.json",
-      "sha256": "14169900f7eaf945538511bbf4eacb312133877519cb93b79de3004b2a4bd3e9",
+      "sha256": "aa31c34c310e0e3406088e79da5f5dc987bbcfb4467c20bb447222158f50b8f9",
       "size_bytes": 3281
     },
     "model": {
       "path": "model_v3.json",
-      "sha256": "1966fb7d0264825ec396d5a2dba84b452ef8f65cb39e16abec6853098cf5e7c9",
-      "size_bytes": 5323
+      "sha256": "72976a622c4829d2ef511ffa2a89996311ea5f4544f3b374469f2e7289038111",
+      "size_bytes": 5313
     },
     "prediction_features": {
       "path": "../features/match_pre_match_features_v3.csv",
-      "sha256": "80d173d8db2632bcdc4a2158f64b6fd17a8c8d285076aeab4aa2cc0fcb01c1bc",
-      "size_bytes": 511114
+      "sha256": "3f76614d8b1fda281e4935c2bd41d907a341b9f0bdd06fe40ceb54ad4a217c68",
+      "size_bytes": 511821
     },
     "team_keys": {
       "path": "model_v3_team_keys.json",
@@ -62,8 +62,8 @@
     },
     "tree_model": {
       "path": "model_v3_xgboost.json",
-      "sha256": "efaf5c4357a3562ccebc5b96e18b7857e27fd5a5b59cc07ec386d5d742ccd417",
-      "size_bytes": 189366
+      "sha256": "dfc63a131492e848091cb4d006f555a32cf04593bd4620607b8197e312fd0919",
+      "size_bytes": 189578
     }
   }
 }
