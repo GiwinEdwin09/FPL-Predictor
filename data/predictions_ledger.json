@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-27T21:32:34.901985+00:00",
+  "updated_at_utc": "2026-12-28T14:43:27.340979+00:00",
   "entries": {
     "24-25-prem-afc-bournemouth-vs-arsenal": {
       "matchId": "24-25-prem-afc-bournemouth-vs-arsenal",
@@ -9885,12 +9885,12 @@
     "26-27-prem-afc-bournemouth-vs-arsenal": {
       "matchId": "26-27-prem-afc-bournemouth-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.2101,
-        "draw": 0.2698,
-        "awayWin": 0.5201
+        "homeWin": 0.2123,
+        "draw": 0.268,
+        "awayWin": 0.5197
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815049+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.177213+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -9898,12 +9898,12 @@
     "26-27-prem-afc-bournemouth-vs-aston-villa": {
       "matchId": "26-27-prem-afc-bournemouth-vs-aston-villa",
       "probabilities": {
-        "homeWin": 0.3763,
-        "draw": 0.266,
-        "awayWin": 0.3577
+        "homeWin": 0.3764,
+        "draw": 0.2658,
+        "awayWin": 0.3579
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809403+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.162822+00:00",
       "kickoffTimeUtc": "2027-01-02T17:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -9938,11 +9938,11 @@
       "matchId": "26-27-prem-afc-bournemouth-vs-chelsea",
       "probabilities": {
         "homeWin": 0.389,
-        "draw": 0.257,
-        "awayWin": 0.354
+        "draw": 0.2568,
+        "awayWin": 0.3542
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816763+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.181466+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -9963,12 +9963,12 @@
     "26-27-prem-afc-bournemouth-vs-crystal-palace": {
       "matchId": "26-27-prem-afc-bournemouth-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.4997,
-        "draw": 0.2576,
-        "awayWin": 0.2427
+        "homeWin": 0.5007,
+        "draw": 0.2557,
+        "awayWin": 0.2436
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812121+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.169815+00:00",
       "kickoffTimeUtc": "2027-02-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -9989,12 +9989,12 @@
     "26-27-prem-afc-bournemouth-vs-fulham": {
       "matchId": "26-27-prem-afc-bournemouth-vs-fulham",
       "probabilities": {
-        "homeWin": 0.4821,
-        "draw": 0.274,
-        "awayWin": 0.2438
+        "homeWin": 0.4822,
+        "draw": 0.2738,
+        "awayWin": 0.244
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810943+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166884+00:00",
       "kickoffTimeUtc": "2027-01-31T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10015,12 +10015,12 @@
     "26-27-prem-afc-bournemouth-vs-ipswich-town": {
       "matchId": "26-27-prem-afc-bournemouth-vs-ipswich-town",
       "probabilities": {
-        "homeWin": 0.6615,
-        "draw": 0.2017,
-        "awayWin": 0.1368
+        "homeWin": 0.6614,
+        "draw": 0.2016,
+        "awayWin": 0.137
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810256+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.165033+00:00",
       "kickoffTimeUtc": "2027-01-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10054,12 +10054,12 @@
     "26-27-prem-afc-bournemouth-vs-manchester-city": {
       "matchId": "26-27-prem-afc-bournemouth-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.237,
-        "draw": 0.2497,
+        "homeWin": 0.2371,
+        "draw": 0.2495,
         "awayWin": 0.5134
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814220+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.175071+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10067,12 +10067,12 @@
     "26-27-prem-afc-bournemouth-vs-manchester-united": {
       "matchId": "26-27-prem-afc-bournemouth-vs-manchester-united",
       "probabilities": {
-        "homeWin": 0.4349,
-        "draw": 0.2595,
-        "awayWin": 0.3056
+        "homeWin": 0.435,
+        "draw": 0.2593,
+        "awayWin": 0.3057
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815892+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179340+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10080,12 +10080,12 @@
     "26-27-prem-afc-bournemouth-vs-newcastle-united": {
       "matchId": "26-27-prem-afc-bournemouth-vs-newcastle-united",
       "probabilities": {
-        "homeWin": 0.393,
-        "draw": 0.2666,
-        "awayWin": 0.3404
+        "homeWin": 0.3931,
+        "draw": 0.2664,
+        "awayWin": 0.3406
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813386+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.172939+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10119,12 +10119,12 @@
     "26-27-prem-afc-bournemouth-vs-tottenham-hotspur": {
       "matchId": "26-27-prem-afc-bournemouth-vs-tottenham-hotspur",
       "probabilities": {
-        "homeWin": 0.4433,
-        "draw": 0.2711,
-        "awayWin": 0.2855
+        "homeWin": 0.4434,
+        "draw": 0.2709,
+        "awayWin": 0.2857
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812943+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.171852+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10145,12 +10145,12 @@
     "26-27-prem-arsenal-vs-aston-villa": {
       "matchId": "26-27-prem-arsenal-vs-aston-villa",
       "probabilities": {
-        "homeWin": 0.5971,
-        "draw": 0.2387,
-        "awayWin": 0.1643
+        "homeWin": 0.5968,
+        "draw": 0.2372,
+        "awayWin": 0.166
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814634+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176133+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10158,12 +10158,12 @@
     "26-27-prem-arsenal-vs-brentford": {
       "matchId": "26-27-prem-arsenal-vs-brentford",
       "probabilities": {
-        "homeWin": 0.5888,
-        "draw": 0.2449,
-        "awayWin": 0.1663
+        "homeWin": 0.5886,
+        "draw": 0.2434,
+        "awayWin": 0.168
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809532+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.163153+00:00",
       "kickoffTimeUtc": "2027-01-05T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10171,12 +10171,12 @@
     "26-27-prem-arsenal-vs-brighton-hove-albion": {
       "matchId": "26-27-prem-arsenal-vs-brighton-hove-albion",
       "probabilities": {
-        "homeWin": 0.5359,
-        "draw": 0.2671,
-        "awayWin": 0.1969
+        "homeWin": 0.5355,
+        "draw": 0.2655,
+        "awayWin": 0.199
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817190+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182526+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10210,12 +10210,12 @@
     "26-27-prem-arsenal-vs-crystal-palace": {
       "matchId": "26-27-prem-arsenal-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.7046,
-        "draw": 0.1962,
-        "awayWin": 0.0992
+        "homeWin": 0.7068,
+        "draw": 0.1931,
+        "awayWin": 0.1001
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812986+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.171958+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10236,12 +10236,12 @@
     "26-27-prem-arsenal-vs-fulham": {
       "matchId": "26-27-prem-arsenal-vs-fulham",
       "probabilities": {
-        "homeWin": 0.6803,
-        "draw": 0.2158,
-        "awayWin": 0.1039
+        "homeWin": 0.6808,
+        "draw": 0.2143,
+        "awayWin": 0.1049
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812075+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.169686+00:00",
       "kickoffTimeUtc": "2027-02-20T12:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10262,12 +10262,12 @@
     "26-27-prem-arsenal-vs-ipswich-town": {
       "matchId": "26-27-prem-arsenal-vs-ipswich-town",
       "probabilities": {
-        "homeWin": 0.8316,
-        "draw": 0.1225,
-        "awayWin": 0.0459
+        "homeWin": 0.8323,
+        "draw": 0.1214,
+        "awayWin": 0.0463
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809151+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.162259+00:00",
       "kickoffTimeUtc": "2027-01-02T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10288,12 +10288,12 @@
     "26-27-prem-arsenal-vs-liverpool": {
       "matchId": "26-27-prem-arsenal-vs-liverpool",
       "probabilities": {
-        "homeWin": 0.5185,
-        "draw": 0.2671,
-        "awayWin": 0.2144
+        "homeWin": 0.5178,
+        "draw": 0.2654,
+        "awayWin": 0.2167
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811592+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.168504+00:00",
       "kickoffTimeUtc": "2027-02-07T16:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10327,12 +10327,12 @@
     "26-27-prem-arsenal-vs-newcastle-united": {
       "matchId": "26-27-prem-arsenal-vs-newcastle-united",
       "probabilities": {
-        "homeWin": 0.6125,
-        "draw": 0.2336,
-        "awayWin": 0.1539
+        "homeWin": 0.6123,
+        "draw": 0.2322,
+        "awayWin": 0.1555
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810463+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.165568+00:00",
       "kickoffTimeUtc": "2027-01-23T17:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10340,12 +10340,12 @@
     "26-27-prem-arsenal-vs-nottingham-forest": {
       "matchId": "26-27-prem-arsenal-vs-nottingham-forest",
       "probabilities": {
-        "homeWin": 0.6482,
-        "draw": 0.2304,
-        "awayWin": 0.1214
+        "homeWin": 0.6485,
+        "draw": 0.2289,
+        "awayWin": 0.1226
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816362+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.180394+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10353,12 +10353,12 @@
     "26-27-prem-arsenal-vs-sunderland": {
       "matchId": "26-27-prem-arsenal-vs-sunderland",
       "probabilities": {
-        "homeWin": 0.6606,
-        "draw": 0.2318,
-        "awayWin": 0.1076
+        "homeWin": 0.6612,
+        "draw": 0.2302,
+        "awayWin": 0.1086
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813793+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174010+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10366,12 +10366,12 @@
     "26-27-prem-arsenal-vs-tottenham-hotspur": {
       "matchId": "26-27-prem-arsenal-vs-tottenham-hotspur",
       "probabilities": {
-        "homeWin": 0.6527,
-        "draw": 0.2229,
-        "awayWin": 0.1244
+        "homeWin": 0.6529,
+        "draw": 0.2215,
+        "awayWin": 0.1256
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815486+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.178278+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10379,12 +10379,12 @@
     "26-27-prem-aston-villa-vs-afc-bournemouth": {
       "matchId": "26-27-prem-aston-villa-vs-afc-bournemouth",
       "probabilities": {
-        "homeWin": 0.4795,
-        "draw": 0.2555,
-        "awayWin": 0.2651
+        "homeWin": 0.4794,
+        "draw": 0.2553,
+        "awayWin": 0.2653
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811635+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.168609+00:00",
       "kickoffTimeUtc": "2027-02-09T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10419,11 +10419,11 @@
       "matchId": "26-27-prem-aston-villa-vs-brighton-hove-albion",
       "probabilities": {
         "homeWin": 0.3753,
-        "draw": 0.2684,
-        "awayWin": 0.3562
+        "draw": 0.2682,
+        "awayWin": 0.3564
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814265+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.175176+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10431,12 +10431,12 @@
     "26-27-prem-aston-villa-vs-chelsea": {
       "matchId": "26-27-prem-aston-villa-vs-chelsea",
       "probabilities": {
-        "homeWin": 0.4476,
-        "draw": 0.2452,
-        "awayWin": 0.3072
+        "homeWin": 0.4475,
+        "draw": 0.245,
+        "awayWin": 0.3074
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812860+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.171606+00:00",
       "kickoffTimeUtc": "2027-02-28T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10444,12 +10444,12 @@
     "26-27-prem-aston-villa-vs-coventry-city": {
       "matchId": "26-27-prem-aston-villa-vs-coventry-city",
       "probabilities": {
-        "homeWin": 0.7181,
+        "homeWin": 0.7179,
         "draw": 0.1703,
-        "awayWin": 0.1117
+        "awayWin": 0.1119
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815091+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.177319+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10496,12 +10496,12 @@
     "26-27-prem-aston-villa-vs-hull-city": {
       "matchId": "26-27-prem-aston-villa-vs-hull-city",
       "probabilities": {
-        "homeWin": 0.3918,
-        "draw": 0.2933,
-        "awayWin": 0.3149
+        "homeWin": 0.3917,
+        "draw": 0.2931,
+        "awayWin": 0.3152
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813430+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.173046+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10509,12 +10509,12 @@
     "26-27-prem-aston-villa-vs-ipswich-town": {
       "matchId": "26-27-prem-aston-villa-vs-ipswich-town",
       "probabilities": {
-        "homeWin": 0.7206,
+        "homeWin": 0.7204,
         "draw": 0.172,
-        "awayWin": 0.1074
+        "awayWin": 0.1076
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810824+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166542+00:00",
       "kickoffTimeUtc": "2027-01-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10536,11 +10536,11 @@
       "matchId": "26-27-prem-aston-villa-vs-liverpool",
       "probabilities": {
         "homeWin": 0.3537,
-        "draw": 0.2621,
-        "awayWin": 0.3842
+        "draw": 0.2619,
+        "awayWin": 0.3844
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.808973+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.161812+00:00",
       "kickoffTimeUtc": "2026-12-30T20:15:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10561,12 +10561,12 @@
     "26-27-prem-aston-villa-vs-manchester-united": {
       "matchId": "26-27-prem-aston-villa-vs-manchester-united",
       "probabilities": {
-        "homeWin": 0.495,
-        "draw": 0.2433,
-        "awayWin": 0.2617
+        "homeWin": 0.4949,
+        "draw": 0.2432,
+        "awayWin": 0.2619
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810212+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.164923+00:00",
       "kickoffTimeUtc": "2027-01-16T17:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10575,11 +10575,11 @@
       "matchId": "26-27-prem-aston-villa-vs-newcastle-united",
       "probabilities": {
         "homeWin": 0.4505,
-        "draw": 0.2538,
-        "awayWin": 0.2957
+        "draw": 0.2536,
+        "awayWin": 0.2959
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816404+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.180498+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10613,12 +10613,12 @@
     "26-27-prem-aston-villa-vs-tottenham-hotspur": {
       "matchId": "26-27-prem-aston-villa-vs-tottenham-hotspur",
       "probabilities": {
-        "homeWin": 0.502,
-        "draw": 0.2534,
-        "awayWin": 0.2447
+        "homeWin": 0.5019,
+        "draw": 0.2532,
+        "awayWin": 0.2449
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817237+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182630+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10627,11 +10627,11 @@
       "matchId": "26-27-prem-brentford-vs-afc-bournemouth",
       "probabilities": {
         "homeWin": 0.478,
-        "draw": 0.2598,
-        "awayWin": 0.2622
+        "draw": 0.2596,
+        "awayWin": 0.2624
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813836+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174115+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10653,11 +10653,11 @@
       "matchId": "26-27-prem-brentford-vs-aston-villa",
       "probabilities": {
         "homeWin": 0.4323,
-        "draw": 0.2591,
-        "awayWin": 0.3086
+        "draw": 0.2589,
+        "awayWin": 0.3088
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815934+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179443+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10666,11 +10666,11 @@
       "matchId": "26-27-prem-brentford-vs-brighton-hove-albion",
       "probabilities": {
         "homeWin": 0.3753,
-        "draw": 0.2731,
-        "awayWin": 0.3516
+        "draw": 0.2729,
+        "awayWin": 0.3518
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810341+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.165248+00:00",
       "kickoffTimeUtc": "2027-01-18T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10691,12 +10691,12 @@
     "26-27-prem-brentford-vs-coventry-city": {
       "matchId": "26-27-prem-brentford-vs-coventry-city",
       "probabilities": {
-        "homeWin": 0.7143,
-        "draw": 0.1742,
-        "awayWin": 0.1115
+        "homeWin": 0.7141,
+        "draw": 0.1741,
+        "awayWin": 0.1117
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812181+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.169922+00:00",
       "kickoffTimeUtc": "2027-02-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10704,12 +10704,12 @@
     "26-27-prem-brentford-vs-crystal-palace": {
       "matchId": "26-27-prem-brentford-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.558,
-        "draw": 0.2399,
-        "awayWin": 0.2021
+        "homeWin": 0.5591,
+        "draw": 0.2381,
+        "awayWin": 0.2028
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809224+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.162369+00:00",
       "kickoffTimeUtc": "2027-01-02T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10731,11 +10731,11 @@
       "matchId": "26-27-prem-brentford-vs-fulham",
       "probabilities": {
         "homeWin": 0.5381,
-        "draw": 0.2569,
-        "awayWin": 0.205
+        "draw": 0.2567,
+        "awayWin": 0.2052
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815133+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.177423+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10743,12 +10743,12 @@
     "26-27-prem-brentford-vs-hull-city": {
       "matchId": "26-27-prem-brentford-vs-hull-city",
       "probabilities": {
-        "homeWin": 0.391,
-        "draw": 0.2981,
-        "awayWin": 0.3109
+        "homeWin": 0.3909,
+        "draw": 0.2979,
+        "awayWin": 0.3112
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816802+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.181570+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10756,12 +10756,12 @@
     "26-27-prem-brentford-vs-ipswich-town": {
       "matchId": "26-27-prem-brentford-vs-ipswich-town",
       "probabilities": {
-        "homeWin": 0.7167,
+        "homeWin": 0.7165,
         "draw": 0.176,
-        "awayWin": 0.1073
+        "awayWin": 0.1075
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813027+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.172063+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10770,11 +10770,11 @@
       "matchId": "26-27-prem-brentford-vs-leeds-united",
       "probabilities": {
         "homeWin": 0.4595,
-        "draw": 0.2749,
-        "awayWin": 0.2656
+        "draw": 0.2747,
+        "awayWin": 0.2658
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814677+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176240+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10809,11 +10809,11 @@
       "matchId": "26-27-prem-brentford-vs-manchester-united",
       "probabilities": {
         "homeWin": 0.4936,
-        "draw": 0.2474,
-        "awayWin": 0.2589
+        "draw": 0.2473,
+        "awayWin": 0.2591
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811154+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.167425+00:00",
       "kickoffTimeUtc": "2027-02-01T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10873,12 +10873,12 @@
     "26-27-prem-brighton-hove-albion-vs-afc-bournemouth": {
       "matchId": "26-27-prem-brighton-hove-albion-vs-afc-bournemouth",
       "probabilities": {
-        "homeWin": 0.521,
-        "draw": 0.2554,
-        "awayWin": 0.2236
+        "homeWin": 0.5209,
+        "draw": 0.2552,
+        "awayWin": 0.2239
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809576+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.163262+00:00",
       "kickoffTimeUtc": "2027-01-05T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10925,12 +10925,12 @@
     "26-27-prem-brighton-hove-albion-vs-chelsea": {
       "matchId": "26-27-prem-brighton-hove-albion-vs-chelsea",
       "probabilities": {
-        "homeWin": 0.4931,
-        "draw": 0.2474,
-        "awayWin": 0.2595
+        "homeWin": 0.493,
+        "draw": 0.2473,
+        "awayWin": 0.2597
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814720+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176344+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10938,12 +10938,12 @@
     "26-27-prem-brighton-hove-albion-vs-coventry-city": {
       "matchId": "26-27-prem-brighton-hove-albion-vs-coventry-city",
       "probabilities": {
-        "homeWin": 0.7493,
+        "homeWin": 0.7491,
         "draw": 0.1604,
-        "awayWin": 0.0903
+        "awayWin": 0.0905
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813879+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174220+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10977,12 +10977,12 @@
     "26-27-prem-brighton-hove-albion-vs-fulham": {
       "matchId": "26-27-prem-brighton-hove-albion-vs-fulham",
       "probabilities": {
-        "homeWin": 0.5778,
-        "draw": 0.2487,
-        "awayWin": 0.1735
+        "homeWin": 0.5777,
+        "draw": 0.2486,
+        "awayWin": 0.1737
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813070+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.172180+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -10990,12 +10990,12 @@
     "26-27-prem-brighton-hove-albion-vs-hull-city": {
       "matchId": "26-27-prem-brighton-hove-albion-vs-hull-city",
       "probabilities": {
-        "homeWin": 0.4299,
-        "draw": 0.2994,
-        "awayWin": 0.2707
+        "homeWin": 0.4298,
+        "draw": 0.2992,
+        "awayWin": 0.271
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811304+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.167758+00:00",
       "kickoffTimeUtc": "2027-02-06T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11030,11 +11030,11 @@
       "matchId": "26-27-prem-brighton-hove-albion-vs-liverpool",
       "probabilities": {
         "homeWin": 0.3974,
-        "draw": 0.2719,
-        "awayWin": 0.3308
+        "draw": 0.2717,
+        "awayWin": 0.3309
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816843+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.181674+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11042,12 +11042,12 @@
     "26-27-prem-brighton-hove-albion-vs-manchester-city": {
       "matchId": "26-27-prem-brighton-hove-albion-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.3238,
-        "draw": 0.2682,
-        "awayWin": 0.4079
+        "homeWin": 0.3239,
+        "draw": 0.268,
+        "awayWin": 0.4081
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810506+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.165674+00:00",
       "kickoffTimeUtc": "2027-01-23T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11055,12 +11055,12 @@
     "26-27-prem-brighton-hove-albion-vs-manchester-united": {
       "matchId": "26-27-prem-brighton-hove-albion-vs-manchester-united",
       "probabilities": {
-        "homeWin": 0.5381,
-        "draw": 0.2423,
-        "awayWin": 0.2196
+        "homeWin": 0.538,
+        "draw": 0.2421,
+        "awayWin": 0.2198
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809107+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.162147+00:00",
       "kickoffTimeUtc": "2027-01-02T12:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11081,12 +11081,12 @@
     "26-27-prem-brighton-hove-albion-vs-nottingham-forest": {
       "matchId": "26-27-prem-brighton-hove-albion-vs-nottingham-forest",
       "probabilities": {
-        "homeWin": 0.5414,
-        "draw": 0.2593,
-        "awayWin": 0.1993
+        "homeWin": 0.5413,
+        "draw": 0.2592,
+        "awayWin": 0.1995
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815529+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.178382+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11095,11 +11095,11 @@
       "matchId": "26-27-prem-brighton-hove-albion-vs-sunderland",
       "probabilities": {
         "homeWin": 0.5605,
-        "draw": 0.2631,
-        "awayWin": 0.1764
+        "draw": 0.2629,
+        "awayWin": 0.1766
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815982+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179546+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11107,12 +11107,12 @@
     "26-27-prem-brighton-hove-albion-vs-tottenham-hotspur": {
       "matchId": "26-27-prem-brighton-hove-albion-vs-tottenham-hotspur",
       "probabilities": {
-        "homeWin": 0.5424,
-        "draw": 0.2518,
-        "awayWin": 0.2058
+        "homeWin": 0.5423,
+        "draw": 0.2517,
+        "awayWin": 0.206
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812493+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170647+00:00",
       "kickoffTimeUtc": "2027-02-22T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11133,12 +11133,12 @@
     "26-27-prem-chelsea-vs-arsenal": {
       "matchId": "26-27-prem-chelsea-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.243,
-        "draw": 0.2617,
-        "awayWin": 0.4953
+        "homeWin": 0.2456,
+        "draw": 0.2599,
+        "awayWin": 0.4945
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813472+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.173152+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11160,11 +11160,11 @@
       "matchId": "26-27-prem-chelsea-vs-brentford",
       "probabilities": {
         "homeWin": 0.4248,
-        "draw": 0.2516,
-        "awayWin": 0.3236
+        "draw": 0.2514,
+        "awayWin": 0.3237
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817280+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182749+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11185,12 +11185,12 @@
     "26-27-prem-chelsea-vs-coventry-city": {
       "matchId": "26-27-prem-chelsea-vs-coventry-city",
       "probabilities": {
-        "homeWin": 0.7223,
+        "homeWin": 0.7221,
         "draw": 0.1642,
-        "awayWin": 0.1135
+        "awayWin": 0.1137
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813111+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.172283+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11212,11 +11212,11 @@
       "matchId": "26-27-prem-chelsea-vs-everton",
       "probabilities": {
         "homeWin": 0.5216,
-        "draw": 0.2558,
-        "awayWin": 0.2225
+        "draw": 0.2557,
+        "awayWin": 0.2227
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816445+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.180603+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11225,11 +11225,11 @@
       "matchId": "26-27-prem-chelsea-vs-fulham",
       "probabilities": {
         "homeWin": 0.5423,
-        "draw": 0.2451,
-        "awayWin": 0.2126
+        "draw": 0.245,
+        "awayWin": 0.2128
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814309+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.175281+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11250,12 +11250,12 @@
     "26-27-prem-chelsea-vs-ipswich-town": {
       "matchId": "26-27-prem-chelsea-vs-ipswich-town",
       "probabilities": {
-        "homeWin": 0.7251,
+        "homeWin": 0.7249,
         "draw": 0.1658,
-        "awayWin": 0.1091
+        "awayWin": 0.1092
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812232+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170026+00:00",
       "kickoffTimeUtc": "2027-02-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11289,12 +11289,12 @@
     "26-27-prem-chelsea-vs-manchester-city": {
       "matchId": "26-27-prem-chelsea-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.2753,
-        "draw": 0.2414,
-        "awayWin": 0.4833
+        "homeWin": 0.2754,
+        "draw": 0.2412,
+        "awayWin": 0.4834
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815192+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.177527+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11315,12 +11315,12 @@
     "26-27-prem-chelsea-vs-newcastle-united": {
       "matchId": "26-27-prem-chelsea-vs-newcastle-united",
       "probabilities": {
-        "homeWin": 0.4488,
-        "draw": 0.246,
-        "awayWin": 0.3052
+        "homeWin": 0.4487,
+        "draw": 0.2459,
+        "awayWin": 0.3054
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809446+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.162934+00:00",
       "kickoffTimeUtc": "2027-01-03T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11329,11 +11329,11 @@
       "matchId": "26-27-prem-chelsea-vs-nottingham-forest",
       "probabilities": {
         "homeWin": 0.5032,
-        "draw": 0.2534,
-        "awayWin": 0.2434
+        "draw": 0.2532,
+        "awayWin": 0.2436
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810903+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166771+00:00",
       "kickoffTimeUtc": "2027-01-30T17:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11342,11 +11342,11 @@
       "matchId": "26-27-prem-chelsea-vs-sunderland",
       "probabilities": {
         "homeWin": 0.5265,
-        "draw": 0.2583,
-        "awayWin": 0.2152
+        "draw": 0.2582,
+        "awayWin": 0.2153
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809989+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.164365+00:00",
       "kickoffTimeUtc": "2027-01-16T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11367,12 +11367,12 @@
     "26-27-prem-coventry-city-vs-afc-bournemouth": {
       "matchId": "26-27-prem-coventry-city-vs-afc-bournemouth",
       "probabilities": {
-        "homeWin": 0.2267,
-        "draw": 0.2394,
-        "awayWin": 0.5339
+        "homeWin": 0.2268,
+        "draw": 0.2392,
+        "awayWin": 0.534
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812619+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170984+00:00",
       "kickoffTimeUtc": "2027-02-27T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11380,12 +11380,12 @@
     "26-27-prem-coventry-city-vs-arsenal": {
       "matchId": "26-27-prem-coventry-city-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.0874,
-        "draw": 0.1723,
-        "awayWin": 0.7404
+        "homeWin": 0.0881,
+        "draw": 0.171,
+        "awayWin": 0.7408
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814351+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.175385+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11406,12 +11406,12 @@
     "26-27-prem-coventry-city-vs-brentford": {
       "matchId": "26-27-prem-coventry-city-vs-brentford",
       "probabilities": {
-        "homeWin": 0.1861,
-        "draw": 0.22,
-        "awayWin": 0.594
+        "homeWin": 0.1862,
+        "draw": 0.2198,
+        "awayWin": 0.5939
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.808750+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.161230+00:00",
       "kickoffTimeUtc": "2026-12-30T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11458,12 +11458,12 @@
     "26-27-prem-coventry-city-vs-everton": {
       "matchId": "26-27-prem-coventry-city-vs-everton",
       "probabilities": {
-        "homeWin": 0.2729,
-        "draw": 0.2732,
-        "awayWin": 0.4539
+        "homeWin": 0.2731,
+        "draw": 0.2729,
+        "awayWin": 0.454
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809948+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.164258+00:00",
       "kickoffTimeUtc": "2027-01-16T12:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11510,12 +11510,12 @@
     "26-27-prem-coventry-city-vs-leeds-united": {
       "matchId": "26-27-prem-coventry-city-vs-leeds-united",
       "probabilities": {
-        "homeWin": 0.221,
-        "draw": 0.2514,
+        "homeWin": 0.2212,
+        "draw": 0.2512,
         "awayWin": 0.5276
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810986+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166990+00:00",
       "kickoffTimeUtc": "2027-01-31T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11523,12 +11523,12 @@
     "26-27-prem-coventry-city-vs-liverpool": {
       "matchId": "26-27-prem-coventry-city-vs-liverpool",
       "probabilities": {
-        "homeWin": 0.1379,
-        "draw": 0.1931,
+        "homeWin": 0.138,
+        "draw": 0.193,
         "awayWin": 0.669
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811801+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.169058+00:00",
       "kickoffTimeUtc": "2027-02-10T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11536,12 +11536,12 @@
     "26-27-prem-coventry-city-vs-manchester-city": {
       "matchId": "26-27-prem-coventry-city-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.0952,
-        "draw": 0.1575,
-        "awayWin": 0.7473
+        "homeWin": 0.0953,
+        "draw": 0.1574,
+        "awayWin": 0.7472
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813513+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.173256+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11549,12 +11549,12 @@
     "26-27-prem-coventry-city-vs-manchester-united": {
       "matchId": "26-27-prem-coventry-city-vs-manchester-united",
       "probabilities": {
-        "homeWin": 0.2314,
-        "draw": 0.2297,
+        "homeWin": 0.2316,
+        "draw": 0.2295,
         "awayWin": 0.5389
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815571+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.178486+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11575,12 +11575,12 @@
     "26-27-prem-coventry-city-vs-nottingham-forest": {
       "matchId": "26-27-prem-coventry-city-vs-nottingham-forest",
       "probabilities": {
-        "homeWin": 0.253,
-        "draw": 0.2597,
-        "awayWin": 0.4873
+        "homeWin": 0.2531,
+        "draw": 0.2595,
+        "awayWin": 0.4874
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817321+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182860+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11601,12 +11601,12 @@
     "26-27-prem-coventry-city-vs-tottenham-hotspur": {
       "matchId": "26-27-prem-coventry-city-vs-tottenham-hotspur",
       "probabilities": {
-        "homeWin": 0.2462,
-        "draw": 0.2481,
+        "homeWin": 0.2464,
+        "draw": 0.2479,
         "awayWin": 0.5057
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816485+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.180709+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11614,12 +11614,12 @@
     "26-27-prem-crystal-palace-vs-afc-bournemouth": {
       "matchId": "26-27-prem-crystal-palace-vs-afc-bournemouth",
       "probabilities": {
-        "homeWin": 0.3476,
-        "draw": 0.2731,
-        "awayWin": 0.3793
+        "homeWin": 0.3491,
+        "draw": 0.2711,
+        "awayWin": 0.3798
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.808796+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.161343+00:00",
       "kickoffTimeUtc": "2026-12-30T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11640,12 +11640,12 @@
     "26-27-prem-crystal-palace-vs-aston-villa": {
       "matchId": "26-27-prem-crystal-palace-vs-aston-villa",
       "probabilities": {
-        "homeWin": 0.3037,
-        "draw": 0.2612,
-        "awayWin": 0.4352
+        "homeWin": 0.3049,
+        "draw": 0.2593,
+        "awayWin": 0.4358
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815613+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.178590+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11653,12 +11653,12 @@
     "26-27-prem-crystal-palace-vs-brentford": {
       "matchId": "26-27-prem-crystal-palace-vs-brentford",
       "probabilities": {
-        "homeWin": 0.3001,
-        "draw": 0.2655,
-        "awayWin": 0.4344
+        "homeWin": 0.3013,
+        "draw": 0.2636,
+        "awayWin": 0.4351
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811676+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.168715+00:00",
       "kickoffTimeUtc": "2027-02-09T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11666,12 +11666,12 @@
     "26-27-prem-crystal-palace-vs-brighton-hove-albion": {
       "matchId": "26-27-prem-crystal-palace-vs-brighton-hove-albion",
       "probabilities": {
-        "homeWin": 0.258,
-        "draw": 0.2642,
-        "awayWin": 0.4778
+        "homeWin": 0.2589,
+        "draw": 0.2623,
+        "awayWin": 0.4788
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816525+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.180836+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11679,12 +11679,12 @@
     "26-27-prem-crystal-palace-vs-chelsea": {
       "matchId": "26-27-prem-crystal-palace-vs-chelsea",
       "probabilities": {
-        "homeWin": 0.3135,
-        "draw": 0.2532,
-        "awayWin": 0.4333
+        "homeWin": 0.3148,
+        "draw": 0.2513,
+        "awayWin": 0.4339
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809742+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.163690+00:00",
       "kickoffTimeUtc": "2027-01-06T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11692,12 +11692,12 @@
     "26-27-prem-crystal-palace-vs-coventry-city": {
       "matchId": "26-27-prem-crystal-palace-vs-coventry-city",
       "probabilities": {
-        "homeWin": 0.5808,
-        "draw": 0.2258,
-        "awayWin": 0.1934
+        "homeWin": 0.5835,
+        "draw": 0.2236,
+        "awayWin": 0.1929
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811345+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.167872+00:00",
       "kickoffTimeUtc": "2027-02-06T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11705,12 +11705,12 @@
     "26-27-prem-crystal-palace-vs-everton": {
       "matchId": "26-27-prem-crystal-palace-vs-everton",
       "probabilities": {
-        "homeWin": 0.3916,
-        "draw": 0.293,
-        "awayWin": 0.3154
+        "homeWin": 0.3936,
+        "draw": 0.2908,
+        "awayWin": 0.3157
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814392+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.175488+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11718,12 +11718,12 @@
     "26-27-prem-crystal-palace-vs-fulham": {
       "matchId": "26-27-prem-crystal-palace-vs-fulham",
       "probabilities": {
-        "homeWin": 0.4088,
-        "draw": 0.2848,
-        "awayWin": 0.3064
+        "homeWin": 0.4108,
+        "draw": 0.2826,
+        "awayWin": 0.3065
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813555+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.173360+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11757,12 +11757,12 @@
     "26-27-prem-crystal-palace-vs-leeds-united": {
       "matchId": "26-27-prem-crystal-palace-vs-leeds-united",
       "probabilities": {
-        "homeWin": 0.3353,
-        "draw": 0.2865,
-        "awayWin": 0.3782
+        "homeWin": 0.3368,
+        "draw": 0.2845,
+        "awayWin": 0.3787
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817363+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182964+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11835,12 +11835,12 @@
     "26-27-prem-crystal-palace-vs-sunderland": {
       "matchId": "26-27-prem-crystal-palace-vs-sunderland",
       "probabilities": {
-        "homeWin": 0.3973,
-        "draw": 0.2972,
-        "awayWin": 0.3054
+        "homeWin": 0.3994,
+        "draw": 0.2951,
+        "awayWin": 0.3055
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812660+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.171088+00:00",
       "kickoffTimeUtc": "2027-02-27T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11848,12 +11848,12 @@
     "26-27-prem-crystal-palace-vs-tottenham-hotspur": {
       "matchId": "26-27-prem-crystal-palace-vs-tottenham-hotspur",
       "probabilities": {
-        "homeWin": 0.3691,
-        "draw": 0.2761,
-        "awayWin": 0.3548
+        "homeWin": 0.3708,
+        "draw": 0.2741,
+        "awayWin": 0.3552
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810547+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.165800+00:00",
       "kickoffTimeUtc": "2027-01-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11862,11 +11862,11 @@
       "matchId": "26-27-prem-everton-vs-afc-bournemouth",
       "probabilities": {
         "homeWin": 0.3528,
-        "draw": 0.2955,
-        "awayWin": 0.3517
+        "draw": 0.2952,
+        "awayWin": 0.352
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814763+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176448+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11874,12 +11874,12 @@
     "26-27-prem-everton-vs-arsenal": {
       "matchId": "26-27-prem-everton-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.1721,
-        "draw": 0.2757,
-        "awayWin": 0.5522
+        "homeWin": 0.1738,
+        "draw": 0.2739,
+        "awayWin": 0.5523
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816886+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.181800+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11888,11 +11888,11 @@
       "matchId": "26-27-prem-everton-vs-aston-villa",
       "probabilities": {
         "homeWin": 0.3121,
-        "draw": 0.2847,
-        "awayWin": 0.4032
+        "draw": 0.2845,
+        "awayWin": 0.4033
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809618+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.163370+00:00",
       "kickoffTimeUtc": "2027-01-05T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11901,11 +11901,11 @@
       "matchId": "26-27-prem-everton-vs-brentford",
       "probabilities": {
         "homeWin": 0.3082,
-        "draw": 0.2894,
-        "awayWin": 0.4024
+        "draw": 0.2892,
+        "awayWin": 0.4026
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810587+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.165909+00:00",
       "kickoffTimeUtc": "2027-01-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11913,12 +11913,12 @@
     "26-27-prem-everton-vs-brighton-hove-albion": {
       "matchId": "26-27-prem-everton-vs-brighton-hove-albion",
       "probabilities": {
-        "homeWin": 0.2675,
-        "draw": 0.29,
-        "awayWin": 0.4425
+        "homeWin": 0.2676,
+        "draw": 0.2898,
+        "awayWin": 0.4426
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815238+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.177630+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -11979,11 +11979,11 @@
       "matchId": "26-27-prem-everton-vs-hull-city",
       "probabilities": {
         "homeWin": 0.2851,
-        "draw": 0.3229,
-        "awayWin": 0.392
+        "draw": 0.3227,
+        "awayWin": 0.3922
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816038+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179649+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12004,12 +12004,12 @@
     "26-27-prem-everton-vs-leeds-united": {
       "matchId": "26-27-prem-everton-vs-leeds-united",
       "probabilities": {
-        "homeWin": 0.3397,
-        "draw": 0.3098,
-        "awayWin": 0.3505
+        "homeWin": 0.3398,
+        "draw": 0.3096,
+        "awayWin": 0.3507
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811841+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.169163+00:00",
       "kickoffTimeUtc": "2027-02-10T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12030,12 +12030,12 @@
     "26-27-prem-everton-vs-manchester-city": {
       "matchId": "26-27-prem-everton-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.1928,
-        "draw": 0.2554,
-        "awayWin": 0.5518
+        "homeWin": 0.1929,
+        "draw": 0.2552,
+        "awayWin": 0.5519
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.808701+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.161113+00:00",
       "kickoffTimeUtc": "2026-12-29T20:15:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12056,12 +12056,12 @@
     "26-27-prem-everton-vs-newcastle-united": {
       "matchId": "26-27-prem-everton-vs-newcastle-united",
       "probabilities": {
-        "homeWin": 0.3269,
-        "draw": 0.2871,
-        "awayWin": 0.3859
+        "homeWin": 0.327,
+        "draw": 0.2869,
+        "awayWin": 0.3861
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811512+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.168295+00:00",
       "kickoffTimeUtc": "2027-02-07T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12070,11 +12070,11 @@
       "matchId": "26-27-prem-everton-vs-nottingham-forest",
       "probabilities": {
         "homeWin": 0.3751,
-        "draw": 0.3076,
-        "awayWin": 0.3173
+        "draw": 0.3074,
+        "awayWin": 0.3175
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812700+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.171192+00:00",
       "kickoffTimeUtc": "2027-02-27T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12096,11 +12096,11 @@
       "matchId": "26-27-prem-everton-vs-tottenham-hotspur",
       "probabilities": {
         "homeWin": 0.3727,
-        "draw": 0.2979,
-        "awayWin": 0.3294
+        "draw": 0.2977,
+        "awayWin": 0.3296
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813919+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174325+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12121,12 +12121,12 @@
     "26-27-prem-fulham-vs-arsenal": {
       "matchId": "26-27-prem-fulham-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.1641,
-        "draw": 0.2631,
-        "awayWin": 0.5728
+        "homeWin": 0.1657,
+        "draw": 0.2614,
+        "awayWin": 0.5729
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.808843+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.161457+00:00",
       "kickoffTimeUtc": "2026-12-30T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12134,12 +12134,12 @@
     "26-27-prem-fulham-vs-aston-villa": {
       "matchId": "26-27-prem-fulham-vs-aston-villa",
       "probabilities": {
-        "homeWin": 0.3026,
-        "draw": 0.2765,
-        "awayWin": 0.4209
+        "homeWin": 0.3027,
+        "draw": 0.2763,
+        "awayWin": 0.421
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810382+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.165355+00:00",
       "kickoffTimeUtc": "2027-01-23T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12186,12 +12186,12 @@
     "26-27-prem-fulham-vs-coventry-city": {
       "matchId": "26-27-prem-fulham-vs-coventry-city",
       "probabilities": {
-        "homeWin": 0.568,
-        "draw": 0.2403,
-        "awayWin": 0.1917
+        "homeWin": 0.5679,
+        "draw": 0.2401,
+        "awayWin": 0.192
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816929+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.181907+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12213,11 +12213,11 @@
       "matchId": "26-27-prem-fulham-vs-everton",
       "probabilities": {
         "homeWin": 0.385,
-        "draw": 0.3086,
-        "awayWin": 0.3064
+        "draw": 0.3084,
+        "awayWin": 0.3066
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815653+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.178693+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12238,12 +12238,12 @@
     "26-27-prem-fulham-vs-ipswich-town": {
       "matchId": "26-27-prem-fulham-vs-ipswich-town",
       "probabilities": {
-        "homeWin": 0.5723,
-        "draw": 0.2434,
-        "awayWin": 0.1843
+        "homeWin": 0.5722,
+        "draw": 0.2432,
+        "awayWin": 0.1846
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816082+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179770+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12251,12 +12251,12 @@
     "26-27-prem-fulham-vs-leeds-united": {
       "matchId": "26-27-prem-fulham-vs-leeds-united",
       "probabilities": {
-        "homeWin": 0.3317,
-        "draw": 0.3023,
-        "awayWin": 0.3661
+        "homeWin": 0.3318,
+        "draw": 0.302,
+        "awayWin": 0.3662
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812536+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170769+00:00",
       "kickoffTimeUtc": "2027-02-26T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12264,12 +12264,12 @@
     "26-27-prem-fulham-vs-liverpool": {
       "matchId": "26-27-prem-fulham-vs-liverpool",
       "probabilities": {
-        "homeWin": 0.2398,
-        "draw": 0.2686,
-        "awayWin": 0.4916
+        "homeWin": 0.2399,
+        "draw": 0.2684,
+        "awayWin": 0.4917
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813960+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174427+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12277,12 +12277,12 @@
     "26-27-prem-fulham-vs-manchester-city": {
       "matchId": "26-27-prem-fulham-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.1835,
-        "draw": 0.2437,
-        "awayWin": 0.5728
+        "homeWin": 0.1836,
+        "draw": 0.2435,
+        "awayWin": 0.5729
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811552+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.168400+00:00",
       "kickoffTimeUtc": "2027-02-07T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12316,12 +12316,12 @@
     "26-27-prem-fulham-vs-nottingham-forest": {
       "matchId": "26-27-prem-fulham-vs-nottingham-forest",
       "probabilities": {
-        "homeWin": 0.3674,
-        "draw": 0.3009,
-        "awayWin": 0.3316
+        "homeWin": 0.3675,
+        "draw": 0.3007,
+        "awayWin": 0.3318
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811882+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.169269+00:00",
       "kickoffTimeUtc": "2027-02-10T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12329,12 +12329,12 @@
     "26-27-prem-fulham-vs-sunderland": {
       "matchId": "26-27-prem-fulham-vs-sunderland",
       "probabilities": {
-        "homeWin": 0.3901,
-        "draw": 0.3131,
-        "awayWin": 0.2968
+        "homeWin": 0.3903,
+        "draw": 0.3128,
+        "awayWin": 0.2969
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814805+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176552+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12342,12 +12342,12 @@
     "26-27-prem-fulham-vs-tottenham-hotspur": {
       "matchId": "26-27-prem-fulham-vs-tottenham-hotspur",
       "probabilities": {
-        "homeWin": 0.3644,
-        "draw": 0.2913,
-        "awayWin": 0.3443
+        "homeWin": 0.3645,
+        "draw": 0.291,
+        "awayWin": 0.3445
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809784+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.163823+00:00",
       "kickoffTimeUtc": "2027-01-06T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12356,11 +12356,11 @@
       "matchId": "26-27-prem-hull-city-vs-afc-bournemouth",
       "probabilities": {
         "homeWin": 0.4634,
-        "draw": 0.2908,
-        "awayWin": 0.2458
+        "draw": 0.2906,
+        "awayWin": 0.2459
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815693+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.178820+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12368,12 +12368,12 @@
     "26-27-prem-hull-city-vs-arsenal": {
       "matchId": "26-27-prem-hull-city-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.253,
-        "draw": 0.3165,
-        "awayWin": 0.4305
+        "homeWin": 0.2558,
+        "draw": 0.3143,
+        "awayWin": 0.4299
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810029+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.164471+00:00",
       "kickoffTimeUtc": "2027-01-16T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12420,12 +12420,12 @@
     "26-27-prem-hull-city-vs-chelsea": {
       "matchId": "26-27-prem-hull-city-vs-chelsea",
       "probabilities": {
-        "homeWin": 0.4375,
-        "draw": 0.2795,
-        "awayWin": 0.2831
+        "homeWin": 0.4376,
+        "draw": 0.2793,
+        "awayWin": 0.2832
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814000+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174529+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12434,11 +12434,11 @@
       "matchId": "26-27-prem-hull-city-vs-coventry-city",
       "probabilities": {
         "homeWin": 0.6843,
-        "draw": 0.2037,
-        "awayWin": 0.1119
+        "draw": 0.2036,
+        "awayWin": 0.1121
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814846+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176656+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12446,12 +12446,12 @@
     "26-27-prem-hull-city-vs-crystal-palace": {
       "matchId": "26-27-prem-hull-city-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.5365,
-        "draw": 0.2706,
-        "awayWin": 0.1928
+        "homeWin": 0.5379,
+        "draw": 0.2686,
+        "awayWin": 0.1935
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811029+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.167096+00:00",
       "kickoffTimeUtc": "2027-01-31T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12472,12 +12472,12 @@
     "26-27-prem-hull-city-vs-fulham": {
       "matchId": "26-27-prem-hull-city-vs-fulham",
       "probabilities": {
-        "homeWin": 0.5163,
-        "draw": 0.289,
-        "awayWin": 0.1947
+        "homeWin": 0.5164,
+        "draw": 0.2887,
+        "awayWin": 0.1949
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816566+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.180941+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12498,12 +12498,12 @@
     "26-27-prem-hull-city-vs-leeds-united": {
       "matchId": "26-27-prem-hull-city-vs-leeds-united",
       "probabilities": {
-        "homeWin": 0.4447,
-        "draw": 0.3072,
-        "awayWin": 0.2481
+        "homeWin": 0.4448,
+        "draw": 0.307,
+        "awayWin": 0.2482
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.808590+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.160825+00:00",
       "kickoffTimeUtc": "2026-12-29T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12524,12 +12524,12 @@
     "26-27-prem-hull-city-vs-manchester-city": {
       "matchId": "26-27-prem-hull-city-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.2864,
-        "draw": 0.2915,
-        "awayWin": 0.4221
+        "homeWin": 0.2866,
+        "draw": 0.2913,
+        "awayWin": 0.4222
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812577+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170880+00:00",
       "kickoffTimeUtc": "2027-02-27T12:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12550,12 +12550,12 @@
     "26-27-prem-hull-city-vs-newcastle-united": {
       "matchId": "26-27-prem-hull-city-vs-newcastle-united",
       "probabilities": {
-        "homeWin": 0.4385,
-        "draw": 0.2888,
-        "awayWin": 0.2726
+        "homeWin": 0.4386,
+        "draw": 0.2886,
+        "awayWin": 0.2727
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817403+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.183067+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12576,12 +12576,12 @@
     "26-27-prem-hull-city-vs-sunderland": {
       "matchId": "26-27-prem-hull-city-vs-sunderland",
       "probabilities": {
-        "homeWin": 0.5,
-        "draw": 0.3037,
+        "homeWin": 0.5002,
+        "draw": 0.3035,
         "awayWin": 0.1963
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811717+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.168847+00:00",
       "kickoffTimeUtc": "2027-02-09T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12615,12 +12615,12 @@
     "26-27-prem-ipswich-town-vs-arsenal": {
       "matchId": "26-27-prem-ipswich-town-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.0843,
-        "draw": 0.1744,
-        "awayWin": 0.7412
+        "homeWin": 0.0851,
+        "draw": 0.1731,
+        "awayWin": 0.7418
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812029+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.169581+00:00",
       "kickoffTimeUtc": "2027-02-11T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12654,12 +12654,12 @@
     "26-27-prem-ipswich-town-vs-brighton-hove-albion": {
       "matchId": "26-27-prem-ipswich-town-vs-brighton-hove-albion",
       "probabilities": {
-        "homeWin": 0.1487,
-        "draw": 0.2119,
+        "homeWin": 0.1488,
+        "draw": 0.2118,
         "awayWin": 0.6394
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812739+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.171295+00:00",
       "kickoffTimeUtc": "2027-02-27T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12667,12 +12667,12 @@
     "26-27-prem-ipswich-town-vs-chelsea": {
       "matchId": "26-27-prem-ipswich-town-vs-chelsea",
       "probabilities": {
-        "homeWin": 0.1845,
-        "draw": 0.2119,
+        "homeWin": 0.1846,
+        "draw": 0.2118,
         "awayWin": 0.6036
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809018+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.161925+00:00",
       "kickoffTimeUtc": "2026-12-30T20:15:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12681,11 +12681,11 @@
       "matchId": "26-27-prem-ipswich-town-vs-coventry-city",
       "probabilities": {
         "homeWin": 0.4241,
-        "draw": 0.2513,
-        "awayWin": 0.3246
+        "draw": 0.2511,
+        "awayWin": 0.3249
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809823+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.163934+00:00",
       "kickoffTimeUtc": "2027-01-06T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12693,12 +12693,12 @@
     "26-27-prem-ipswich-town-vs-crystal-palace": {
       "matchId": "26-27-prem-ipswich-town-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.2811,
-        "draw": 0.2584,
-        "awayWin": 0.4605
+        "homeWin": 0.2809,
+        "draw": 0.2563,
+        "awayWin": 0.4629
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814038+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174633+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12706,12 +12706,12 @@
     "26-27-prem-ipswich-town-vs-everton": {
       "matchId": "26-27-prem-ipswich-town-vs-everton",
       "probabilities": {
-        "homeWin": 0.2624,
-        "draw": 0.2777,
+        "homeWin": 0.2626,
+        "draw": 0.2775,
         "awayWin": 0.4599
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817444+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.183170+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12732,12 +12732,12 @@
     "26-27-prem-ipswich-town-vs-hull-city": {
       "matchId": "26-27-prem-ipswich-town-vs-hull-city",
       "probabilities": {
-        "homeWin": 0.1723,
-        "draw": 0.2528,
-        "awayWin": 0.5749
+        "homeWin": 0.1724,
+        "draw": 0.2526,
+        "awayWin": 0.575
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810423+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.165462+00:00",
       "kickoffTimeUtc": "2027-01-23T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12745,12 +12745,12 @@
     "26-27-prem-ipswich-town-vs-leeds-united": {
       "matchId": "26-27-prem-ipswich-town-vs-leeds-united",
       "probabilities": {
-        "homeWin": 0.2124,
-        "draw": 0.2549,
+        "homeWin": 0.2126,
+        "draw": 0.2547,
         "awayWin": 0.5327
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815733+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.178926+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12771,12 +12771,12 @@
     "26-27-prem-ipswich-town-vs-manchester-city": {
       "matchId": "26-27-prem-ipswich-town-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.0917,
-        "draw": 0.1592,
+        "homeWin": 0.0918,
+        "draw": 0.1591,
         "awayWin": 0.7491
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816606+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.181049+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12784,12 +12784,12 @@
     "26-27-prem-ipswich-town-vs-manchester-united": {
       "matchId": "26-27-prem-ipswich-town-vs-manchester-united",
       "probabilities": {
-        "homeWin": 0.2221,
-        "draw": 0.2329,
-        "awayWin": 0.545
+        "homeWin": 0.2222,
+        "draw": 0.2327,
+        "awayWin": 0.5451
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814886+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176778+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12836,12 +12836,12 @@
     "26-27-prem-ipswich-town-vs-tottenham-hotspur": {
       "matchId": "26-27-prem-ipswich-town-vs-tottenham-hotspur",
       "probabilities": {
-        "homeWin": 0.2365,
-        "draw": 0.2518,
-        "awayWin": 0.5117
+        "homeWin": 0.2367,
+        "draw": 0.2516,
+        "awayWin": 0.5118
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811262+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.167636+00:00",
       "kickoffTimeUtc": "2027-02-06T12:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12850,11 +12850,11 @@
       "matchId": "26-27-prem-leeds-united-vs-afc-bournemouth",
       "probabilities": {
         "homeWin": 0.4186,
-        "draw": 0.2842,
-        "awayWin": 0.2971
+        "draw": 0.284,
+        "awayWin": 0.2974
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811218+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.167531+00:00",
       "kickoffTimeUtc": "2027-02-05T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12862,12 +12862,12 @@
     "26-27-prem-leeds-united-vs-arsenal": {
       "matchId": "26-27-prem-leeds-united-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.214,
-        "draw": 0.2867,
-        "awayWin": 0.4993
+        "homeWin": 0.2162,
+        "draw": 0.2848,
+        "awayWin": 0.499
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816125+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179879+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12876,11 +12876,11 @@
       "matchId": "26-27-prem-leeds-united-vs-aston-villa",
       "probabilities": {
         "homeWin": 0.3758,
-        "draw": 0.2792,
-        "awayWin": 0.345
+        "draw": 0.279,
+        "awayWin": 0.3452
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812278+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170131+00:00",
       "kickoffTimeUtc": "2027-02-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12902,11 +12902,11 @@
       "matchId": "26-27-prem-leeds-united-vs-brighton-hove-albion",
       "probabilities": {
         "homeWin": 0.3248,
-        "draw": 0.2896,
-        "awayWin": 0.3856
+        "draw": 0.2894,
+        "awayWin": 0.3858
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813595+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.173464+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12915,11 +12915,11 @@
       "matchId": "26-27-prem-leeds-united-vs-chelsea",
       "probabilities": {
         "homeWin": 0.3885,
-        "draw": 0.2699,
-        "awayWin": 0.3416
+        "draw": 0.2697,
+        "awayWin": 0.3418
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810745+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166332+00:00",
       "kickoffTimeUtc": "2027-01-25T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12954,11 +12954,11 @@
       "matchId": "26-27-prem-leeds-united-vs-everton",
       "probabilities": {
         "homeWin": 0.4572,
-        "draw": 0.2974,
-        "awayWin": 0.2454
+        "draw": 0.2972,
+        "awayWin": 0.2456
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809063+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.162036+00:00",
       "kickoffTimeUtc": "2027-01-01T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -12980,11 +12980,11 @@
       "matchId": "26-27-prem-leeds-united-vs-hull-city",
       "probabilities": {
         "homeWin": 0.3406,
-        "draw": 0.3183,
-        "awayWin": 0.3411
+        "draw": 0.318,
+        "awayWin": 0.3414
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813151+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.172388+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13005,12 +13005,12 @@
     "26-27-prem-leeds-united-vs-liverpool": {
       "matchId": "26-27-prem-leeds-united-vs-liverpool",
       "probabilities": {
-        "homeWin": 0.3052,
-        "draw": 0.281,
-        "awayWin": 0.4137
+        "homeWin": 0.3053,
+        "draw": 0.2808,
+        "awayWin": 0.4139
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815280+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.177733+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13018,12 +13018,12 @@
     "26-27-prem-leeds-united-vs-manchester-city": {
       "matchId": "26-27-prem-leeds-united-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.2413,
-        "draw": 0.2652,
-        "awayWin": 0.4934
+        "homeWin": 0.2414,
+        "draw": 0.265,
+        "awayWin": 0.4936
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809864+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.164043+00:00",
       "kickoffTimeUtc": "2027-01-06T20:15:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13058,11 +13058,11 @@
       "matchId": "26-27-prem-leeds-united-vs-nottingham-forest",
       "probabilities": {
         "homeWin": 0.4406,
-        "draw": 0.2927,
-        "awayWin": 0.2666
+        "draw": 0.2925,
+        "awayWin": 0.2669
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814433+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.175592+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13071,11 +13071,11 @@
       "matchId": "26-27-prem-leeds-united-vs-sunderland",
       "probabilities": {
         "homeWin": 0.4617,
-        "draw": 0.3008,
-        "awayWin": 0.2375
+        "draw": 0.3006,
+        "awayWin": 0.2377
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816971+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182011+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13096,12 +13096,12 @@
     "26-27-prem-liverpool-vs-afc-bournemouth": {
       "matchId": "26-27-prem-liverpool-vs-afc-bournemouth",
       "probabilities": {
-        "homeWin": 0.5534,
-        "draw": 0.2417,
-        "awayWin": 0.2049
+        "homeWin": 0.5533,
+        "draw": 0.2416,
+        "awayWin": 0.2051
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817484+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.183276+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13123,11 +13123,11 @@
       "matchId": "26-27-prem-liverpool-vs-aston-villa",
       "probabilities": {
         "homeWin": 0.509,
-        "draw": 0.2464,
-        "awayWin": 0.2446
+        "draw": 0.2463,
+        "awayWin": 0.2448
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813215+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.172494+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13136,11 +13136,11 @@
       "matchId": "26-27-prem-liverpool-vs-brentford",
       "probabilities": {
         "homeWin": 0.5019,
-        "draw": 0.2517,
-        "awayWin": 0.2463
+        "draw": 0.2516,
+        "awayWin": 0.2465
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816646+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.181153+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13161,12 +13161,12 @@
     "26-27-prem-liverpool-vs-chelsea": {
       "matchId": "26-27-prem-liverpool-vs-chelsea",
       "probabilities": {
-        "homeWin": 0.526,
-        "draw": 0.2355,
-        "awayWin": 0.2385
+        "homeWin": 0.5259,
+        "draw": 0.2354,
+        "awayWin": 0.2387
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815772+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179030+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13174,12 +13174,12 @@
     "26-27-prem-liverpool-vs-coventry-city": {
       "matchId": "26-27-prem-liverpool-vs-coventry-city",
       "probabilities": {
-        "homeWin": 0.7792,
+        "homeWin": 0.779,
         "draw": 0.1429,
-        "awayWin": 0.0779
+        "awayWin": 0.0781
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809271+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.162477+00:00",
       "kickoffTimeUtc": "2027-01-02T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13187,12 +13187,12 @@
     "26-27-prem-liverpool-vs-crystal-palace": {
       "matchId": "26-27-prem-liverpool-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.6322,
-        "draw": 0.2149,
-        "awayWin": 0.153
+        "homeWin": 0.6335,
+        "draw": 0.2131,
+        "awayWin": 0.1533
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810069+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.164578+00:00",
       "kickoffTimeUtc": "2027-01-16T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13200,12 +13200,12 @@
     "26-27-prem-liverpool-vs-everton": {
       "matchId": "26-27-prem-liverpool-vs-everton",
       "probabilities": {
-        "homeWin": 0.5887,
-        "draw": 0.2451,
-        "awayWin": 0.1662
+        "homeWin": 0.5886,
+        "draw": 0.245,
+        "awayWin": 0.1665
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810785+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166437+00:00",
       "kickoffTimeUtc": "2027-01-30T12:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13226,12 +13226,12 @@
     "26-27-prem-liverpool-vs-hull-city": {
       "matchId": "26-27-prem-liverpool-vs-hull-city",
       "probabilities": {
-        "homeWin": 0.4588,
-        "draw": 0.2882,
-        "awayWin": 0.253
+        "homeWin": 0.4586,
+        "draw": 0.2881,
+        "awayWin": 0.2533
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812408+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170441+00:00",
       "kickoffTimeUtc": "2027-02-21T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13239,12 +13239,12 @@
     "26-27-prem-liverpool-vs-ipswich-town": {
       "matchId": "26-27-prem-liverpool-vs-ipswich-town",
       "probabilities": {
-        "homeWin": 0.7804,
+        "homeWin": 0.7802,
         "draw": 0.1445,
-        "awayWin": 0.0751
+        "awayWin": 0.0753
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813634+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.173568+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13291,12 +13291,12 @@
     "26-27-prem-liverpool-vs-newcastle-united": {
       "matchId": "26-27-prem-liverpool-vs-newcastle-united",
       "probabilities": {
-        "homeWin": 0.5264,
-        "draw": 0.2433,
-        "awayWin": 0.2302
+        "homeWin": 0.5263,
+        "draw": 0.2432,
+        "awayWin": 0.2305
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814473+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.175695+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13356,12 +13356,12 @@
     "26-27-prem-manchester-city-vs-arsenal": {
       "matchId": "26-27-prem-manchester-city-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.38,
-        "draw": 0.2872,
-        "awayWin": 0.3328
+        "homeWin": 0.3839,
+        "draw": 0.2847,
+        "awayWin": 0.3314
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811112+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.167320+00:00",
       "kickoffTimeUtc": "2027-01-31T16:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13369,12 +13369,12 @@
     "26-27-prem-manchester-city-vs-aston-villa": {
       "matchId": "26-27-prem-manchester-city-vs-aston-villa",
       "probabilities": {
-        "homeWin": 0.5949,
-        "draw": 0.2211,
-        "awayWin": 0.184
+        "homeWin": 0.5948,
+        "draw": 0.221,
+        "awayWin": 0.1842
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817011+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182114+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13382,12 +13382,12 @@
     "26-27-prem-manchester-city-vs-brentford": {
       "matchId": "26-27-prem-manchester-city-vs-brentford",
       "probabilities": {
-        "homeWin": 0.5868,
-        "draw": 0.2269,
-        "awayWin": 0.1863
+        "homeWin": 0.5867,
+        "draw": 0.2268,
+        "awayWin": 0.1865
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815812+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179133+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13434,12 +13434,12 @@
     "26-27-prem-manchester-city-vs-crystal-palace": {
       "matchId": "26-27-prem-manchester-city-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.7113,
-        "draw": 0.18,
-        "awayWin": 0.1086
+        "homeWin": 0.7129,
+        "draw": 0.1784,
+        "awayWin": 0.1088
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814927+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176887+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13447,12 +13447,12 @@
     "26-27-prem-manchester-city-vs-everton": {
       "matchId": "26-27-prem-manchester-city-vs-everton",
       "probabilities": {
-        "homeWin": 0.6664,
-        "draw": 0.2115,
-        "awayWin": 0.122
+        "homeWin": 0.6663,
+        "draw": 0.2114,
+        "awayWin": 0.1222
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813259+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.172599+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13512,12 +13512,12 @@
     "26-27-prem-manchester-city-vs-liverpool": {
       "matchId": "26-27-prem-manchester-city-vs-liverpool",
       "probabilities": {
-        "homeWin": 0.5109,
-        "draw": 0.2471,
-        "awayWin": 0.242
+        "homeWin": 0.5108,
+        "draw": 0.247,
+        "awayWin": 0.2422
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816183+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179982+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13525,12 +13525,12 @@
     "26-27-prem-manchester-city-vs-manchester-united": {
       "matchId": "26-27-prem-manchester-city-vs-manchester-united",
       "probabilities": {
-        "homeWin": 0.6561,
+        "homeWin": 0.6559,
         "draw": 0.1979,
-        "awayWin": 0.146
+        "awayWin": 0.1462
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814077+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174752+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13538,12 +13538,12 @@
     "26-27-prem-manchester-city-vs-newcastle-united": {
       "matchId": "26-27-prem-manchester-city-vs-newcastle-united",
       "probabilities": {
-        "homeWin": 0.6118,
-        "draw": 0.2164,
-        "awayWin": 0.1719
+        "homeWin": 0.6116,
+        "draw": 0.2163,
+        "awayWin": 0.1721
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812365+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170338+00:00",
       "kickoffTimeUtc": "2027-02-20T17:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13551,12 +13551,12 @@
     "26-27-prem-manchester-city-vs-nottingham-forest": {
       "matchId": "26-27-prem-manchester-city-vs-nottingham-forest",
       "probabilities": {
-        "homeWin": 0.6534,
+        "homeWin": 0.6533,
         "draw": 0.2124,
-        "awayWin": 0.1342
+        "awayWin": 0.1344
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810110+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.164685+00:00",
       "kickoffTimeUtc": "2027-01-16T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13577,12 +13577,12 @@
     "26-27-prem-manchester-city-vs-tottenham-hotspur": {
       "matchId": "26-27-prem-manchester-city-vs-tottenham-hotspur",
       "probabilities": {
-        "homeWin": 0.6566,
-        "draw": 0.2057,
-        "awayWin": 0.1377
+        "homeWin": 0.6565,
+        "draw": 0.2056,
+        "awayWin": 0.1379
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809489+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.163044+00:00",
       "kickoffTimeUtc": "2027-01-03T16:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13603,12 +13603,12 @@
     "26-27-prem-manchester-united-vs-arsenal": {
       "matchId": "26-27-prem-manchester-united-vs-arsenal",
       "probabilities": {
-        "homeWin": 0.2064,
-        "draw": 0.256,
-        "awayWin": 0.5375
+        "homeWin": 0.2086,
+        "draw": 0.2544,
+        "awayWin": 0.537
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812901+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.171712+00:00",
       "kickoffTimeUtc": "2027-02-28T16:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13642,12 +13642,12 @@
     "26-27-prem-manchester-united-vs-brighton-hove-albion": {
       "matchId": "26-27-prem-manchester-united-vs-brighton-hove-albion",
       "probabilities": {
-        "homeWin": 0.3227,
-        "draw": 0.2638,
-        "awayWin": 0.4135
+        "homeWin": 0.3228,
+        "draw": 0.2636,
+        "awayWin": 0.4136
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811760+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.168953+00:00",
       "kickoffTimeUtc": "2027-02-09T20:15:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13656,11 +13656,11 @@
       "matchId": "26-27-prem-manchester-united-vs-chelsea",
       "probabilities": {
         "homeWin": 0.389,
-        "draw": 0.2466,
-        "awayWin": 0.3644
+        "draw": 0.2464,
+        "awayWin": 0.3646
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811470+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.168189+00:00",
       "kickoffTimeUtc": "2027-02-06T17:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13681,12 +13681,12 @@
     "26-27-prem-manchester-united-vs-crystal-palace": {
       "matchId": "26-27-prem-manchester-united-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.5043,
-        "draw": 0.2475,
-        "awayWin": 0.2482
+        "homeWin": 0.5051,
+        "draw": 0.2457,
+        "awayWin": 0.2492
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815322+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.177861+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13695,11 +13695,11 @@
       "matchId": "26-27-prem-manchester-united-vs-everton",
       "probabilities": {
         "homeWin": 0.4674,
-        "draw": 0.2732,
-        "awayWin": 0.2595
+        "draw": 0.273,
+        "awayWin": 0.2597
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813673+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.173673+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13708,11 +13708,11 @@
       "matchId": "26-27-prem-manchester-united-vs-fulham",
       "probabilities": {
         "homeWin": 0.4869,
-        "draw": 0.2635,
-        "awayWin": 0.2497
+        "draw": 0.2633,
+        "awayWin": 0.2499
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817525+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.183379+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13720,12 +13720,12 @@
     "26-27-prem-manchester-united-vs-hull-city": {
       "matchId": "26-27-prem-manchester-united-vs-hull-city",
       "probabilities": {
-        "homeWin": 0.3426,
-        "draw": 0.2917,
-        "awayWin": 0.3657
+        "homeWin": 0.3425,
+        "draw": 0.2915,
+        "awayWin": 0.366
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814514+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.175822+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13746,12 +13746,12 @@
     "26-27-prem-manchester-united-vs-leeds-united": {
       "matchId": "26-27-prem-manchester-united-vs-leeds-united",
       "probabilities": {
-        "homeWin": 0.4074,
-        "draw": 0.2747,
-        "awayWin": 0.3179
+        "homeWin": 0.4075,
+        "draw": 0.2745,
+        "awayWin": 0.318
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816685+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.181259+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13759,12 +13759,12 @@
     "26-27-prem-manchester-united-vs-liverpool": {
       "matchId": "26-27-prem-manchester-united-vs-liverpool",
       "probabilities": {
-        "homeWin": 0.3011,
-        "draw": 0.255,
-        "awayWin": 0.4439
+        "homeWin": 0.3012,
+        "draw": 0.2548,
+        "awayWin": 0.444
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810705+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166226+00:00",
       "kickoffTimeUtc": "2027-01-24T16:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13786,11 +13786,11 @@
       "matchId": "26-27-prem-manchester-united-vs-newcastle-united",
       "probabilities": {
         "homeWin": 0.3937,
-        "draw": 0.2559,
-        "awayWin": 0.3504
+        "draw": 0.2558,
+        "awayWin": 0.3505
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809907+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.164151+00:00",
       "kickoffTimeUtc": "2027-01-07T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13811,12 +13811,12 @@
     "26-27-prem-manchester-united-vs-sunderland": {
       "matchId": "26-27-prem-manchester-united-vs-sunderland",
       "probabilities": {
-        "homeWin": 0.4727,
-        "draw": 0.2763,
-        "awayWin": 0.251
+        "homeWin": 0.4728,
+        "draw": 0.2761,
+        "awayWin": 0.2511
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.808886+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.161569+00:00",
       "kickoffTimeUtc": "2026-12-30T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13877,11 +13877,11 @@
       "matchId": "26-27-prem-newcastle-united-vs-brentford",
       "probabilities": {
         "homeWin": 0.4083,
-        "draw": 0.2623,
-        "awayWin": 0.3295
+        "draw": 0.2621,
+        "awayWin": 0.3296
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812779+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.171398+00:00",
       "kickoffTimeUtc": "2027-02-27T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13889,12 +13889,12 @@
     "26-27-prem-newcastle-united-vs-brighton-hove-albion": {
       "matchId": "26-27-prem-newcastle-united-vs-brighton-hove-albion",
       "probabilities": {
-        "homeWin": 0.3577,
-        "draw": 0.2696,
-        "awayWin": 0.3727
+        "homeWin": 0.3578,
+        "draw": 0.2694,
+        "awayWin": 0.3728
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810864+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166647+00:00",
       "kickoffTimeUtc": "2027-01-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13903,11 +13903,11 @@
       "matchId": "26-27-prem-newcastle-united-vs-chelsea",
       "probabilities": {
         "homeWin": 0.4279,
-        "draw": 0.2481,
-        "awayWin": 0.324
+        "draw": 0.248,
+        "awayWin": 0.3241
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811923+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.169373+00:00",
       "kickoffTimeUtc": "2027-02-10T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13915,12 +13915,12 @@
     "26-27-prem-newcastle-united-vs-coventry-city": {
       "matchId": "26-27-prem-newcastle-united-vs-coventry-city",
       "probabilities": {
-        "homeWin": 0.6998,
+        "homeWin": 0.6997,
         "draw": 0.1787,
-        "awayWin": 0.1214
+        "awayWin": 0.1216
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816233+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.180085+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13928,12 +13928,12 @@
     "26-27-prem-newcastle-united-vs-crystal-palace": {
       "matchId": "26-27-prem-newcastle-united-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.541,
-        "draw": 0.2419,
-        "awayWin": 0.2171
+        "homeWin": 0.542,
+        "draw": 0.2401,
+        "awayWin": 0.2179
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817051+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182217+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13955,11 +13955,11 @@
       "matchId": "26-27-prem-newcastle-united-vs-fulham",
       "probabilities": {
         "homeWin": 0.5219,
-        "draw": 0.2585,
-        "awayWin": 0.2196
+        "draw": 0.2584,
+        "awayWin": 0.2198
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810149+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.164814+00:00",
       "kickoffTimeUtc": "2027-01-16T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13980,12 +13980,12 @@
     "26-27-prem-newcastle-united-vs-ipswich-town": {
       "matchId": "26-27-prem-newcastle-united-vs-ipswich-town",
       "probabilities": {
-        "homeWin": 0.7026,
+        "homeWin": 0.7025,
         "draw": 0.1806,
-        "awayWin": 0.1168
+        "awayWin": 0.117
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815362+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.177967+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -13994,11 +13994,11 @@
       "matchId": "26-27-prem-newcastle-united-vs-leeds-united",
       "probabilities": {
         "homeWin": 0.4426,
-        "draw": 0.2744,
-        "awayWin": 0.283
+        "draw": 0.2742,
+        "awayWin": 0.2832
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814116+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174864+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14046,11 +14046,11 @@
       "matchId": "26-27-prem-newcastle-united-vs-nottingham-forest",
       "probabilities": {
         "homeWin": 0.4839,
-        "draw": 0.266,
-        "awayWin": 0.25
+        "draw": 0.2659,
+        "awayWin": 0.2502
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.808929+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.161680+00:00",
       "kickoffTimeUtc": "2026-12-30T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14072,11 +14072,11 @@
       "matchId": "26-27-prem-newcastle-united-vs-tottenham-hotspur",
       "probabilities": {
         "homeWin": 0.4828,
-        "draw": 0.2582,
-        "awayWin": 0.259
+        "draw": 0.2581,
+        "awayWin": 0.2591
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814969+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176991+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14085,11 +14085,11 @@
       "matchId": "26-27-prem-nottingham-forest-vs-afc-bournemouth",
       "probabilities": {
         "homeWin": 0.3812,
-        "draw": 0.2861,
-        "awayWin": 0.3327
+        "draw": 0.2859,
+        "awayWin": 0.3329
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810626+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166014+00:00",
       "kickoffTimeUtc": "2027-01-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14110,12 +14110,12 @@
     "26-27-prem-nottingham-forest-vs-aston-villa": {
       "matchId": "26-27-prem-nottingham-forest-vs-aston-villa",
       "probabilities": {
-        "homeWin": 0.3385,
-        "draw": 0.2778,
-        "awayWin": 0.3837
+        "homeWin": 0.3386,
+        "draw": 0.2775,
+        "awayWin": 0.3838
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814168+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.174966+00:00",
       "kickoffTimeUtc": "2027-03-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14123,12 +14123,12 @@
     "26-27-prem-nottingham-forest-vs-brentford": {
       "matchId": "26-27-prem-nottingham-forest-vs-brentford",
       "probabilities": {
-        "homeWin": 0.3342,
-        "draw": 0.2824,
-        "awayWin": 0.3834
+        "homeWin": 0.3343,
+        "draw": 0.2822,
+        "awayWin": 0.3835
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811387+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.167977+00:00",
       "kickoffTimeUtc": "2027-02-06T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14175,12 +14175,12 @@
     "26-27-prem-nottingham-forest-vs-crystal-palace": {
       "matchId": "26-27-prem-nottingham-forest-vs-crystal-palace",
       "probabilities": {
-        "homeWin": 0.4553,
-        "draw": 0.2769,
-        "awayWin": 0.2678
+        "homeWin": 0.4561,
+        "draw": 0.275,
+        "awayWin": 0.2689
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816277+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.180188+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14202,11 +14202,11 @@
       "matchId": "26-27-prem-nottingham-forest-vs-fulham",
       "probabilities": {
         "homeWin": 0.4393,
-        "draw": 0.2934,
-        "awayWin": 0.2673
+        "draw": 0.2931,
+        "awayWin": 0.2675
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809314+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.162584+00:00",
       "kickoffTimeUtc": "2027-01-02T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14215,11 +14215,11 @@
       "matchId": "26-27-prem-nottingham-forest-vs-hull-city",
       "probabilities": {
         "homeWin": 0.3085,
-        "draw": 0.3156,
-        "awayWin": 0.3759
+        "draw": 0.3154,
+        "awayWin": 0.3761
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809659+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.163476+00:00",
       "kickoffTimeUtc": "2027-01-05T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14228,11 +14228,11 @@
       "matchId": "26-27-prem-nottingham-forest-vs-ipswich-town",
       "probabilities": {
         "homeWin": 0.6132,
-        "draw": 0.2279,
-        "awayWin": 0.1588
+        "draw": 0.2278,
+        "awayWin": 0.159
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817092+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182321+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14253,12 +14253,12 @@
     "26-27-prem-nottingham-forest-vs-liverpool": {
       "matchId": "26-27-prem-nottingham-forest-vs-liverpool",
       "probabilities": {
-        "homeWin": 0.2714,
-        "draw": 0.2745,
-        "awayWin": 0.4541
+        "homeWin": 0.2715,
+        "draw": 0.2743,
+        "awayWin": 0.4542
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815010+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.177101+00:00",
       "kickoffTimeUtc": "2027-04-17T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14279,12 +14279,12 @@
     "26-27-prem-nottingham-forest-vs-manchester-united": {
       "matchId": "26-27-prem-nottingham-forest-vs-manchester-united",
       "probabilities": {
-        "homeWin": 0.3932,
-        "draw": 0.2745,
-        "awayWin": 0.3323
+        "homeWin": 0.3933,
+        "draw": 0.2743,
+        "awayWin": 0.3324
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812451+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170544+00:00",
       "kickoffTimeUtc": "2027-02-21T16:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14292,12 +14292,12 @@
     "26-27-prem-nottingham-forest-vs-newcastle-united": {
       "matchId": "26-27-prem-nottingham-forest-vs-newcastle-united",
       "probabilities": {
-        "homeWin": 0.3542,
-        "draw": 0.2794,
-        "awayWin": 0.3664
+        "homeWin": 0.3543,
+        "draw": 0.2792,
+        "awayWin": 0.3666
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813301+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.172702+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14305,12 +14305,12 @@
     "26-27-prem-nottingham-forest-vs-sunderland": {
       "matchId": "26-27-prem-nottingham-forest-vs-sunderland",
       "probabilities": {
-        "homeWin": 0.4263,
-        "draw": 0.3066,
-        "awayWin": 0.2672
+        "homeWin": 0.4264,
+        "draw": 0.3064,
+        "awayWin": 0.2673
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815403+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.178071+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14331,12 +14331,12 @@
     "26-27-prem-sunderland-vs-afc-bournemouth": {
       "matchId": "26-27-prem-sunderland-vs-afc-bournemouth",
       "probabilities": {
-        "homeWin": 0.3418,
-        "draw": 0.3004,
-        "awayWin": 0.3578
+        "homeWin": 0.3417,
+        "draw": 0.3002,
+        "awayWin": 0.3581
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816724+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.181363+00:00",
       "kickoffTimeUtc": "2027-05-15T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14358,11 +14358,11 @@
       "matchId": "26-27-prem-sunderland-vs-aston-villa",
       "probabilities": {
         "homeWin": 0.3021,
-        "draw": 0.2888,
-        "awayWin": 0.4091
+        "draw": 0.2886,
+        "awayWin": 0.4093
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811429+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.168083+00:00",
       "kickoffTimeUtc": "2027-02-06T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14371,11 +14371,11 @@
       "matchId": "26-27-prem-sunderland-vs-brentford",
       "probabilities": {
         "homeWin": 0.2983,
-        "draw": 0.2936,
-        "awayWin": 0.4081
+        "draw": 0.2933,
+        "awayWin": 0.4083
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813711+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.173797+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14409,12 +14409,12 @@
     "26-27-prem-sunderland-vs-coventry-city": {
       "matchId": "26-27-prem-sunderland-vs-coventry-city",
       "probabilities": {
-        "homeWin": 0.5587,
-        "draw": 0.2516,
-        "awayWin": 0.1897
+        "homeWin": 0.5584,
+        "draw": 0.2515,
+        "awayWin": 0.19
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810665+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.166120+00:00",
       "kickoffTimeUtc": "2027-01-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14435,12 +14435,12 @@
     "26-27-prem-sunderland-vs-everton": {
       "matchId": "26-27-prem-sunderland-vs-everton",
       "probabilities": {
-        "homeWin": 0.3802,
-        "draw": 0.3211,
-        "awayWin": 0.2987
+        "homeWin": 0.3801,
+        "draw": 0.3209,
+        "awayWin": 0.299
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812322+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.170234+00:00",
       "kickoffTimeUtc": "2027-02-20T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14461,12 +14461,12 @@
     "26-27-prem-sunderland-vs-hull-city": {
       "matchId": "26-27-prem-sunderland-vs-hull-city",
       "probabilities": {
-        "homeWin": 0.2762,
-        "draw": 0.3273,
-        "awayWin": 0.3965
+        "homeWin": 0.2761,
+        "draw": 0.3271,
+        "awayWin": 0.3968
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809358+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.162690+00:00",
       "kickoffTimeUtc": "2027-01-02T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14474,12 +14474,12 @@
     "26-27-prem-sunderland-vs-ipswich-town": {
       "matchId": "26-27-prem-sunderland-vs-ipswich-town",
       "probabilities": {
-        "homeWin": 0.5626,
-        "draw": 0.2549,
-        "awayWin": 0.1825
+        "homeWin": 0.5624,
+        "draw": 0.2548,
+        "awayWin": 0.1828
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814553+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.175926+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14501,11 +14501,11 @@
       "matchId": "26-27-prem-sunderland-vs-liverpool",
       "probabilities": {
         "homeWin": 0.2411,
-        "draw": 0.2818,
-        "awayWin": 0.4771
+        "draw": 0.2816,
+        "awayWin": 0.4773
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.809700+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.163583+00:00",
       "kickoffTimeUtc": "2027-01-05T20:15:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14513,12 +14513,12 @@
     "26-27-prem-sunderland-vs-manchester-city": {
       "matchId": "26-27-prem-sunderland-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.1865,
-        "draw": 0.2576,
-        "awayWin": 0.5558
+        "homeWin": 0.1866,
+        "draw": 0.2574,
+        "awayWin": 0.556
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817566+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.183481+00:00",
       "kickoffTimeUtc": "2027-05-30T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14526,12 +14526,12 @@
     "26-27-prem-sunderland-vs-manchester-united": {
       "matchId": "26-27-prem-sunderland-vs-manchester-united",
       "probabilities": {
-        "homeWin": 0.3524,
-        "draw": 0.2888,
-        "awayWin": 0.3588
+        "homeWin": 0.3523,
+        "draw": 0.2886,
+        "awayWin": 0.3591
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813342+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.172833+00:00",
       "kickoffTimeUtc": "2027-03-03T20:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14540,11 +14540,11 @@
       "matchId": "26-27-prem-sunderland-vs-newcastle-united",
       "probabilities": {
         "homeWin": 0.3165,
-        "draw": 0.2915,
-        "awayWin": 0.3919
+        "draw": 0.2913,
+        "awayWin": 0.3922
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815852+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.179237+00:00",
       "kickoffTimeUtc": "2027-05-01T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14618,11 +14618,11 @@
       "matchId": "26-27-prem-tottenham-hotspur-vs-brentford",
       "probabilities": {
         "homeWin": 0.347,
-        "draw": 0.2733,
-        "awayWin": 0.3798
+        "draw": 0.2731,
+        "awayWin": 0.3799
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.814594+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.176031+00:00",
       "kickoffTimeUtc": "2027-04-10T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14630,12 +14630,12 @@
     "26-27-prem-tottenham-hotspur-vs-brighton-hove-albion": {
       "matchId": "26-27-prem-tottenham-hotspur-vs-brighton-hove-albion",
       "probabilities": {
-        "homeWin": 0.3015,
-        "draw": 0.2761,
-        "awayWin": 0.4224
+        "homeWin": 0.3016,
+        "draw": 0.2759,
+        "awayWin": 0.4225
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.808650+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.160982+00:00",
       "kickoffTimeUtc": "2026-12-29T19:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14644,11 +14644,11 @@
       "matchId": "26-27-prem-tottenham-hotspur-vs-chelsea",
       "probabilities": {
         "homeWin": 0.3633,
-        "draw": 0.2599,
-        "awayWin": 0.3768
+        "draw": 0.2598,
+        "awayWin": 0.377
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.816319+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.180291+00:00",
       "kickoffTimeUtc": "2027-05-08T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14708,12 +14708,12 @@
     "26-27-prem-tottenham-hotspur-vs-hull-city": {
       "matchId": "26-27-prem-tottenham-hotspur-vs-hull-city",
       "probabilities": {
-        "homeWin": 0.3203,
-        "draw": 0.3059,
-        "awayWin": 0.3739
+        "homeWin": 0.3202,
+        "draw": 0.3056,
+        "awayWin": 0.3741
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.815443+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.178174+00:00",
       "kickoffTimeUtc": "2027-04-24T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14735,11 +14735,11 @@
       "matchId": "26-27-prem-tottenham-hotspur-vs-leeds-united",
       "probabilities": {
         "homeWin": 0.381,
-        "draw": 0.2902,
-        "awayWin": 0.3288
+        "draw": 0.29,
+        "awayWin": 0.329
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.810299+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.165140+00:00",
       "kickoffTimeUtc": "2027-01-17T16:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14748,11 +14748,11 @@
       "matchId": "26-27-prem-tottenham-hotspur-vs-liverpool",
       "probabilities": {
         "homeWin": 0.2814,
-        "draw": 0.2663,
-        "awayWin": 0.4524
+        "draw": 0.2661,
+        "awayWin": 0.4525
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.812818+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.171502+00:00",
       "kickoffTimeUtc": "2027-02-27T17:30:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14760,12 +14760,12 @@
     "26-27-prem-tottenham-hotspur-vs-manchester-city": {
       "matchId": "26-27-prem-tottenham-hotspur-vs-manchester-city",
       "probabilities": {
-        "homeWin": 0.218,
-        "draw": 0.2464,
-        "awayWin": 0.5355
+        "homeWin": 0.2181,
+        "draw": 0.2463,
+        "awayWin": 0.5356
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811964+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.169477+00:00",
       "kickoffTimeUtc": "2027-02-10T20:15:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14774,11 +14774,11 @@
       "matchId": "26-27-prem-tottenham-hotspur-vs-manchester-united",
       "probabilities": {
         "homeWin": 0.4084,
-        "draw": 0.2645,
-        "awayWin": 0.3271
+        "draw": 0.2643,
+        "awayWin": 0.3273
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.817132+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.182424+00:00",
       "kickoffTimeUtc": "2027-05-23T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14799,12 +14799,12 @@
     "26-27-prem-tottenham-hotspur-vs-nottingham-forest": {
       "matchId": "26-27-prem-tottenham-hotspur-vs-nottingham-forest",
       "probabilities": {
-        "homeWin": 0.4198,
-        "draw": 0.2856,
-        "awayWin": 0.2946
+        "homeWin": 0.4197,
+        "draw": 0.2854,
+        "awayWin": 0.2948
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.813752+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.173904+00:00",
       "kickoffTimeUtc": "2027-03-13T15:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
@@ -14812,12 +14812,12 @@
     "26-27-prem-tottenham-hotspur-vs-sunderland": {
       "matchId": "26-27-prem-tottenham-hotspur-vs-sunderland",
       "probabilities": {
-        "homeWin": 0.4428,
-        "draw": 0.2947,
-        "awayWin": 0.2625
+        "homeWin": 0.4429,
+        "draw": 0.2945,
+        "awayWin": 0.2626
       },
       "modelVersion": "model_v3",
-      "generatedAtUtc": "2026-12-27T21:32:34.811070+00:00",
+      "generatedAtUtc": "2026-12-28T14:43:27.167212+00:00",
       "kickoffTimeUtc": "2027-01-31T14:00:00+00:00",
       "locked": false,
       "predictionType": "pre_kickoff"
